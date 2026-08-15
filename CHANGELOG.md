@@ -44,7 +44,7 @@ repository is built to prevent.
 
 ## [0.1.0] - 2026-08-15
 
-First public release. Nine phases, 9 modules, 258 tests, zero dependencies.
+First public release. Nine phases, 10 modules, 258 tests, zero dependencies.
 
 ### Added
 

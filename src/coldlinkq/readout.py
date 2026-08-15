@@ -769,17 +769,23 @@ def analytic_assignment_fidelity(separation: float, sigma_ground: float, sigma_e
     if separation < 0:
         raise ValueError("separation must be non-negative")
 
+    # math.erfc is libm, not IEEE754-mandated to be correctly rounded, so its
+    # last bit can differ between platforms (measured: Windows vs the ubuntu-latest
+    # CI runner disagreed in the 17th significant digit). Rounded to 12 decimal
+    # places, which is still ~6 orders of magnitude finer than anything else this
+    # model reports, so the committed artifact reproduces byte-identically across
+    # platforms without losing any precision this repository actually uses.
     def tail(sigma: float) -> float:
         if sigma <= 0:
             return 0.0 if separation > 0 else 0.5
-        return 0.5 * math.erfc((separation / 2.0) / (sigma * math.sqrt(2.0)))
+        return round(0.5 * math.erfc((separation / 2.0) / (sigma * math.sqrt(2.0))), 12)
 
     err_g = tail(sigma_ground)
     err_e = tail(sigma_excited)
     return {
         "error_rate_ground": err_g,
         "error_rate_excited": err_e,
-        "assignment_fidelity": 1.0 - 0.5 * (err_g + err_e),
+        "assignment_fidelity": round(1.0 - 0.5 * (err_g + err_e), 12),
         "snr": (separation / sigma_ground) if sigma_ground > 0 else float("inf"),
     }
 

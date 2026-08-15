@@ -553,7 +553,7 @@
             "safety_rejections": 0
           },
           "readout": {
-            "analytic_assignment_fidelity": 0.9903793552030576,
+            "analytic_assignment_fidelity": 0.990379355203,
             "assignment_fidelity": 0.9866666666666667,
             "calibration_status": "nominal",
             "snr": 4.681645887845223
@@ -628,7 +628,7 @@
             "safety_rejections": 0
           },
           "readout": {
-            "analytic_assignment_fidelity": 0.9903793552030576,
+            "analytic_assignment_fidelity": 0.990379355203,
             "assignment_fidelity": 0.9866666666666667,
             "calibration_status": "nominal",
             "snr": 4.681645887845223
@@ -703,7 +703,7 @@
             "safety_rejections": 0
           },
           "readout": {
-            "analytic_assignment_fidelity": 0.9903793552030576,
+            "analytic_assignment_fidelity": 0.990379355203,
             "assignment_fidelity": 0.9866666666666667,
             "calibration_status": "nominal",
             "snr": 4.681645887845223
@@ -778,7 +778,7 @@
             "safety_rejections": 0
           },
           "readout": {
-            "analytic_assignment_fidelity": 0.9903793552030576,
+            "analytic_assignment_fidelity": 0.990379355203,
             "assignment_fidelity": 0.995,
             "calibration_status": "nominal",
             "snr": 4.681645887845223
@@ -853,7 +853,7 @@
             "safety_rejections": 0
           },
           "readout": {
-            "analytic_assignment_fidelity": 0.9903793552030576,
+            "analytic_assignment_fidelity": 0.990379355203,
             "assignment_fidelity": 0.9883333333333333,
             "calibration_status": "nominal",
             "snr": 4.681645887845223
@@ -975,7 +975,7 @@
             "safety_rejections": 0
           },
           "readout": {
-            "analytic_assignment_fidelity": 0.9903793552030576,
+            "analytic_assignment_fidelity": 0.990379355203,
             "assignment_fidelity": 0.9866666666666667,
             "calibration_status": "nominal",
             "snr": 4.681645887845223
@@ -1074,7 +1074,7 @@
             "safety_rejections": 0
           },
           "readout": {
-            "analytic_assignment_fidelity": 0.9903793552030576,
+            "analytic_assignment_fidelity": 0.990379355203,
             "assignment_fidelity": 0.9866666666666667,
             "calibration_status": "nominal",
             "snr": 4.681645887845223
@@ -1171,7 +1171,7 @@
             "safety_rejections": 0
           },
           "readout": {
-            "analytic_assignment_fidelity": 0.9903793552030576,
+            "analytic_assignment_fidelity": 0.990379355203,
             "assignment_fidelity": 0.9866666666666667,
             "calibration_status": "nominal",
             "snr": 4.681645887845223
@@ -1270,7 +1270,7 @@
             "safety_rejections": 0
           },
           "readout": {
-            "analytic_assignment_fidelity": 0.9903793552030576,
+            "analytic_assignment_fidelity": 0.990379355203,
             "assignment_fidelity": 0.995,
             "calibration_status": "nominal",
             "snr": 4.681645887845223
@@ -1369,7 +1369,7 @@
             "safety_rejections": 0
           },
           "readout": {
-            "analytic_assignment_fidelity": 0.9903793552030576,
+            "analytic_assignment_fidelity": 0.990379355203,
             "assignment_fidelity": 0.9883333333333333,
             "calibration_status": "nominal",
             "snr": 4.681645887845223
@@ -1460,7 +1460,7 @@
             "safety_rejections": 0
           },
           "readout": {
-            "analytic_assignment_fidelity": 0.9903793552030576,
+            "analytic_assignment_fidelity": 0.990379355203,
             "assignment_fidelity": 0.9866666666666667,
             "calibration_status": "nominal",
             "snr": 4.681645887845223
@@ -1528,7 +1528,7 @@
             "safety_rejections": 0
           },
           "readout": {
-            "analytic_assignment_fidelity": 0.9903793552030576,
+            "analytic_assignment_fidelity": 0.990379355203,
             "assignment_fidelity": 0.9866666666666667,
             "calibration_status": "nominal",
             "snr": 4.681645887845223
@@ -1596,7 +1596,7 @@
             "safety_rejections": 0
           },
           "readout": {
-            "analytic_assignment_fidelity": 0.9903793552030576,
+            "analytic_assignment_fidelity": 0.990379355203,
             "assignment_fidelity": 0.9866666666666667,
             "calibration_status": "nominal",
             "snr": 4.681645887845223
@@ -1664,7 +1664,7 @@
             "safety_rejections": 0
           },
           "readout": {
-            "analytic_assignment_fidelity": 0.9903793552030576,
+            "analytic_assignment_fidelity": 0.990379355203,
             "assignment_fidelity": 0.995,
             "calibration_status": "nominal",
             "snr": 4.681645887845223
@@ -1732,7 +1732,7 @@
             "safety_rejections": 0
           },
           "readout": {
-            "analytic_assignment_fidelity": 0.9903793552030576,
+            "analytic_assignment_fidelity": 0.990379355203,
             "assignment_fidelity": 0.9883333333333333,
             "calibration_status": "nominal",
             "snr": 4.681645887845223
@@ -1830,7 +1830,7 @@
             "safety_rejections": 0
           },
           "readout": {
-            "analytic_assignment_fidelity": 0.9903793552030576,
+            "analytic_assignment_fidelity": 0.990379355203,
             "assignment_fidelity": 0.9866666666666667,
             "calibration_status": "nominal",
             "snr": 4.681645887845223
@@ -1905,7 +1905,7 @@
             "safety_rejections": 0
           },
           "readout": {
-            "analytic_assignment_fidelity": 0.9903793552030576,
+            "analytic_assignment_fidelity": 0.990379355203,
             "assignment_fidelity": 0.9866666666666667,
             "calibration_status": "nominal",
             "snr": 4.681645887845223
@@ -1980,7 +1980,7 @@
             "safety_rejections": 0
           },
           "readout": {
-            "analytic_assignment_fidelity": 0.9903793552030576,
+            "analytic_assignment_fidelity": 0.990379355203,
             "assignment_fidelity": 0.9866666666666667,
             "calibration_status": "nominal",
             "snr": 4.681645887845223
@@ -2055,7 +2055,7 @@
             "safety_rejections": 0
           },
           "readout": {
-            "analytic_assignment_fidelity": 0.9903793552030576,
+            "analytic_assignment_fidelity": 0.990379355203,
             "assignment_fidelity": 0.995,
             "calibration_status": "nominal",
             "snr": 4.681645887845223
@@ -2130,7 +2130,7 @@
             "safety_rejections": 0
           },
           "readout": {
-            "analytic_assignment_fidelity": 0.9903793552030576,
+            "analytic_assignment_fidelity": 0.990379355203,
             "assignment_fidelity": 0.9883333333333333,
             "calibration_status": "nominal",
             "snr": 4.681645887845223

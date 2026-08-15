@@ -1,12 +1,12 @@
 {
   "baseline": {
     "analytic": {
-      "assignment_fidelity": 0.9903793552030576,
-      "error_rate_excited": 0.00962064479694238,
-      "error_rate_ground": 0.00962064479694238,
+      "assignment_fidelity": 0.990379355203,
+      "error_rate_excited": 0.009620644797,
+      "error_rate_ground": 0.009620644797,
       "snr": 4.681645887845223
     },
-    "analytic_minus_measured": 0.0003793552030576519,
+    "analytic_minus_measured": 0.00037935520300003134,
     "config": {
       "adc_bits": 10,
       "adc_full_scale": 4.0,
@@ -246,9 +246,9 @@
   ],
   "negative_control_overlapping_clouds": {
     "analytic": {
-      "assignment_fidelity": 0.5731064462017004,
-      "error_rate_excited": 0.4268935537982996,
-      "error_rate_ground": 0.4268935537982996,
+      "assignment_fidelity": 0.573106446202,
+      "error_rate_excited": 0.426893553798,
+      "error_rate_ground": 0.426893553798,
       "snr": 0.36857707010037066
     },
     "config": {
@@ -332,7 +332,7 @@
   },
   "snr_sweep": [
     {
-      "analytic_assignment_fidelity": 0.6150871393332187,
+      "analytic_assignment_fidelity": 0.615087139333,
       "cloud_separation": 0.25,
       "confidence_gap": 0.17950667375891305,
       "mean_confidence": 0.7852566737589131,
@@ -341,7 +341,7 @@
       "snr": 0.5852057359806528
     },
     {
-      "analytic_assignment_fidelity": 0.720795305755376,
+      "analytic_assignment_fidelity": 0.720795305755,
       "cloud_separation": 0.5,
       "confidence_gap": 0.08890515841672286,
       "mean_confidence": 0.8011551584167229,
@@ -350,7 +350,7 @@
       "snr": 1.1704114719613057
     },
     {
-      "analytic_assignment_fidelity": 0.8790822893815448,
+      "analytic_assignment_fidelity": 0.879082289382,
       "cloud_separation": 1.0,
       "confidence_gap": -0.015078533556129314,
       "mean_confidence": 0.8574214664438707,
@@ -359,7 +359,7 @@
       "snr": 2.3408229439226114
     },
     {
-      "analytic_assignment_fidelity": 0.9604231040112382,
+      "analytic_assignment_fidelity": 0.960423104011,
       "cloud_separation": 1.5,
       "confidence_gap": -0.04490565239860722,
       "mean_confidence": 0.9163443476013928,
@@ -368,7 +368,7 @@
       "snr": 3.511234415883917
     },
     {
-      "analytic_assignment_fidelity": 0.9903793552030576,
+      "analytic_assignment_fidelity": 0.990379355203,
       "cloud_separation": 2.0,
       "confidence_gap": -0.0329105870492461,
       "mean_confidence": 0.960589412950754,
@@ -377,7 +377,7 @@
       "snr": 4.681645887845223
     },
     {
-      "analytic_assignment_fidelity": 0.9997769845523063,
+      "analytic_assignment_fidelity": 0.999776984552,
       "cloud_separation": 3.0,
       "confidence_gap": -0.005628334351552189,
       "mean_confidence": 0.9943716656484478,

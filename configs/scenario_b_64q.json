@@ -1,0 +1,17 @@
+{
+  "name": "B_64q_tile",
+  "purpose": "A 64-qubit tile under mild link imperfection that a real optical trunk would plausibly show.",
+  "qubits": 64,
+  "packets": 48,
+  "seeds": [
+    11,
+    23,
+    37,
+    41,
+    59
+  ],
+  "faults": {
+    "jitter_ticks": 3,
+    "packet_error_rate": 0.01
+  }
+}

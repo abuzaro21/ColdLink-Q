@@ -1,0 +1,304 @@
+{
+  "claim_boundary": "Static scheduling/resource model only; not physical microwave simulation. Guard bands, the crosstalk detuning linewidth, and the macro-cache capacity are all assumptions with no measured source.",
+  "cross_line_cache_schedule": {
+    "conflicts": [
+      {
+        "detail": "lines drive0/drive1, frequency spacing 2000000 Hz below cross-line guard band 5000000 Hz (weaker than a same-line collision: attenuated by unmeasured line-to-line isolation)",
+        "kind": "cross_line_frequency_proximity",
+        "op_ids": [
+          "x1",
+          "x2"
+        ],
+        "severity": "soft"
+      },
+      {
+        "detail": "5 distinct macros required, cache holds 4; at least 1 macro(s) must be re-loaded over the link mid-schedule",
+        "kind": "macro_cache_overflow",
+        "op_ids": [
+          "x1",
+          "x2",
+          "x3",
+          "x4",
+          "x5"
+        ],
+        "severity": "advisory"
+      }
+    ],
+    "metrics": {
+      "advisory_conflicts": 1,
+      "cache_overflow_count": 1,
+      "distinct_macros": 5,
+      "hard_conflicts": 0,
+      "macro_cache_entries": 4,
+      "makespan_ticks": 64,
+      "max_parallel_drive_ops": 5,
+      "max_parallel_measure_ops": 0,
+      "operation_count": 5,
+      "soft_conflicts": 1
+    },
+    "valid": false
+  },
+  "invalid_schedule": {
+    "conflicts": [
+      {
+        "detail": "overlap on targets ['Q0']",
+        "kind": "same_target_overlap",
+        "op_ids": [
+          "bad1",
+          "bad2"
+        ],
+        "severity": "hard"
+      },
+      {
+        "detail": "same line drive0 (same kind), frequency spacing 5000000 Hz below guard band 20000000 Hz",
+        "kind": "frequency_guard_band",
+        "op_ids": [
+          "bad1",
+          "bad2"
+        ],
+        "severity": "hard"
+      },
+      {
+        "detail": "same line drive0 (same kind), frequency spacing 10000000 Hz below guard band 20000000 Hz",
+        "kind": "frequency_guard_band",
+        "op_ids": [
+          "bad1",
+          "bad3"
+        ],
+        "severity": "hard"
+      },
+      {
+        "detail": "estimated score 0.031360 above threshold 0.02",
+        "kind": "crosstalk_threshold",
+        "op_ids": [
+          "bad1",
+          "bad3"
+        ],
+        "severity": "soft"
+      },
+      {
+        "detail": "same line drive0 (same kind), frequency spacing 5000000 Hz below guard band 20000000 Hz",
+        "kind": "frequency_guard_band",
+        "op_ids": [
+          "bad2",
+          "bad3"
+        ],
+        "severity": "hard"
+      },
+      {
+        "detail": "estimated score 0.036894 above threshold 0.02",
+        "kind": "crosstalk_threshold",
+        "op_ids": [
+          "bad2",
+          "bad3"
+        ],
+        "severity": "soft"
+      },
+      {
+        "detail": "3 active drive ops at tick 115, capacity 2",
+        "kind": "waveform_generator_capacity",
+        "op_ids": [
+          "bad1",
+          "bad2",
+          "bad3"
+        ],
+        "severity": "hard"
+      },
+      {
+        "detail": "4 active drive ops at tick 120, capacity 2",
+        "kind": "waveform_generator_capacity",
+        "op_ids": [
+          "bad1",
+          "bad2",
+          "bad3",
+          "bad4"
+        ],
+        "severity": "hard"
+      },
+      {
+        "detail": "3 active drive ops at tick 164, capacity 2",
+        "kind": "waveform_generator_capacity",
+        "op_ids": [
+          "bad2",
+          "bad3",
+          "bad4"
+        ],
+        "severity": "hard"
+      }
+    ],
+    "metrics": {
+      "advisory_conflicts": 0,
+      "cache_overflow_count": 0,
+      "distinct_macros": 4,
+      "hard_conflicts": 7,
+      "macro_cache_entries": 256,
+      "makespan_ticks": 84,
+      "max_parallel_drive_ops": 4,
+      "max_parallel_measure_ops": 0,
+      "operation_count": 4,
+      "soft_conflicts": 2
+    },
+    "valid": false
+  },
+  "legacy_model": {
+    "cross_line_cache_schedule": {
+      "conflicts": [],
+      "metrics": {
+        "advisory_conflicts": 0,
+        "cache_overflow_count": 0,
+        "distinct_macros": 5,
+        "hard_conflicts": 0,
+        "macro_cache_entries": 0,
+        "makespan_ticks": 64,
+        "max_parallel_drive_ops": 5,
+        "max_parallel_measure_ops": 0,
+        "operation_count": 5,
+        "soft_conflicts": 0
+      },
+      "valid": true
+    },
+    "invalid_schedule": {
+      "conflicts": [
+        {
+          "detail": "overlap on targets ['Q0']",
+          "kind": "same_target_overlap",
+          "op_ids": [
+            "bad1",
+            "bad2"
+          ],
+          "severity": "hard"
+        },
+        {
+          "detail": "same line drive0 (same kind), frequency spacing 5000000 Hz below guard band 20000000 Hz",
+          "kind": "frequency_guard_band",
+          "op_ids": [
+            "bad1",
+            "bad2"
+          ],
+          "severity": "hard"
+        },
+        {
+          "detail": "same line drive0 (same kind), frequency spacing 10000000 Hz below guard band 20000000 Hz",
+          "kind": "frequency_guard_band",
+          "op_ids": [
+            "bad1",
+            "bad3"
+          ],
+          "severity": "hard"
+        },
+        {
+          "detail": "estimated score 0.039200 above threshold 0.02",
+          "kind": "crosstalk_threshold",
+          "op_ids": [
+            "bad1",
+            "bad3"
+          ],
+          "severity": "soft"
+        },
+        {
+          "detail": "same line drive0 (same kind), frequency spacing 5000000 Hz below guard band 20000000 Hz",
+          "kind": "frequency_guard_band",
+          "op_ids": [
+            "bad2",
+            "bad3"
+          ],
+          "severity": "hard"
+        },
+        {
+          "detail": "estimated score 0.039200 above threshold 0.02",
+          "kind": "crosstalk_threshold",
+          "op_ids": [
+            "bad2",
+            "bad3"
+          ],
+          "severity": "soft"
+        },
+        {
+          "detail": "estimated score 0.039200 above threshold 0.02",
+          "kind": "crosstalk_threshold",
+          "op_ids": [
+            "bad3",
+            "bad4"
+          ],
+          "severity": "soft"
+        },
+        {
+          "detail": "3 active drive ops at tick 115, capacity 2",
+          "kind": "waveform_generator_capacity",
+          "op_ids": [
+            "bad1",
+            "bad2",
+            "bad3"
+          ],
+          "severity": "hard"
+        },
+        {
+          "detail": "4 active drive ops at tick 120, capacity 2",
+          "kind": "waveform_generator_capacity",
+          "op_ids": [
+            "bad1",
+            "bad2",
+            "bad3",
+            "bad4"
+          ],
+          "severity": "hard"
+        },
+        {
+          "detail": "3 active drive ops at tick 164, capacity 2",
+          "kind": "waveform_generator_capacity",
+          "op_ids": [
+            "bad2",
+            "bad3",
+            "bad4"
+          ],
+          "severity": "hard"
+        }
+      ],
+      "metrics": {
+        "advisory_conflicts": 0,
+        "cache_overflow_count": 0,
+        "distinct_macros": 4,
+        "hard_conflicts": 7,
+        "macro_cache_entries": 0,
+        "makespan_ticks": 84,
+        "max_parallel_drive_ops": 4,
+        "max_parallel_measure_ops": 0,
+        "operation_count": 4,
+        "soft_conflicts": 3
+      },
+      "valid": false
+    },
+    "valid_schedule": {
+      "conflicts": [],
+      "metrics": {
+        "advisory_conflicts": 0,
+        "cache_overflow_count": 0,
+        "distinct_macros": 4,
+        "hard_conflicts": 0,
+        "macro_cache_entries": 0,
+        "makespan_ticks": 920,
+        "max_parallel_drive_ops": 2,
+        "max_parallel_measure_ops": 1,
+        "operation_count": 4,
+        "soft_conflicts": 0
+      },
+      "valid": true
+    }
+  },
+  "valid_schedule": {
+    "conflicts": [],
+    "metrics": {
+      "advisory_conflicts": 0,
+      "cache_overflow_count": 0,
+      "distinct_macros": 4,
+      "hard_conflicts": 0,
+      "macro_cache_entries": 256,
+      "makespan_ticks": 920,
+      "max_parallel_drive_ops": 2,
+      "max_parallel_measure_ops": 1,
+      "operation_count": 4,
+      "soft_conflicts": 0
+    },
+    "valid": true
+  }
+}

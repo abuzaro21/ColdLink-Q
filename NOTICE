@@ -1,0 +1,32 @@
+ColdLink-Q
+Copyright 2026 Ibrahem Marwani
+
+This product includes software developed by Ibrahem Marwani.
+
+Licensed under the Apache License, Version 2.0. See the LICENSE file in this
+directory for the full terms.
+
+---
+
+Third-party code: none. ColdLink-Q depends only on the Python standard library,
+and a test asserts this from the actual import graph.
+
+The `docs/plan/` directory contains the original specification documents this
+repository was built against, by the same author and under the same licence.
+
+---
+
+Scope of the patent grant, stated plainly because the subject matter invites
+confusion:
+
+Section 3 of the License grants patent rights held by CONTRIBUTORS to this work.
+It does not, and cannot, grant rights under patents held by third parties.
+ColdLink-Q models an architecture that is the subject of granted third-party
+patents -- notably US 12,079,690 B2 (Rigetti and Co LLC, priority 2019-01-25,
+granted 2024-09-03), which claims an optical transmission line into a cryostat,
+network-packet-framed control, WDM onto a single fibre, and an in-cryostat
+controller. That prior art is documented in `docs/prior-art-and-datasheets.md`
+and in section 2 of `docs/paper-draft.md`.
+
+Using this software does not confer any right to practise those patents. Anyone
+building hardware in this space should obtain their own legal advice.

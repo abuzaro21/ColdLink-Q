@@ -1,0 +1,1882 @@
+{
+  "assumption_provenance": {
+    "assumption": "everything else - unverified engineering judgement",
+    "literature": "realistic waveform_mw_per_qubit (Underwood, arXiv:2302.11538); serdes_pj_per_bit (CO-QLink arXiv:2511.22920, Yin Nature Electron. 9); optimistic per-qubit and per-lane figures (doc 09 anchors 2 and 3)",
+    "literature_upper_bound": "sram_mw_per_kb <= 0.5 mW/KB (Prathapan, ESSCIRC 2022, arXiv:2211.02017: 32 KB SRAM in a 14 nm FinFET AWG at 4 K, digital block 8-16 mW). The value used is an assumption; only the bound is measured",
+    "measured": "OPQCP packet sizes, encoded by this repo's protocol.py",
+    "vendor": "lane rate, WDM lane count, 4 K cooling budget"
+  },
+  "batching_sweep": [
+    {
+      "bytes_per_op": 76.0,
+      "downlink_gbps": 778.24,
+      "fibers_required": 8,
+      "frame_bytes": 73,
+      "gain_vs_streaming": 9.2,
+      "ops_per_packet": 1,
+      "scaling_limit_qubits": 260
+    },
+    {
+      "bytes_per_op": 34.0,
+      "downlink_gbps": 348.16,
+      "fibers_required": 4,
+      "frame_bytes": 68,
+      "gain_vs_streaming": 20.4,
+      "ops_per_packet": 2,
+      "scaling_limit_qubits": 450
+    },
+    {
+      "bytes_per_op": 21.0,
+      "downlink_gbps": 215.04,
+      "fibers_required": 3,
+      "frame_bytes": 84,
+      "gain_vs_streaming": 32.8,
+      "ops_per_packet": 4,
+      "scaling_limit_qubits": 583
+    },
+    {
+      "bytes_per_op": 14.5,
+      "downlink_gbps": 148.48,
+      "fibers_required": 2,
+      "frame_bytes": 116,
+      "gain_vs_streaming": 47.2,
+      "ops_per_packet": 8,
+      "scaling_limit_qubits": 682
+    },
+    {
+      "bytes_per_op": 11.25,
+      "downlink_gbps": 115.2,
+      "fibers_required": 2,
+      "frame_bytes": 180,
+      "gain_vs_streaming": 60.5,
+      "ops_per_packet": 16,
+      "scaling_limit_qubits": 745
+    },
+    {
+      "bytes_per_op": 9.625,
+      "downlink_gbps": 98.56,
+      "fibers_required": 2,
+      "frame_bytes": 308,
+      "gain_vs_streaming": 70.4,
+      "ops_per_packet": 32,
+      "scaling_limit_qubits": 783
+    },
+    {
+      "bytes_per_op": 8.812,
+      "downlink_gbps": 90.24,
+      "fibers_required": 1,
+      "frame_bytes": 564,
+      "gain_vs_streaming": 76.6,
+      "ops_per_packet": 64,
+      "scaling_limit_qubits": 802
+    },
+    {
+      "bytes_per_op": 8.406,
+      "downlink_gbps": 86.08,
+      "fibers_required": 1,
+      "frame_bytes": 1076,
+      "gain_vs_streaming": 80.2,
+      "ops_per_packet": 128,
+      "scaling_limit_qubits": 813
+    }
+  ],
+  "cache_placement": [
+    {
+      "cached_4k": {
+        "downlink_gbps": 6.368,
+        "feasible": true,
+        "fibers": 1,
+        "serdes_mw": 4.781,
+        "sram_mw": 3.2,
+        "total_4k_mw": 64.781
+      },
+      "margin_mw": 55.399,
+      "memory_at_300k": {
+        "downlink_gbps": 93.44,
+        "feasible": true,
+        "fibers": 1,
+        "serdes_mw": 63.3804,
+        "sram_mw": 0.0,
+        "total_4k_mw": 120.1804
+      },
+      "qubits": 16,
+      "sram_breakeven_mw_per_kb": 0.9156,
+      "sram_measured_upper_mw_per_kb": 0.5,
+      "survives_measured_upper_bound": true,
+      "winner": "cache_at_4k"
+    },
+    {
+      "cached_4k": {
+        "downlink_gbps": 24.64,
+        "feasible": true,
+        "fibers": 1,
+        "serdes_mw": 17.1427,
+        "sram_mw": 12.8,
+        "total_4k_mw": 107.1427
+      },
+      "margin_mw": 222.158,
+      "memory_at_300k": {
+        "downlink_gbps": 373.76,
+        "feasible": true,
+        "fibers": 4,
+        "serdes_mw": 252.1004,
+        "sram_mw": 0.0,
+        "total_4k_mw": 329.3004
+      },
+      "qubits": 64,
+      "sram_breakeven_mw_per_kb": 0.9178,
+      "sram_measured_upper_mw_per_kb": 0.5,
+      "survives_measured_upper_bound": true,
+      "winner": "cache_at_4k"
+    },
+    {
+      "cached_4k": {
+        "downlink_gbps": 98.56,
+        "feasible": true,
+        "fibers": 2,
+        "serdes_mw": 68.5706,
+        "sram_mw": 51.2,
+        "total_4k_mw": 278.5706
+      },
+      "margin_mw": 888.631,
+      "memory_at_300k": {
+        "downlink_gbps": 1495.04,
+        "feasible": false,
+        "fibers": 14,
+        "serdes_mw": 1008.4017,
+        "sram_mw": 0.0,
+        "total_4k_mw": 1167.2017
+      },
+      "qubits": 256,
+      "sram_breakeven_mw_per_kb": 0.9178,
+      "sram_measured_upper_mw_per_kb": 0.5,
+      "survives_measured_upper_bound": true,
+      "winner": "cache_at_4k"
+    },
+    {
+      "cached_4k": {
+        "downlink_gbps": 394.24,
+        "feasible": false,
+        "fibers": 4,
+        "serdes_mw": 274.2825,
+        "sram_mw": 204.8,
+        "total_4k_mw": 964.2825
+      },
+      "margin_mw": 3554.524,
+      "memory_at_300k": {
+        "downlink_gbps": 5980.16,
+        "feasible": false,
+        "fibers": 54,
+        "serdes_mw": 4033.6067,
+        "sram_mw": 0.0,
+        "total_4k_mw": 4518.8067
+      },
+      "qubits": 1024,
+      "sram_breakeven_mw_per_kb": 0.9178,
+      "sram_measured_upper_mw_per_kb": 0.5,
+      "survives_measured_upper_bound": true,
+      "winner": "cache_at_4k"
+    }
+  ],
+  "claim_boundary": "Analytical budget model. Packet sizes are measured from this repository's encoder; every rate, per-block power figure, and the cooling budget are stated assumptions. No cryogenic hardware was measured.",
+  "scenarios": {
+    "aggressive_upper_bound": {
+      "link_config": {
+        "authenticated": true,
+        "gate_packets_per_qubit_per_cycle": 4.0,
+        "lane_rate_gbps": 25.0,
+        "lanes_per_fiber": 8,
+        "line_code_efficiency": 0.8,
+        "max_fibers": 16,
+        "measure_packets_per_qubit_per_cycle": 1.0,
+        "ops_per_packet": 32,
+        "readout_bits_per_qubit": 2,
+        "readout_ops_per_packet": 64,
+        "syndrome_cycle_ns": 1000,
+        "utilization_target": 0.7
+      },
+      "power_config": {
+        "cooling_budget_w": 3.6,
+        "fixed_control_mw": 50.0,
+        "macro_cache_bytes_per_qubit": 4096,
+        "optical_rx_mw_per_lane": 0.0,
+        "optical_tx_mw_per_lane": 0.0,
+        "qubits_per_readout_lane": 8,
+        "readout_dsp_mw_per_lane": 1.4,
+        "scenario": "optimistic",
+        "serdes_pj_per_bit": 0.673,
+        "sram_mw_per_kb": 0.05,
+        "thermal_margin": 0.5,
+        "waveform_mw_per_qubit": 0.25
+      },
+      "scaling_limit": {
+        "first_failure": {
+          "allowed_4k_mw": 1800.0,
+          "dominant_term": "serdes_mw",
+          "fibers_required": 7,
+          "total_4k_mw": 1800.3815
+        },
+        "first_infeasible_qubits": 1960,
+        "limiting_factor": "4K_cooling_budget",
+        "max_feasible_qubits": 1959
+      },
+      "sweep": [
+        {
+          "allowed_4k_mw": 1800.0,
+          "feasible": true,
+          "fibers_required": 1,
+          "limiting_factor": null,
+          "link": {
+            "claim_boundary": "Packet sizes measured from this repo's encoder; rates and lane capacity are stated assumptions, not measured hardware.",
+            "downlink_bps": 6368000000.0,
+            "downlink_bytes_per_op": 9.95,
+            "downlink_frame_bytes": 308,
+            "downlink_lanes": 1,
+            "downlink_packets_per_cycle": 3,
+            "feasible": true,
+            "fibers_required": 1,
+            "lane_payload_bps": 14000000000.0,
+            "limiting_factor": null,
+            "max_fibers": 16,
+            "ops_per_packet": 32,
+            "packet_bytes": {
+              "measure_bytes": 88,
+              "run_macro_bytes": 73
+            },
+            "qubits": 16,
+            "total_bps": 7104000000.0,
+            "total_lanes": 2,
+            "uplink_bps": 736000000.0,
+            "uplink_lanes": 1
+          },
+          "power": {
+            "allowed_mw": 1800.0,
+            "claim_boundary": "Analytical power sum from stated per-block assumptions; not a measured cryogenic load.",
+            "dominant_fraction": 0.7718,
+            "dominant_term": "fixed_control_mw",
+            "feasible": true,
+            "headroom_ratio": 27.7859,
+            "limiting_factor": null,
+            "macro_cache_kb": 64.0,
+            "qubits": 16,
+            "readout_lanes": 2,
+            "scenario": "optimistic",
+            "terms_mw": {
+              "fixed_control_mw": 50.0,
+              "macro_cache_mw": 3.2,
+              "optical_rx_mw": 0.0,
+              "optical_tx_mw": 0.0,
+              "readout_dsp_mw": 2.8,
+              "serdes_mw": 4.781,
+              "waveform_synthesis_mw": 4.0
+            },
+            "total_mw": 64.781
+          },
+          "qubits": 16,
+          "total_4k_mw": 64.781
+        },
+        {
+          "allowed_4k_mw": 1800.0,
+          "feasible": true,
+          "fibers_required": 1,
+          "limiting_factor": null,
+          "link": {
+            "claim_boundary": "Packet sizes measured from this repo's encoder; rates and lane capacity are stated assumptions, not measured hardware.",
+            "downlink_bps": 24640000000.0,
+            "downlink_bytes_per_op": 9.625,
+            "downlink_frame_bytes": 308,
+            "downlink_lanes": 2,
+            "downlink_packets_per_cycle": 10,
+            "feasible": true,
+            "fibers_required": 1,
+            "lane_payload_bps": 14000000000.0,
+            "limiting_factor": null,
+            "max_fibers": 16,
+            "ops_per_packet": 32,
+            "packet_bytes": {
+              "measure_bytes": 88,
+              "run_macro_bytes": 73
+            },
+            "qubits": 64,
+            "total_bps": 25472000000.0,
+            "total_lanes": 3,
+            "uplink_bps": 832000000.0,
+            "uplink_lanes": 1
+          },
+          "power": {
+            "allowed_mw": 1800.0,
+            "claim_boundary": "Analytical power sum from stated per-block assumptions; not a measured cryogenic load.",
+            "dominant_fraction": 0.4667,
+            "dominant_term": "fixed_control_mw",
+            "feasible": true,
+            "headroom_ratio": 16.8,
+            "limiting_factor": null,
+            "macro_cache_kb": 256.0,
+            "qubits": 64,
+            "readout_lanes": 8,
+            "scenario": "optimistic",
+            "terms_mw": {
+              "fixed_control_mw": 50.0,
+              "macro_cache_mw": 12.8,
+              "optical_rx_mw": 0.0,
+              "optical_tx_mw": 0.0,
+              "readout_dsp_mw": 11.2,
+              "serdes_mw": 17.1427,
+              "waveform_synthesis_mw": 16.0
+            },
+            "total_mw": 107.1427
+          },
+          "qubits": 64,
+          "total_4k_mw": 107.1427
+        },
+        {
+          "allowed_4k_mw": 1800.0,
+          "feasible": true,
+          "fibers_required": 2,
+          "limiting_factor": null,
+          "link": {
+            "claim_boundary": "Packet sizes measured from this repo's encoder; rates and lane capacity are stated assumptions, not measured hardware.",
+            "downlink_bps": 98560000000.0,
+            "downlink_bytes_per_op": 9.625,
+            "downlink_frame_bytes": 308,
+            "downlink_lanes": 8,
+            "downlink_packets_per_cycle": 40,
+            "feasible": true,
+            "fibers_required": 2,
+            "lane_payload_bps": 14000000000.0,
+            "limiting_factor": null,
+            "max_fibers": 16,
+            "ops_per_packet": 32,
+            "packet_bytes": {
+              "measure_bytes": 88,
+              "run_macro_bytes": 73
+            },
+            "qubits": 256,
+            "total_bps": 101888000000.0,
+            "total_lanes": 9,
+            "uplink_bps": 3328000000.0,
+            "uplink_lanes": 1
+          },
+          "power": {
+            "allowed_mw": 1800.0,
+            "claim_boundary": "Analytical power sum from stated per-block assumptions; not a measured cryogenic load.",
+            "dominant_fraction": 0.2462,
+            "dominant_term": "serdes_mw",
+            "feasible": true,
+            "headroom_ratio": 6.4616,
+            "limiting_factor": null,
+            "macro_cache_kb": 1024.0,
+            "qubits": 256,
+            "readout_lanes": 32,
+            "scenario": "optimistic",
+            "terms_mw": {
+              "fixed_control_mw": 50.0,
+              "macro_cache_mw": 51.2,
+              "optical_rx_mw": 0.0,
+              "optical_tx_mw": 0.0,
+              "readout_dsp_mw": 44.8,
+              "serdes_mw": 68.5706,
+              "waveform_synthesis_mw": 64.0
+            },
+            "total_mw": 278.5706
+          },
+          "qubits": 256,
+          "total_4k_mw": 278.5706
+        },
+        {
+          "allowed_4k_mw": 1800.0,
+          "feasible": true,
+          "fibers_required": 4,
+          "limiting_factor": null,
+          "link": {
+            "claim_boundary": "Packet sizes measured from this repo's encoder; rates and lane capacity are stated assumptions, not measured hardware.",
+            "downlink_bps": 394240000000.0,
+            "downlink_bytes_per_op": 9.625,
+            "downlink_frame_bytes": 308,
+            "downlink_lanes": 29,
+            "downlink_packets_per_cycle": 160,
+            "feasible": true,
+            "fibers_required": 4,
+            "lane_payload_bps": 14000000000.0,
+            "limiting_factor": null,
+            "max_fibers": 16,
+            "ops_per_packet": 32,
+            "packet_bytes": {
+              "measure_bytes": 88,
+              "run_macro_bytes": 73
+            },
+            "qubits": 1024,
+            "total_bps": 407552000000.0,
+            "total_lanes": 30,
+            "uplink_bps": 13312000000.0,
+            "uplink_lanes": 1
+          },
+          "power": {
+            "allowed_mw": 1800.0,
+            "claim_boundary": "Analytical power sum from stated per-block assumptions; not a measured cryogenic load.",
+            "dominant_fraction": 0.2844,
+            "dominant_term": "serdes_mw",
+            "feasible": true,
+            "headroom_ratio": 1.8667,
+            "limiting_factor": null,
+            "macro_cache_kb": 4096.0,
+            "qubits": 1024,
+            "readout_lanes": 128,
+            "scenario": "optimistic",
+            "terms_mw": {
+              "fixed_control_mw": 50.0,
+              "macro_cache_mw": 204.8,
+              "optical_rx_mw": 0.0,
+              "optical_tx_mw": 0.0,
+              "readout_dsp_mw": 179.2,
+              "serdes_mw": 274.2825,
+              "waveform_synthesis_mw": 256.0
+            },
+            "total_mw": 964.2825
+          },
+          "qubits": 1024,
+          "total_4k_mw": 964.2825
+        },
+        {
+          "allowed_4k_mw": 1800.0,
+          "feasible": false,
+          "fibers_required": 15,
+          "limiting_factor": "4K_cooling_budget",
+          "link": {
+            "claim_boundary": "Packet sizes measured from this repo's encoder; rates and lane capacity are stated assumptions, not measured hardware.",
+            "downlink_bps": 1576960000000.0,
+            "downlink_bytes_per_op": 9.625,
+            "downlink_frame_bytes": 308,
+            "downlink_lanes": 113,
+            "downlink_packets_per_cycle": 640,
+            "feasible": true,
+            "fibers_required": 15,
+            "lane_payload_bps": 14000000000.0,
+            "limiting_factor": null,
+            "max_fibers": 16,
+            "ops_per_packet": 32,
+            "packet_bytes": {
+              "measure_bytes": 88,
+              "run_macro_bytes": 73
+            },
+            "qubits": 4096,
+            "total_bps": 1630208000000.0,
+            "total_lanes": 117,
+            "uplink_bps": 53248000000.0,
+            "uplink_lanes": 4
+          },
+          "power": {
+            "allowed_mw": 1800.0,
+            "claim_boundary": "Analytical power sum from stated per-block assumptions; not a measured cryogenic load.",
+            "dominant_fraction": 0.296,
+            "dominant_term": "serdes_mw",
+            "feasible": false,
+            "headroom_ratio": 0.4856,
+            "limiting_factor": "4K_cooling_budget",
+            "macro_cache_kb": 16384.0,
+            "qubits": 4096,
+            "readout_lanes": 512,
+            "scenario": "optimistic",
+            "terms_mw": {
+              "fixed_control_mw": 50.0,
+              "macro_cache_mw": 819.2,
+              "optical_rx_mw": 0.0,
+              "optical_tx_mw": 0.0,
+              "readout_dsp_mw": 716.8,
+              "serdes_mw": 1097.13,
+              "waveform_synthesis_mw": 1024.0
+            },
+            "total_mw": 3707.13
+          },
+          "qubits": 4096,
+          "total_4k_mw": 3707.13
+        }
+      ]
+    },
+    "optimistic": {
+      "link_config": {
+        "authenticated": true,
+        "gate_packets_per_qubit_per_cycle": 4.0,
+        "lane_rate_gbps": 25.0,
+        "lanes_per_fiber": 8,
+        "line_code_efficiency": 0.8,
+        "max_fibers": 16,
+        "measure_packets_per_qubit_per_cycle": 1.0,
+        "ops_per_packet": 1,
+        "readout_bits_per_qubit": 2,
+        "readout_ops_per_packet": 64,
+        "syndrome_cycle_ns": 1000,
+        "utilization_target": 0.7
+      },
+      "power_config": {
+        "cooling_budget_w": 1.5,
+        "fixed_control_mw": 50.0,
+        "macro_cache_bytes_per_qubit": 4096,
+        "optical_rx_mw_per_lane": 0.0,
+        "optical_tx_mw_per_lane": 0.0,
+        "qubits_per_readout_lane": 8,
+        "readout_dsp_mw_per_lane": 1.4,
+        "scenario": "optimistic",
+        "serdes_pj_per_bit": 0.673,
+        "sram_mw_per_kb": 0.05,
+        "thermal_margin": 0.5,
+        "waveform_mw_per_qubit": 0.25
+      },
+      "scaling_limit": {
+        "first_failure": {
+          "allowed_4k_mw": 750.0,
+          "dominant_term": "serdes_mw",
+          "fibers_required": 8,
+          "total_4k_mw": 750.3554
+        },
+        "first_infeasible_qubits": 261,
+        "limiting_factor": "4K_cooling_budget",
+        "max_feasible_qubits": 260
+      },
+      "sweep": [
+        {
+          "allowed_4k_mw": 750.0,
+          "feasible": true,
+          "fibers_required": 1,
+          "limiting_factor": null,
+          "link": {
+            "claim_boundary": "Packet sizes measured from this repo's encoder; rates and lane capacity are stated assumptions, not measured hardware.",
+            "downlink_bps": 48640000000.0,
+            "downlink_bytes_per_op": 76.0,
+            "downlink_frame_bytes": 73,
+            "downlink_lanes": 4,
+            "downlink_packets_per_cycle": 80.0,
+            "feasible": true,
+            "fibers_required": 1,
+            "lane_payload_bps": 14000000000.0,
+            "limiting_factor": null,
+            "max_fibers": 16,
+            "ops_per_packet": 1,
+            "packet_bytes": {
+              "measure_bytes": 88,
+              "run_macro_bytes": 73
+            },
+            "qubits": 16,
+            "total_bps": 49376000000.0,
+            "total_lanes": 5,
+            "uplink_bps": 736000000.0,
+            "uplink_lanes": 1
+          },
+          "power": {
+            "allowed_mw": 750.0,
+            "claim_boundary": "Analytical power sum from stated per-block assumptions; not a measured cryogenic load.",
+            "dominant_fraction": 0.5363,
+            "dominant_term": "fixed_control_mw",
+            "feasible": true,
+            "headroom_ratio": 8.0446,
+            "limiting_factor": null,
+            "macro_cache_kb": 64.0,
+            "qubits": 16,
+            "readout_lanes": 2,
+            "scenario": "optimistic",
+            "terms_mw": {
+              "fixed_control_mw": 50.0,
+              "macro_cache_mw": 3.2,
+              "optical_rx_mw": 0.0,
+              "optical_tx_mw": 0.0,
+              "readout_dsp_mw": 2.8,
+              "serdes_mw": 33.23,
+              "waveform_synthesis_mw": 4.0
+            },
+            "total_mw": 93.23
+          },
+          "qubits": 16,
+          "total_4k_mw": 93.23
+        },
+        {
+          "allowed_4k_mw": 750.0,
+          "feasible": true,
+          "fibers_required": 2,
+          "limiting_factor": null,
+          "link": {
+            "claim_boundary": "Packet sizes measured from this repo's encoder; rates and lane capacity are stated assumptions, not measured hardware.",
+            "downlink_bps": 194560000000.0,
+            "downlink_bytes_per_op": 76.0,
+            "downlink_frame_bytes": 73,
+            "downlink_lanes": 14,
+            "downlink_packets_per_cycle": 320.0,
+            "feasible": true,
+            "fibers_required": 2,
+            "lane_payload_bps": 14000000000.0,
+            "limiting_factor": null,
+            "max_fibers": 16,
+            "ops_per_packet": 1,
+            "packet_bytes": {
+              "measure_bytes": 88,
+              "run_macro_bytes": 73
+            },
+            "qubits": 64,
+            "total_bps": 195392000000.0,
+            "total_lanes": 15,
+            "uplink_bps": 832000000.0,
+            "uplink_lanes": 1
+          },
+          "power": {
+            "allowed_mw": 750.0,
+            "claim_boundary": "Analytical power sum from stated per-block assumptions; not a measured cryogenic load.",
+            "dominant_fraction": 0.5937,
+            "dominant_term": "serdes_mw",
+            "feasible": true,
+            "headroom_ratio": 3.386,
+            "limiting_factor": null,
+            "macro_cache_kb": 256.0,
+            "qubits": 64,
+            "readout_lanes": 8,
+            "scenario": "optimistic",
+            "terms_mw": {
+              "fixed_control_mw": 50.0,
+              "macro_cache_mw": 12.8,
+              "optical_rx_mw": 0.0,
+              "optical_tx_mw": 0.0,
+              "readout_dsp_mw": 11.2,
+              "serdes_mw": 131.4988,
+              "waveform_synthesis_mw": 16.0
+            },
+            "total_mw": 221.4988
+          },
+          "qubits": 64,
+          "total_4k_mw": 221.4988
+        },
+        {
+          "allowed_4k_mw": 750.0,
+          "feasible": true,
+          "fibers_required": 8,
+          "limiting_factor": null,
+          "link": {
+            "claim_boundary": "Packet sizes measured from this repo's encoder; rates and lane capacity are stated assumptions, not measured hardware.",
+            "downlink_bps": 778240000000.0,
+            "downlink_bytes_per_op": 76.0,
+            "downlink_frame_bytes": 73,
+            "downlink_lanes": 56,
+            "downlink_packets_per_cycle": 1280.0,
+            "feasible": true,
+            "fibers_required": 8,
+            "lane_payload_bps": 14000000000.0,
+            "limiting_factor": null,
+            "max_fibers": 16,
+            "ops_per_packet": 1,
+            "packet_bytes": {
+              "measure_bytes": 88,
+              "run_macro_bytes": 73
+            },
+            "qubits": 256,
+            "total_bps": 781568000000.0,
+            "total_lanes": 57,
+            "uplink_bps": 3328000000.0,
+            "uplink_lanes": 1
+          },
+          "power": {
+            "allowed_mw": 750.0,
+            "claim_boundary": "Analytical power sum from stated per-block assumptions; not a measured cryogenic load.",
+            "dominant_fraction": 0.7147,
+            "dominant_term": "serdes_mw",
+            "feasible": true,
+            "headroom_ratio": 1.019,
+            "limiting_factor": null,
+            "macro_cache_kb": 1024.0,
+            "qubits": 256,
+            "readout_lanes": 32,
+            "scenario": "optimistic",
+            "terms_mw": {
+              "fixed_control_mw": 50.0,
+              "macro_cache_mw": 51.2,
+              "optical_rx_mw": 0.0,
+              "optical_tx_mw": 0.0,
+              "readout_dsp_mw": 44.8,
+              "serdes_mw": 525.9953,
+              "waveform_synthesis_mw": 64.0
+            },
+            "total_mw": 735.9953
+          },
+          "qubits": 256,
+          "total_4k_mw": 735.9953
+        },
+        {
+          "allowed_4k_mw": 750.0,
+          "feasible": false,
+          "fibers_required": 28,
+          "limiting_factor": "both",
+          "link": {
+            "claim_boundary": "Packet sizes measured from this repo's encoder; rates and lane capacity are stated assumptions, not measured hardware.",
+            "downlink_bps": 3112960000000.0,
+            "downlink_bytes_per_op": 76.0,
+            "downlink_frame_bytes": 73,
+            "downlink_lanes": 223,
+            "downlink_packets_per_cycle": 5120.0,
+            "feasible": false,
+            "fibers_required": 28,
+            "lane_payload_bps": 14000000000.0,
+            "limiting_factor": "optical_feedthrough_count",
+            "max_fibers": 16,
+            "ops_per_packet": 1,
+            "packet_bytes": {
+              "measure_bytes": 88,
+              "run_macro_bytes": 73
+            },
+            "qubits": 1024,
+            "total_bps": 3126272000000.0,
+            "total_lanes": 224,
+            "uplink_bps": 13312000000.0,
+            "uplink_lanes": 1
+          },
+          "power": {
+            "allowed_mw": 750.0,
+            "claim_boundary": "Analytical power sum from stated per-block assumptions; not a measured cryogenic load.",
+            "dominant_fraction": 0.753,
+            "dominant_term": "serdes_mw",
+            "feasible": false,
+            "headroom_ratio": 0.2684,
+            "limiting_factor": "4K_cooling_budget",
+            "macro_cache_kb": 4096.0,
+            "qubits": 1024,
+            "readout_lanes": 128,
+            "scenario": "optimistic",
+            "terms_mw": {
+              "fixed_control_mw": 50.0,
+              "macro_cache_mw": 204.8,
+              "optical_rx_mw": 0.0,
+              "optical_tx_mw": 0.0,
+              "readout_dsp_mw": 179.2,
+              "serdes_mw": 2103.9811,
+              "waveform_synthesis_mw": 256.0
+            },
+            "total_mw": 2793.9811
+          },
+          "qubits": 1024,
+          "total_4k_mw": 2793.9811
+        },
+        {
+          "allowed_4k_mw": 750.0,
+          "feasible": false,
+          "fibers_required": 112,
+          "limiting_factor": "both",
+          "link": {
+            "claim_boundary": "Packet sizes measured from this repo's encoder; rates and lane capacity are stated assumptions, not measured hardware.",
+            "downlink_bps": 12451840000000.0,
+            "downlink_bytes_per_op": 76.0,
+            "downlink_frame_bytes": 73,
+            "downlink_lanes": 890,
+            "downlink_packets_per_cycle": 20480.0,
+            "feasible": false,
+            "fibers_required": 112,
+            "lane_payload_bps": 14000000000.0,
+            "limiting_factor": "optical_feedthrough_count",
+            "max_fibers": 16,
+            "ops_per_packet": 1,
+            "packet_bytes": {
+              "measure_bytes": 88,
+              "run_macro_bytes": 73
+            },
+            "qubits": 4096,
+            "total_bps": 12505088000000.0,
+            "total_lanes": 894,
+            "uplink_bps": 53248000000.0,
+            "uplink_lanes": 4
+          },
+          "power": {
+            "allowed_mw": 750.0,
+            "claim_boundary": "Analytical power sum from stated per-block assumptions; not a measured cryogenic load.",
+            "dominant_fraction": 0.7633,
+            "dominant_term": "serdes_mw",
+            "feasible": false,
+            "headroom_ratio": 0.068,
+            "limiting_factor": "4K_cooling_budget",
+            "macro_cache_kb": 16384.0,
+            "qubits": 4096,
+            "readout_lanes": 512,
+            "scenario": "optimistic",
+            "terms_mw": {
+              "fixed_control_mw": 50.0,
+              "macro_cache_mw": 819.2,
+              "optical_rx_mw": 0.0,
+              "optical_tx_mw": 0.0,
+              "readout_dsp_mw": 716.8,
+              "serdes_mw": 8415.9242,
+              "waveform_synthesis_mw": 1024.0
+            },
+            "total_mw": 11025.9242
+          },
+          "qubits": 4096,
+          "total_4k_mw": 11025.9242
+        }
+      ]
+    },
+    "optimistic_batched": {
+      "link_config": {
+        "authenticated": true,
+        "gate_packets_per_qubit_per_cycle": 4.0,
+        "lane_rate_gbps": 25.0,
+        "lanes_per_fiber": 8,
+        "line_code_efficiency": 0.8,
+        "max_fibers": 16,
+        "measure_packets_per_qubit_per_cycle": 1.0,
+        "ops_per_packet": 32,
+        "readout_bits_per_qubit": 2,
+        "readout_ops_per_packet": 64,
+        "syndrome_cycle_ns": 1000,
+        "utilization_target": 0.7
+      },
+      "power_config": {
+        "cooling_budget_w": 1.5,
+        "fixed_control_mw": 50.0,
+        "macro_cache_bytes_per_qubit": 4096,
+        "optical_rx_mw_per_lane": 0.0,
+        "optical_tx_mw_per_lane": 0.0,
+        "qubits_per_readout_lane": 8,
+        "readout_dsp_mw_per_lane": 1.4,
+        "scenario": "optimistic",
+        "serdes_pj_per_bit": 0.673,
+        "sram_mw_per_kb": 0.05,
+        "thermal_margin": 0.5,
+        "waveform_mw_per_qubit": 0.25
+      },
+      "scaling_limit": {
+        "first_failure": {
+          "allowed_4k_mw": 750.0,
+          "dominant_term": "serdes_mw",
+          "fibers_required": 3,
+          "total_4k_mw": 750.4929
+        },
+        "first_infeasible_qubits": 784,
+        "limiting_factor": "4K_cooling_budget",
+        "max_feasible_qubits": 783
+      },
+      "sweep": [
+        {
+          "allowed_4k_mw": 750.0,
+          "feasible": true,
+          "fibers_required": 1,
+          "limiting_factor": null,
+          "link": {
+            "claim_boundary": "Packet sizes measured from this repo's encoder; rates and lane capacity are stated assumptions, not measured hardware.",
+            "downlink_bps": 6368000000.0,
+            "downlink_bytes_per_op": 9.95,
+            "downlink_frame_bytes": 308,
+            "downlink_lanes": 1,
+            "downlink_packets_per_cycle": 3,
+            "feasible": true,
+            "fibers_required": 1,
+            "lane_payload_bps": 14000000000.0,
+            "limiting_factor": null,
+            "max_fibers": 16,
+            "ops_per_packet": 32,
+            "packet_bytes": {
+              "measure_bytes": 88,
+              "run_macro_bytes": 73
+            },
+            "qubits": 16,
+            "total_bps": 7104000000.0,
+            "total_lanes": 2,
+            "uplink_bps": 736000000.0,
+            "uplink_lanes": 1
+          },
+          "power": {
+            "allowed_mw": 750.0,
+            "claim_boundary": "Analytical power sum from stated per-block assumptions; not a measured cryogenic load.",
+            "dominant_fraction": 0.7718,
+            "dominant_term": "fixed_control_mw",
+            "feasible": true,
+            "headroom_ratio": 11.5775,
+            "limiting_factor": null,
+            "macro_cache_kb": 64.0,
+            "qubits": 16,
+            "readout_lanes": 2,
+            "scenario": "optimistic",
+            "terms_mw": {
+              "fixed_control_mw": 50.0,
+              "macro_cache_mw": 3.2,
+              "optical_rx_mw": 0.0,
+              "optical_tx_mw": 0.0,
+              "readout_dsp_mw": 2.8,
+              "serdes_mw": 4.781,
+              "waveform_synthesis_mw": 4.0
+            },
+            "total_mw": 64.781
+          },
+          "qubits": 16,
+          "total_4k_mw": 64.781
+        },
+        {
+          "allowed_4k_mw": 750.0,
+          "feasible": true,
+          "fibers_required": 1,
+          "limiting_factor": null,
+          "link": {
+            "claim_boundary": "Packet sizes measured from this repo's encoder; rates and lane capacity are stated assumptions, not measured hardware.",
+            "downlink_bps": 24640000000.0,
+            "downlink_bytes_per_op": 9.625,
+            "downlink_frame_bytes": 308,
+            "downlink_lanes": 2,
+            "downlink_packets_per_cycle": 10,
+            "feasible": true,
+            "fibers_required": 1,
+            "lane_payload_bps": 14000000000.0,
+            "limiting_factor": null,
+            "max_fibers": 16,
+            "ops_per_packet": 32,
+            "packet_bytes": {
+              "measure_bytes": 88,
+              "run_macro_bytes": 73
+            },
+            "qubits": 64,
+            "total_bps": 25472000000.0,
+            "total_lanes": 3,
+            "uplink_bps": 832000000.0,
+            "uplink_lanes": 1
+          },
+          "power": {
+            "allowed_mw": 750.0,
+            "claim_boundary": "Analytical power sum from stated per-block assumptions; not a measured cryogenic load.",
+            "dominant_fraction": 0.4667,
+            "dominant_term": "fixed_control_mw",
+            "feasible": true,
+            "headroom_ratio": 7.0,
+            "limiting_factor": null,
+            "macro_cache_kb": 256.0,
+            "qubits": 64,
+            "readout_lanes": 8,
+            "scenario": "optimistic",
+            "terms_mw": {
+              "fixed_control_mw": 50.0,
+              "macro_cache_mw": 12.8,
+              "optical_rx_mw": 0.0,
+              "optical_tx_mw": 0.0,
+              "readout_dsp_mw": 11.2,
+              "serdes_mw": 17.1427,
+              "waveform_synthesis_mw": 16.0
+            },
+            "total_mw": 107.1427
+          },
+          "qubits": 64,
+          "total_4k_mw": 107.1427
+        },
+        {
+          "allowed_4k_mw": 750.0,
+          "feasible": true,
+          "fibers_required": 2,
+          "limiting_factor": null,
+          "link": {
+            "claim_boundary": "Packet sizes measured from this repo's encoder; rates and lane capacity are stated assumptions, not measured hardware.",
+            "downlink_bps": 98560000000.0,
+            "downlink_bytes_per_op": 9.625,
+            "downlink_frame_bytes": 308,
+            "downlink_lanes": 8,
+            "downlink_packets_per_cycle": 40,
+            "feasible": true,
+            "fibers_required": 2,
+            "lane_payload_bps": 14000000000.0,
+            "limiting_factor": null,
+            "max_fibers": 16,
+            "ops_per_packet": 32,
+            "packet_bytes": {
+              "measure_bytes": 88,
+              "run_macro_bytes": 73
+            },
+            "qubits": 256,
+            "total_bps": 101888000000.0,
+            "total_lanes": 9,
+            "uplink_bps": 3328000000.0,
+            "uplink_lanes": 1
+          },
+          "power": {
+            "allowed_mw": 750.0,
+            "claim_boundary": "Analytical power sum from stated per-block assumptions; not a measured cryogenic load.",
+            "dominant_fraction": 0.2462,
+            "dominant_term": "serdes_mw",
+            "feasible": true,
+            "headroom_ratio": 2.6923,
+            "limiting_factor": null,
+            "macro_cache_kb": 1024.0,
+            "qubits": 256,
+            "readout_lanes": 32,
+            "scenario": "optimistic",
+            "terms_mw": {
+              "fixed_control_mw": 50.0,
+              "macro_cache_mw": 51.2,
+              "optical_rx_mw": 0.0,
+              "optical_tx_mw": 0.0,
+              "readout_dsp_mw": 44.8,
+              "serdes_mw": 68.5706,
+              "waveform_synthesis_mw": 64.0
+            },
+            "total_mw": 278.5706
+          },
+          "qubits": 256,
+          "total_4k_mw": 278.5706
+        },
+        {
+          "allowed_4k_mw": 750.0,
+          "feasible": false,
+          "fibers_required": 4,
+          "limiting_factor": "4K_cooling_budget",
+          "link": {
+            "claim_boundary": "Packet sizes measured from this repo's encoder; rates and lane capacity are stated assumptions, not measured hardware.",
+            "downlink_bps": 394240000000.0,
+            "downlink_bytes_per_op": 9.625,
+            "downlink_frame_bytes": 308,
+            "downlink_lanes": 29,
+            "downlink_packets_per_cycle": 160,
+            "feasible": true,
+            "fibers_required": 4,
+            "lane_payload_bps": 14000000000.0,
+            "limiting_factor": null,
+            "max_fibers": 16,
+            "ops_per_packet": 32,
+            "packet_bytes": {
+              "measure_bytes": 88,
+              "run_macro_bytes": 73
+            },
+            "qubits": 1024,
+            "total_bps": 407552000000.0,
+            "total_lanes": 30,
+            "uplink_bps": 13312000000.0,
+            "uplink_lanes": 1
+          },
+          "power": {
+            "allowed_mw": 750.0,
+            "claim_boundary": "Analytical power sum from stated per-block assumptions; not a measured cryogenic load.",
+            "dominant_fraction": 0.2844,
+            "dominant_term": "serdes_mw",
+            "feasible": false,
+            "headroom_ratio": 0.7778,
+            "limiting_factor": "4K_cooling_budget",
+            "macro_cache_kb": 4096.0,
+            "qubits": 1024,
+            "readout_lanes": 128,
+            "scenario": "optimistic",
+            "terms_mw": {
+              "fixed_control_mw": 50.0,
+              "macro_cache_mw": 204.8,
+              "optical_rx_mw": 0.0,
+              "optical_tx_mw": 0.0,
+              "readout_dsp_mw": 179.2,
+              "serdes_mw": 274.2825,
+              "waveform_synthesis_mw": 256.0
+            },
+            "total_mw": 964.2825
+          },
+          "qubits": 1024,
+          "total_4k_mw": 964.2825
+        },
+        {
+          "allowed_4k_mw": 750.0,
+          "feasible": false,
+          "fibers_required": 15,
+          "limiting_factor": "4K_cooling_budget",
+          "link": {
+            "claim_boundary": "Packet sizes measured from this repo's encoder; rates and lane capacity are stated assumptions, not measured hardware.",
+            "downlink_bps": 1576960000000.0,
+            "downlink_bytes_per_op": 9.625,
+            "downlink_frame_bytes": 308,
+            "downlink_lanes": 113,
+            "downlink_packets_per_cycle": 640,
+            "feasible": true,
+            "fibers_required": 15,
+            "lane_payload_bps": 14000000000.0,
+            "limiting_factor": null,
+            "max_fibers": 16,
+            "ops_per_packet": 32,
+            "packet_bytes": {
+              "measure_bytes": 88,
+              "run_macro_bytes": 73
+            },
+            "qubits": 4096,
+            "total_bps": 1630208000000.0,
+            "total_lanes": 117,
+            "uplink_bps": 53248000000.0,
+            "uplink_lanes": 4
+          },
+          "power": {
+            "allowed_mw": 750.0,
+            "claim_boundary": "Analytical power sum from stated per-block assumptions; not a measured cryogenic load.",
+            "dominant_fraction": 0.296,
+            "dominant_term": "serdes_mw",
+            "feasible": false,
+            "headroom_ratio": 0.2023,
+            "limiting_factor": "4K_cooling_budget",
+            "macro_cache_kb": 16384.0,
+            "qubits": 4096,
+            "readout_lanes": 512,
+            "scenario": "optimistic",
+            "terms_mw": {
+              "fixed_control_mw": 50.0,
+              "macro_cache_mw": 819.2,
+              "optical_rx_mw": 0.0,
+              "optical_tx_mw": 0.0,
+              "readout_dsp_mw": 716.8,
+              "serdes_mw": 1097.13,
+              "waveform_synthesis_mw": 1024.0
+            },
+            "total_mw": 3707.13
+          },
+          "qubits": 4096,
+          "total_4k_mw": 3707.13
+        }
+      ]
+    },
+    "realistic": {
+      "link_config": {
+        "authenticated": true,
+        "gate_packets_per_qubit_per_cycle": 4.0,
+        "lane_rate_gbps": 25.0,
+        "lanes_per_fiber": 8,
+        "line_code_efficiency": 0.8,
+        "max_fibers": 16,
+        "measure_packets_per_qubit_per_cycle": 1.0,
+        "ops_per_packet": 1,
+        "readout_bits_per_qubit": 2,
+        "readout_ops_per_packet": 64,
+        "syndrome_cycle_ns": 1000,
+        "utilization_target": 0.7
+      },
+      "power_config": {
+        "cooling_budget_w": 1.5,
+        "fixed_control_mw": 200.0,
+        "macro_cache_bytes_per_qubit": 4096,
+        "optical_rx_mw_per_lane": 0.0,
+        "optical_tx_mw_per_lane": 0.0,
+        "qubits_per_readout_lane": 8,
+        "readout_dsp_mw_per_lane": 15.0,
+        "scenario": "realistic",
+        "serdes_pj_per_bit": 1.6,
+        "sram_mw_per_kb": 0.05,
+        "thermal_margin": 0.5,
+        "waveform_mw_per_qubit": 23.0
+      },
+      "scaling_limit": {
+        "first_failure": {
+          "allowed_4k_mw": 750.0,
+          "dominant_term": "waveform_synthesis_mw",
+          "fibers_required": 1,
+          "total_4k_mw": 751.336
+        },
+        "first_infeasible_qubits": 18,
+        "limiting_factor": "4K_cooling_budget",
+        "max_feasible_qubits": 17
+      },
+      "sweep": [
+        {
+          "allowed_4k_mw": 750.0,
+          "feasible": true,
+          "fibers_required": 1,
+          "limiting_factor": null,
+          "link": {
+            "claim_boundary": "Packet sizes measured from this repo's encoder; rates and lane capacity are stated assumptions, not measured hardware.",
+            "downlink_bps": 48640000000.0,
+            "downlink_bytes_per_op": 76.0,
+            "downlink_frame_bytes": 73,
+            "downlink_lanes": 4,
+            "downlink_packets_per_cycle": 80.0,
+            "feasible": true,
+            "fibers_required": 1,
+            "lane_payload_bps": 14000000000.0,
+            "limiting_factor": null,
+            "max_fibers": 16,
+            "ops_per_packet": 1,
+            "packet_bytes": {
+              "measure_bytes": 88,
+              "run_macro_bytes": 73
+            },
+            "qubits": 16,
+            "total_bps": 49376000000.0,
+            "total_lanes": 5,
+            "uplink_bps": 736000000.0,
+            "uplink_lanes": 1
+          },
+          "power": {
+            "allowed_mw": 750.0,
+            "claim_boundary": "Analytical power sum from stated per-block assumptions; not a measured cryogenic load.",
+            "dominant_fraction": 0.541,
+            "dominant_term": "waveform_synthesis_mw",
+            "feasible": true,
+            "headroom_ratio": 1.1026,
+            "limiting_factor": null,
+            "macro_cache_kb": 64.0,
+            "qubits": 16,
+            "readout_lanes": 2,
+            "scenario": "realistic",
+            "terms_mw": {
+              "fixed_control_mw": 200.0,
+              "macro_cache_mw": 3.2,
+              "optical_rx_mw": 0.0,
+              "optical_tx_mw": 0.0,
+              "readout_dsp_mw": 30.0,
+              "serdes_mw": 79.0016,
+              "waveform_synthesis_mw": 368.0
+            },
+            "total_mw": 680.2016
+          },
+          "qubits": 16,
+          "total_4k_mw": 680.2016
+        },
+        {
+          "allowed_4k_mw": 750.0,
+          "feasible": false,
+          "fibers_required": 2,
+          "limiting_factor": "4K_cooling_budget",
+          "link": {
+            "claim_boundary": "Packet sizes measured from this repo's encoder; rates and lane capacity are stated assumptions, not measured hardware.",
+            "downlink_bps": 194560000000.0,
+            "downlink_bytes_per_op": 76.0,
+            "downlink_frame_bytes": 73,
+            "downlink_lanes": 14,
+            "downlink_packets_per_cycle": 320.0,
+            "feasible": true,
+            "fibers_required": 2,
+            "lane_payload_bps": 14000000000.0,
+            "limiting_factor": null,
+            "max_fibers": 16,
+            "ops_per_packet": 1,
+            "packet_bytes": {
+              "measure_bytes": 88,
+              "run_macro_bytes": 73
+            },
+            "qubits": 64,
+            "total_bps": 195392000000.0,
+            "total_lanes": 15,
+            "uplink_bps": 832000000.0,
+            "uplink_lanes": 1
+          },
+          "power": {
+            "allowed_mw": 750.0,
+            "claim_boundary": "Analytical power sum from stated per-block assumptions; not a measured cryogenic load.",
+            "dominant_fraction": 0.6952,
+            "dominant_term": "waveform_synthesis_mw",
+            "feasible": false,
+            "headroom_ratio": 0.3542,
+            "limiting_factor": "4K_cooling_budget",
+            "macro_cache_kb": 256.0,
+            "qubits": 64,
+            "readout_lanes": 8,
+            "scenario": "realistic",
+            "terms_mw": {
+              "fixed_control_mw": 200.0,
+              "macro_cache_mw": 12.8,
+              "optical_rx_mw": 0.0,
+              "optical_tx_mw": 0.0,
+              "readout_dsp_mw": 120.0,
+              "serdes_mw": 312.6272,
+              "waveform_synthesis_mw": 1472.0
+            },
+            "total_mw": 2117.4272
+          },
+          "qubits": 64,
+          "total_4k_mw": 2117.4272
+        },
+        {
+          "allowed_4k_mw": 750.0,
+          "feasible": false,
+          "fibers_required": 8,
+          "limiting_factor": "4K_cooling_budget",
+          "link": {
+            "claim_boundary": "Packet sizes measured from this repo's encoder; rates and lane capacity are stated assumptions, not measured hardware.",
+            "downlink_bps": 778240000000.0,
+            "downlink_bytes_per_op": 76.0,
+            "downlink_frame_bytes": 73,
+            "downlink_lanes": 56,
+            "downlink_packets_per_cycle": 1280.0,
+            "feasible": true,
+            "fibers_required": 8,
+            "lane_payload_bps": 14000000000.0,
+            "limiting_factor": null,
+            "max_fibers": 16,
+            "ops_per_packet": 1,
+            "packet_bytes": {
+              "measure_bytes": 88,
+              "run_macro_bytes": 73
+            },
+            "qubits": 256,
+            "total_bps": 781568000000.0,
+            "total_lanes": 57,
+            "uplink_bps": 3328000000.0,
+            "uplink_lanes": 1
+          },
+          "power": {
+            "allowed_mw": 750.0,
+            "claim_boundary": "Analytical power sum from stated per-block assumptions; not a measured cryogenic load.",
+            "dominant_fraction": 0.7482,
+            "dominant_term": "waveform_synthesis_mw",
+            "feasible": false,
+            "headroom_ratio": 0.0953,
+            "limiting_factor": "4K_cooling_budget",
+            "macro_cache_kb": 1024.0,
+            "qubits": 256,
+            "readout_lanes": 32,
+            "scenario": "realistic",
+            "terms_mw": {
+              "fixed_control_mw": 200.0,
+              "macro_cache_mw": 51.2,
+              "optical_rx_mw": 0.0,
+              "optical_tx_mw": 0.0,
+              "readout_dsp_mw": 480.0,
+              "serdes_mw": 1250.5088,
+              "waveform_synthesis_mw": 5888.0
+            },
+            "total_mw": 7869.7088
+          },
+          "qubits": 256,
+          "total_4k_mw": 7869.7088
+        },
+        {
+          "allowed_4k_mw": 750.0,
+          "feasible": false,
+          "fibers_required": 28,
+          "limiting_factor": "both",
+          "link": {
+            "claim_boundary": "Packet sizes measured from this repo's encoder; rates and lane capacity are stated assumptions, not measured hardware.",
+            "downlink_bps": 3112960000000.0,
+            "downlink_bytes_per_op": 76.0,
+            "downlink_frame_bytes": 73,
+            "downlink_lanes": 223,
+            "downlink_packets_per_cycle": 5120.0,
+            "feasible": false,
+            "fibers_required": 28,
+            "lane_payload_bps": 14000000000.0,
+            "limiting_factor": "optical_feedthrough_count",
+            "max_fibers": 16,
+            "ops_per_packet": 1,
+            "packet_bytes": {
+              "measure_bytes": 88,
+              "run_macro_bytes": 73
+            },
+            "qubits": 1024,
+            "total_bps": 3126272000000.0,
+            "total_lanes": 224,
+            "uplink_bps": 13312000000.0,
+            "uplink_lanes": 1
+          },
+          "power": {
+            "allowed_mw": 750.0,
+            "claim_boundary": "Analytical power sum from stated per-block assumptions; not a measured cryogenic load.",
+            "dominant_fraction": 0.7627,
+            "dominant_term": "waveform_synthesis_mw",
+            "feasible": false,
+            "headroom_ratio": 0.0243,
+            "limiting_factor": "4K_cooling_budget",
+            "macro_cache_kb": 4096.0,
+            "qubits": 1024,
+            "readout_lanes": 128,
+            "scenario": "realistic",
+            "terms_mw": {
+              "fixed_control_mw": 200.0,
+              "macro_cache_mw": 204.8,
+              "optical_rx_mw": 0.0,
+              "optical_tx_mw": 0.0,
+              "readout_dsp_mw": 1920.0,
+              "serdes_mw": 5002.0352,
+              "waveform_synthesis_mw": 23552.0
+            },
+            "total_mw": 30878.8352
+          },
+          "qubits": 1024,
+          "total_4k_mw": 30878.8352
+        },
+        {
+          "allowed_4k_mw": 750.0,
+          "feasible": false,
+          "fibers_required": 112,
+          "limiting_factor": "both",
+          "link": {
+            "claim_boundary": "Packet sizes measured from this repo's encoder; rates and lane capacity are stated assumptions, not measured hardware.",
+            "downlink_bps": 12451840000000.0,
+            "downlink_bytes_per_op": 76.0,
+            "downlink_frame_bytes": 73,
+            "downlink_lanes": 890,
+            "downlink_packets_per_cycle": 20480.0,
+            "feasible": false,
+            "fibers_required": 112,
+            "lane_payload_bps": 14000000000.0,
+            "limiting_factor": "optical_feedthrough_count",
+            "max_fibers": 16,
+            "ops_per_packet": 1,
+            "packet_bytes": {
+              "measure_bytes": 88,
+              "run_macro_bytes": 73
+            },
+            "qubits": 4096,
+            "total_bps": 12505088000000.0,
+            "total_lanes": 894,
+            "uplink_bps": 53248000000.0,
+            "uplink_lanes": 4
+          },
+          "power": {
+            "allowed_mw": 750.0,
+            "claim_boundary": "Analytical power sum from stated per-block assumptions; not a measured cryogenic load.",
+            "dominant_fraction": 0.7664,
+            "dominant_term": "waveform_synthesis_mw",
+            "feasible": false,
+            "headroom_ratio": 0.0061,
+            "limiting_factor": "4K_cooling_budget",
+            "macro_cache_kb": 16384.0,
+            "qubits": 4096,
+            "readout_lanes": 512,
+            "scenario": "realistic",
+            "terms_mw": {
+              "fixed_control_mw": 200.0,
+              "macro_cache_mw": 819.2,
+              "optical_rx_mw": 0.0,
+              "optical_tx_mw": 0.0,
+              "readout_dsp_mw": 7680.0,
+              "serdes_mw": 20008.1408,
+              "waveform_synthesis_mw": 94208.0
+            },
+            "total_mw": 122915.3408
+          },
+          "qubits": 4096,
+          "total_4k_mw": 122915.3408
+        }
+      ]
+    },
+    "realistic_batched": {
+      "link_config": {
+        "authenticated": true,
+        "gate_packets_per_qubit_per_cycle": 4.0,
+        "lane_rate_gbps": 25.0,
+        "lanes_per_fiber": 8,
+        "line_code_efficiency": 0.8,
+        "max_fibers": 16,
+        "measure_packets_per_qubit_per_cycle": 1.0,
+        "ops_per_packet": 32,
+        "readout_bits_per_qubit": 2,
+        "readout_ops_per_packet": 64,
+        "syndrome_cycle_ns": 1000,
+        "utilization_target": 0.7
+      },
+      "power_config": {
+        "cooling_budget_w": 1.5,
+        "fixed_control_mw": 200.0,
+        "macro_cache_bytes_per_qubit": 4096,
+        "optical_rx_mw_per_lane": 0.0,
+        "optical_tx_mw_per_lane": 0.0,
+        "qubits_per_readout_lane": 8,
+        "readout_dsp_mw_per_lane": 15.0,
+        "scenario": "realistic",
+        "serdes_pj_per_bit": 1.6,
+        "sram_mw_per_kb": 0.05,
+        "thermal_margin": 0.5,
+        "waveform_mw_per_qubit": 23.0
+      },
+      "scaling_limit": {
+        "first_failure": {
+          "allowed_4k_mw": 750.0,
+          "dominant_term": "waveform_synthesis_mw",
+          "fibers_required": 1,
+          "total_4k_mw": 770.5232
+        },
+        "first_infeasible_qubits": 22,
+        "limiting_factor": "4K_cooling_budget",
+        "max_feasible_qubits": 21
+      },
+      "sweep": [
+        {
+          "allowed_4k_mw": 750.0,
+          "feasible": true,
+          "fibers_required": 1,
+          "limiting_factor": null,
+          "link": {
+            "claim_boundary": "Packet sizes measured from this repo's encoder; rates and lane capacity are stated assumptions, not measured hardware.",
+            "downlink_bps": 6368000000.0,
+            "downlink_bytes_per_op": 9.95,
+            "downlink_frame_bytes": 308,
+            "downlink_lanes": 1,
+            "downlink_packets_per_cycle": 3,
+            "feasible": true,
+            "fibers_required": 1,
+            "lane_payload_bps": 14000000000.0,
+            "limiting_factor": null,
+            "max_fibers": 16,
+            "ops_per_packet": 32,
+            "packet_bytes": {
+              "measure_bytes": 88,
+              "run_macro_bytes": 73
+            },
+            "qubits": 16,
+            "total_bps": 7104000000.0,
+            "total_lanes": 2,
+            "uplink_bps": 736000000.0,
+            "uplink_lanes": 1
+          },
+          "power": {
+            "allowed_mw": 750.0,
+            "claim_boundary": "Analytical power sum from stated per-block assumptions; not a measured cryogenic load.",
+            "dominant_fraction": 0.6008,
+            "dominant_term": "waveform_synthesis_mw",
+            "feasible": true,
+            "headroom_ratio": 1.2244,
+            "limiting_factor": null,
+            "macro_cache_kb": 64.0,
+            "qubits": 16,
+            "readout_lanes": 2,
+            "scenario": "realistic",
+            "terms_mw": {
+              "fixed_control_mw": 200.0,
+              "macro_cache_mw": 3.2,
+              "optical_rx_mw": 0.0,
+              "optical_tx_mw": 0.0,
+              "readout_dsp_mw": 30.0,
+              "serdes_mw": 11.3664,
+              "waveform_synthesis_mw": 368.0
+            },
+            "total_mw": 612.5664
+          },
+          "qubits": 16,
+          "total_4k_mw": 612.5664
+        },
+        {
+          "allowed_4k_mw": 750.0,
+          "feasible": false,
+          "fibers_required": 1,
+          "limiting_factor": "4K_cooling_budget",
+          "link": {
+            "claim_boundary": "Packet sizes measured from this repo's encoder; rates and lane capacity are stated assumptions, not measured hardware.",
+            "downlink_bps": 24640000000.0,
+            "downlink_bytes_per_op": 9.625,
+            "downlink_frame_bytes": 308,
+            "downlink_lanes": 2,
+            "downlink_packets_per_cycle": 10,
+            "feasible": true,
+            "fibers_required": 1,
+            "lane_payload_bps": 14000000000.0,
+            "limiting_factor": null,
+            "max_fibers": 16,
+            "ops_per_packet": 32,
+            "packet_bytes": {
+              "measure_bytes": 88,
+              "run_macro_bytes": 73
+            },
+            "qubits": 64,
+            "total_bps": 25472000000.0,
+            "total_lanes": 3,
+            "uplink_bps": 832000000.0,
+            "uplink_lanes": 1
+          },
+          "power": {
+            "allowed_mw": 750.0,
+            "claim_boundary": "Analytical power sum from stated per-block assumptions; not a measured cryogenic load.",
+            "dominant_fraction": 0.7976,
+            "dominant_term": "waveform_synthesis_mw",
+            "feasible": false,
+            "headroom_ratio": 0.4064,
+            "limiting_factor": "4K_cooling_budget",
+            "macro_cache_kb": 256.0,
+            "qubits": 64,
+            "readout_lanes": 8,
+            "scenario": "realistic",
+            "terms_mw": {
+              "fixed_control_mw": 200.0,
+              "macro_cache_mw": 12.8,
+              "optical_rx_mw": 0.0,
+              "optical_tx_mw": 0.0,
+              "readout_dsp_mw": 120.0,
+              "serdes_mw": 40.7552,
+              "waveform_synthesis_mw": 1472.0
+            },
+            "total_mw": 1845.5552
+          },
+          "qubits": 64,
+          "total_4k_mw": 1845.5552
+        },
+        {
+          "allowed_4k_mw": 750.0,
+          "feasible": false,
+          "fibers_required": 2,
+          "limiting_factor": "4K_cooling_budget",
+          "link": {
+            "claim_boundary": "Packet sizes measured from this repo's encoder; rates and lane capacity are stated assumptions, not measured hardware.",
+            "downlink_bps": 98560000000.0,
+            "downlink_bytes_per_op": 9.625,
+            "downlink_frame_bytes": 308,
+            "downlink_lanes": 8,
+            "downlink_packets_per_cycle": 40,
+            "feasible": true,
+            "fibers_required": 2,
+            "lane_payload_bps": 14000000000.0,
+            "limiting_factor": null,
+            "max_fibers": 16,
+            "ops_per_packet": 32,
+            "packet_bytes": {
+              "measure_bytes": 88,
+              "run_macro_bytes": 73
+            },
+            "qubits": 256,
+            "total_bps": 101888000000.0,
+            "total_lanes": 9,
+            "uplink_bps": 3328000000.0,
+            "uplink_lanes": 1
+          },
+          "power": {
+            "allowed_mw": 750.0,
+            "claim_boundary": "Analytical power sum from stated per-block assumptions; not a measured cryogenic load.",
+            "dominant_fraction": 0.8682,
+            "dominant_term": "waveform_synthesis_mw",
+            "feasible": false,
+            "headroom_ratio": 0.1106,
+            "limiting_factor": "4K_cooling_budget",
+            "macro_cache_kb": 1024.0,
+            "qubits": 256,
+            "readout_lanes": 32,
+            "scenario": "realistic",
+            "terms_mw": {
+              "fixed_control_mw": 200.0,
+              "macro_cache_mw": 51.2,
+              "optical_rx_mw": 0.0,
+              "optical_tx_mw": 0.0,
+              "readout_dsp_mw": 480.0,
+              "serdes_mw": 163.0208,
+              "waveform_synthesis_mw": 5888.0
+            },
+            "total_mw": 6782.2208
+          },
+          "qubits": 256,
+          "total_4k_mw": 6782.2208
+        },
+        {
+          "allowed_4k_mw": 750.0,
+          "feasible": false,
+          "fibers_required": 4,
+          "limiting_factor": "4K_cooling_budget",
+          "link": {
+            "claim_boundary": "Packet sizes measured from this repo's encoder; rates and lane capacity are stated assumptions, not measured hardware.",
+            "downlink_bps": 394240000000.0,
+            "downlink_bytes_per_op": 9.625,
+            "downlink_frame_bytes": 308,
+            "downlink_lanes": 29,
+            "downlink_packets_per_cycle": 160,
+            "feasible": true,
+            "fibers_required": 4,
+            "lane_payload_bps": 14000000000.0,
+            "limiting_factor": null,
+            "max_fibers": 16,
+            "ops_per_packet": 32,
+            "packet_bytes": {
+              "measure_bytes": 88,
+              "run_macro_bytes": 73
+            },
+            "qubits": 1024,
+            "total_bps": 407552000000.0,
+            "total_lanes": 30,
+            "uplink_bps": 13312000000.0,
+            "uplink_lanes": 1
+          },
+          "power": {
+            "allowed_mw": 750.0,
+            "claim_boundary": "Analytical power sum from stated per-block assumptions; not a measured cryogenic load.",
+            "dominant_fraction": 0.8878,
+            "dominant_term": "waveform_synthesis_mw",
+            "feasible": false,
+            "headroom_ratio": 0.0283,
+            "limiting_factor": "4K_cooling_budget",
+            "macro_cache_kb": 4096.0,
+            "qubits": 1024,
+            "readout_lanes": 128,
+            "scenario": "realistic",
+            "terms_mw": {
+              "fixed_control_mw": 200.0,
+              "macro_cache_mw": 204.8,
+              "optical_rx_mw": 0.0,
+              "optical_tx_mw": 0.0,
+              "readout_dsp_mw": 1920.0,
+              "serdes_mw": 652.0832,
+              "waveform_synthesis_mw": 23552.0
+            },
+            "total_mw": 26528.8832
+          },
+          "qubits": 1024,
+          "total_4k_mw": 26528.8832
+        },
+        {
+          "allowed_4k_mw": 750.0,
+          "feasible": false,
+          "fibers_required": 15,
+          "limiting_factor": "4K_cooling_budget",
+          "link": {
+            "claim_boundary": "Packet sizes measured from this repo's encoder; rates and lane capacity are stated assumptions, not measured hardware.",
+            "downlink_bps": 1576960000000.0,
+            "downlink_bytes_per_op": 9.625,
+            "downlink_frame_bytes": 308,
+            "downlink_lanes": 113,
+            "downlink_packets_per_cycle": 640,
+            "feasible": true,
+            "fibers_required": 15,
+            "lane_payload_bps": 14000000000.0,
+            "limiting_factor": null,
+            "max_fibers": 16,
+            "ops_per_packet": 32,
+            "packet_bytes": {
+              "measure_bytes": 88,
+              "run_macro_bytes": 73
+            },
+            "qubits": 4096,
+            "total_bps": 1630208000000.0,
+            "total_lanes": 117,
+            "uplink_bps": 53248000000.0,
+            "uplink_lanes": 4
+          },
+          "power": {
+            "allowed_mw": 750.0,
+            "claim_boundary": "Analytical power sum from stated per-block assumptions; not a measured cryogenic load.",
+            "dominant_fraction": 0.8928,
+            "dominant_term": "waveform_synthesis_mw",
+            "feasible": false,
+            "headroom_ratio": 0.0071,
+            "limiting_factor": "4K_cooling_budget",
+            "macro_cache_kb": 16384.0,
+            "qubits": 4096,
+            "readout_lanes": 512,
+            "scenario": "realistic",
+            "terms_mw": {
+              "fixed_control_mw": 200.0,
+              "macro_cache_mw": 819.2,
+              "optical_rx_mw": 0.0,
+              "optical_tx_mw": 0.0,
+              "readout_dsp_mw": 7680.0,
+              "serdes_mw": 2608.3328,
+              "waveform_synthesis_mw": 94208.0
+            },
+            "total_mw": 105515.5328
+          },
+          "qubits": 4096,
+          "total_4k_mw": 105515.5328
+        }
+      ]
+    }
+  },
+  "sensitivity": [
+    {
+      "baseline_limit_qubits": 17,
+      "baseline_value": 1.5,
+      "factor": 10.0,
+      "limit_gain": 14.294,
+      "parameter": "power.cooling_budget_w",
+      "perturbed_limit_qubits": 243,
+      "perturbed_value": 15.0
+    },
+    {
+      "baseline_limit_qubits": 17,
+      "baseline_value": 23.0,
+      "factor": 0.1,
+      "limit_gain": 3.412,
+      "parameter": "power.waveform_mw_per_qubit",
+      "perturbed_limit_qubits": 58,
+      "perturbed_value": 2.3000000000000003
+    },
+    {
+      "baseline_limit_qubits": 17,
+      "baseline_value": 200.0,
+      "factor": 0.1,
+      "limit_gain": 1.412,
+      "parameter": "power.fixed_control_mw",
+      "perturbed_limit_qubits": 24,
+      "perturbed_value": 20.0
+    },
+    {
+      "baseline_limit_qubits": 17,
+      "baseline_value": 1.6,
+      "factor": 0.1,
+      "limit_gain": 1.235,
+      "parameter": "power.serdes_pj_per_bit",
+      "perturbed_limit_qubits": 21,
+      "perturbed_value": 0.16000000000000003
+    },
+    {
+      "baseline_limit_qubits": 17,
+      "baseline_value": 1,
+      "factor": 16.0,
+      "limit_gain": 1.235,
+      "parameter": "link.ops_per_packet",
+      "perturbed_limit_qubits": 21,
+      "perturbed_value": 16
+    },
+    {
+      "baseline_limit_qubits": 17,
+      "baseline_value": 1000,
+      "factor": 10.0,
+      "limit_gain": 1.235,
+      "parameter": "link.syndrome_cycle_ns",
+      "perturbed_limit_qubits": 21,
+      "perturbed_value": 10000
+    },
+    {
+      "baseline_limit_qubits": 17,
+      "baseline_value": 0.05,
+      "factor": 0.1,
+      "limit_gain": 1.059,
+      "parameter": "power.sram_mw_per_kb",
+      "perturbed_limit_qubits": 18,
+      "perturbed_value": 0.005000000000000001
+    },
+    {
+      "baseline_limit_qubits": 17,
+      "baseline_value": 0.0,
+      "factor": 0.1,
+      "limit_gain": 1.0,
+      "parameter": "power.optical_rx_mw_per_lane",
+      "perturbed_limit_qubits": 17,
+      "perturbed_value": 0.0
+    },
+    {
+      "baseline_limit_qubits": 17,
+      "baseline_value": 0.0,
+      "factor": 0.1,
+      "limit_gain": 1.0,
+      "parameter": "power.optical_tx_mw_per_lane",
+      "perturbed_limit_qubits": 17,
+      "perturbed_value": 0.0
+    },
+    {
+      "baseline_limit_qubits": 17,
+      "baseline_value": 25.0,
+      "factor": 10.0,
+      "limit_gain": 1.0,
+      "parameter": "link.lane_rate_gbps",
+      "perturbed_limit_qubits": 17,
+      "perturbed_value": 250.0
+    },
+    {
+      "baseline_limit_qubits": 17,
+      "baseline_value": 16,
+      "factor": 10.0,
+      "limit_gain": 1.0,
+      "parameter": "link.max_fibers",
+      "perturbed_limit_qubits": 17,
+      "perturbed_value": 160
+    }
+  ],
+  "streaming_strawman": [
+    {
+      "note": "Raw-sample streaming, no macro cache. Included to show what macro caching buys.",
+      "qubits": 16,
+      "streaming_bps": 448000000000.0,
+      "streaming_tbps": 0.448
+    },
+    {
+      "note": "Raw-sample streaming, no macro cache. Included to show what macro caching buys.",
+      "qubits": 64,
+      "streaming_bps": 1792000000000.0,
+      "streaming_tbps": 1.792
+    },
+    {
+      "note": "Raw-sample streaming, no macro cache. Included to show what macro caching buys.",
+      "qubits": 256,
+      "streaming_bps": 7168000000000.0,
+      "streaming_tbps": 7.168
+    },
+    {
+      "note": "Raw-sample streaming, no macro cache. Included to show what macro caching buys.",
+      "qubits": 1024,
+      "streaming_bps": 28672000000000.0,
+      "streaming_tbps": 28.672
+    },
+    {
+      "note": "Raw-sample streaming, no macro cache. Included to show what macro caching buys.",
+      "qubits": 4096,
+      "streaming_bps": 114688000000000.0,
+      "streaming_tbps": 114.688
+    }
+  ]
+}

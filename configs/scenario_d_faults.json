@@ -1,0 +1,22 @@
+{
+  "name": "D_fault_sweep",
+  "purpose": "Discover when the architecture fails, one axis at a time, from a healthy control point.",
+  "qubits": 64,
+  "packets": 24,
+  "seeds": [
+    11,
+    23,
+    37,
+    41,
+    59
+  ],
+  "faults": {},
+  "sweep_axes": [
+    "jitter_ticks",
+    "packet_error_rate",
+    "router_queue_depth",
+    "crosstalk_scale",
+    "drift_scale",
+    "readout_snr_scale"
+  ]
+}

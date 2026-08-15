@@ -1,0 +1,40 @@
+{"event_type": "send_packet", "kind": "event", "payload": {"frame": "4f510001001c00010001000000000001...(132 hex chars)", "link": "optical_link", "sequence_id": 1}, "source": "warm", "target": "warm", "tick": 0}
+{"kind": "packet_sent", "link": "optical_link", "sequence_id": 1, "tick": 0}
+{"event_type": "tx_frame", "kind": "event", "payload": {"frame": "4f510001001c00010001000000000001...(132 hex chars)", "sent_tick": 0}, "source": "warm", "target": "optical_link", "tick": 0}
+{"kind": "link_tx", "latency_ticks": 48, "receiver": "router4k", "tick": 0}
+{"event_type": "send_packet", "kind": "event", "payload": {"frame": "4f510001001c00020001000100000002...(288 hex chars)", "link": "optical_link", "sequence_id": 2}, "source": "warm", "target": "warm", "tick": 10}
+{"kind": "packet_sent", "link": "optical_link", "sequence_id": 2, "tick": 10}
+{"event_type": "tx_frame", "kind": "event", "payload": {"frame": "4f510001001c00020001000100000002...(288 hex chars)", "sent_tick": 10}, "source": "warm", "target": "optical_link", "tick": 10}
+{"kind": "link_tx", "latency_ticks": 47, "receiver": "router4k", "tick": 10}
+{"event_type": "send_packet", "kind": "event", "payload": {"frame": "4f510001001c00030001000100000003...(106 hex chars)", "link": "optical_link", "sequence_id": 3}, "source": "warm", "target": "warm", "tick": 20}
+{"kind": "packet_sent", "link": "optical_link", "sequence_id": 3, "tick": 20}
+{"event_type": "tx_frame", "kind": "event", "payload": {"frame": "4f510001001c00030001000100000003...(106 hex chars)", "sent_tick": 20}, "source": "warm", "target": "optical_link", "tick": 20}
+{"kind": "link_tx", "latency_ticks": 51, "receiver": "router4k", "tick": 20}
+{"event_type": "send_packet", "kind": "event", "payload": {"frame": "4f510001001c00040001000100000004...(168 hex chars)", "link": "optical_link", "sequence_id": 4}, "source": "warm", "target": "warm", "tick": 30}
+{"kind": "packet_sent", "link": "optical_link", "sequence_id": 4, "tick": 30}
+{"event_type": "tx_frame", "kind": "event", "payload": {"frame": "4f510001001c00040001000100000004...(168 hex chars)", "sent_tick": 30}, "source": "warm", "target": "optical_link", "tick": 30}
+{"kind": "link_tx", "latency_ticks": 51, "receiver": "router4k", "tick": 30}
+{"event_type": "send_packet", "kind": "event", "payload": {"frame": "4f510001001c00050001000200000005...(152 hex chars)", "link": "optical_link", "sequence_id": 5}, "source": "warm", "target": "warm", "tick": 40}
+{"kind": "packet_sent", "link": "optical_link", "sequence_id": 5, "tick": 40}
+{"event_type": "tx_frame", "kind": "event", "payload": {"frame": "4f510001001c00050001000200000005...(152 hex chars)", "sent_tick": 40}, "source": "warm", "target": "optical_link", "tick": 40}
+{"kind": "link_tx", "latency_ticks": 51, "receiver": "router4k", "tick": 40}
+{"event_type": "rx_frame", "kind": "event", "payload": {"frame": "4f510001001c00010001000000000001...(132 hex chars)", "sent_tick": 0}, "source": "optical_link", "target": "router4k", "tick": 48}
+{"component": "router4k", "execute_tick": 100, "kind": "packet_accepted", "latency_ticks": 48, "opcode": "SYNC", "sequence_id": 1, "tick": 48}
+{"event_type": "rx_frame", "kind": "event", "payload": {"frame": "4f510001001c00020001000100000002...(288 hex chars)", "sent_tick": 10}, "source": "optical_link", "target": "router4k", "tick": 57}
+{"component": "router4k", "execute_tick": 200, "kind": "packet_accepted", "latency_ticks": 47, "opcode": "LOAD_MACRO", "sequence_id": 2, "tick": 57}
+{"event_type": "rx_frame", "kind": "event", "payload": {"frame": "4f510001001c00030001000100000003...(106 hex chars)", "sent_tick": 20}, "source": "optical_link", "target": "router4k", "tick": 71}
+{"component": "router4k", "execute_tick": 300, "kind": "packet_accepted", "latency_ticks": 51, "opcode": "RUN_MACRO", "sequence_id": 3, "tick": 71}
+{"event_type": "rx_frame", "kind": "event", "payload": {"frame": "4f510001001c00040001000100000004...(168 hex chars)", "sent_tick": 30}, "source": "optical_link", "target": "router4k", "tick": 81}
+{"component": "router4k", "execute_tick": 320, "kind": "packet_accepted", "latency_ticks": 51, "opcode": "SET_PARAM", "sequence_id": 4, "tick": 81}
+{"event_type": "rx_frame", "kind": "event", "payload": {"frame": "4f510001001c00050001000200000005...(152 hex chars)", "sent_tick": 40}, "source": "optical_link", "target": "router4k", "tick": 91}
+{"component": "router4k", "execute_tick": 500, "kind": "packet_accepted", "latency_ticks": 51, "opcode": "MEASURE", "sequence_id": 5, "tick": 91}
+{"event_type": "execute_packet", "kind": "event", "payload": {"frame": "4f510001001c00010001000000000001...(132 hex chars)"}, "source": "router4k", "target": "router4k", "tick": 100}
+{"component": "router4k", "detail": {"epoch": 100, "tick_hz": 1000000000}, "kind": "packet_execution", "opcode": "SYNC", "sequence_id": 1, "status": "executed", "tick": 100}
+{"event_type": "execute_packet", "kind": "event", "payload": {"frame": "4f510001001c00020001000100000002...(288 hex chars)"}, "source": "router4k", "target": "router4k", "tick": 200}
+{"component": "router4k", "detail": {"macro_id": "X90_Q0", "macro_slot": null, "slot_epoch": null}, "kind": "packet_execution", "opcode": "LOAD_MACRO", "sequence_id": 2, "status": "executed", "tick": 200}
+{"event_type": "execute_packet", "kind": "event", "payload": {"frame": "4f510001001c00030001000100000003...(106 hex chars)"}, "source": "router4k", "target": "router4k", "tick": 300}
+{"component": "router4k", "detail": {"macro_id": "X90_Q0", "targets": ["Q0"]}, "kind": "packet_execution", "opcode": "RUN_MACRO", "sequence_id": 3, "status": "executed", "tick": 300}
+{"event_type": "execute_packet", "kind": "event", "payload": {"frame": "4f510001001c00040001000100000004...(168 hex chars)"}, "source": "router4k", "target": "router4k", "tick": 320}
+{"component": "router4k", "detail": {"parameter": "phase_deg", "target": "Q0", "value": -1.2}, "kind": "packet_execution", "opcode": "SET_PARAM", "sequence_id": 4, "status": "executed", "tick": 320}
+{"event_type": "execute_packet", "kind": "event", "payload": {"frame": "4f510001001c00050001000200000005...(152 hex chars)"}, "source": "router4k", "target": "router4k", "tick": 500}
+{"component": "router4k", "detail": {"integration_ns": 800, "targets": ["Q0", "Q1"]}, "kind": "packet_execution", "opcode": "MEASURE", "sequence_id": 5, "status": "executed", "tick": 500}

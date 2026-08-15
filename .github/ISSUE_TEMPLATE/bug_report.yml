@@ -1,0 +1,97 @@
+name: Bug report
+description: The code does not do what it says it does.
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form when the code disagrees with itself: a test fails, a script
+        crashes, an artifact is not written, a documented command does not work,
+        or a number reported in one place contradicts the same number reported in
+        another.
+
+        Do **not** use this form when you believe a constant is wrong or an
+        assumption is unrealistic. That is not a bug in the code, it is a
+        disagreement with the model, and it belongs in **Assumption challenge**.
+        The model being wrong about reality and the code being wrong about the
+        model are different problems with different fixes.
+
+        If you have a measured figure that would replace an assumption, use
+        **Measurement contribution** instead.
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened
+      description: One or two sentences. What did the code do that it should not have.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Exact commands and their output
+      description: >-
+        Paste the commands you ran from the project directory and the output
+        verbatim, including the traceback if there is one. Trimmed output is
+        fine; edited output is not.
+      render: text
+      placeholder: |
+        $ python -m unittest discover tests
+        ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected instead, and what told you to expect it
+      description: >-
+        Name the file and line, README section, docstring or paper section that
+        states the behaviour you expected. If nothing states it, say so - an
+        undocumented expectation is still worth reporting, but it is a different
+        conversation.
+    validations:
+      required: true
+
+  - type: input
+    id: python
+    attributes:
+      label: Python version
+      description: Output of `python --version`.
+      placeholder: "3.12.3"
+    validations:
+      required: true
+
+  - type: input
+    id: platform
+    attributes:
+      label: Operating system
+      placeholder: "Ubuntu 24.04 / Windows 11 / macOS 14"
+    validations:
+      required: true
+
+  - type: input
+    id: revision
+    attributes:
+      label: Commit
+      description: The commit you are on, if you know it.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: >-
+            I ran `python -m unittest discover tests` from the project directory
+            and have reported the result above (pass or fail, both are useful).
+          required: true
+        - label: >-
+            I ran `python examples/run_benchmarks.py` and reported its exit
+            status. It regenerates every artifact and audits the paper cell by
+            cell, so it catches a whole class of problem the unit tests do not.
+          required: false
+        - label: >-
+            This is a defect in the code, not a disagreement with an assumption.
+          required: true

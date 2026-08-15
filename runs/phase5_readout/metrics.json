@@ -1,0 +1,389 @@
+{
+  "baseline": {
+    "analytic": {
+      "assignment_fidelity": 0.9903793552030576,
+      "error_rate_excited": 0.00962064479694238,
+      "error_rate_ground": 0.00962064479694238,
+      "snr": 4.681645887845223
+    },
+    "analytic_minus_measured": 0.0003793552030576519,
+    "config": {
+      "adc_bits": 10,
+      "adc_full_scale": 4.0,
+      "adc_sample_rate_gsps": 1.0,
+      "amplifier_noise_sigma": 0.15,
+      "carrier_offset_i": 1.0,
+      "carrier_offset_q": 0.0,
+      "cloud_angle_rad": 0.0,
+      "cloud_separation": 2.0,
+      "confidence_bits": 3,
+      "integration_ns": 800,
+      "prepared_state_error_rate": 0.0,
+      "reference_integration_ns": 800,
+      "sigma_excited": 0.4,
+      "sigma_ground": 0.4
+    },
+    "report": {
+      "accuracy": 0.99,
+      "assignment_fidelity": 0.99,
+      "clipped_fraction": 0.003125,
+      "confidence_gap": -0.02876704288749643,
+      "confusion": [
+        [
+          3969,
+          31
+        ],
+        [
+          49,
+          3951
+        ]
+      ],
+      "error_rate_excited": 0.01225,
+      "error_rate_ground": 0.00775,
+      "mean_confidence": 0.9612329571125036,
+      "prepared_counts": [
+        4000,
+        4000
+      ],
+      "shots": 8000,
+      "sufficient": true
+    },
+    "shots": 8000,
+    "unquantized_report": {
+      "accuracy": 0.990125,
+      "assignment_fidelity": 0.990125,
+      "clipped_fraction": 0.0,
+      "confidence_gap": -0.028893154412412914,
+      "confusion": [
+        [
+          3969,
+          31
+        ],
+        [
+          48,
+          3952
+        ]
+      ],
+      "error_rate_excited": 0.012,
+      "error_rate_ground": 0.00775,
+      "mean_confidence": 0.9612318455875871,
+      "prepared_counts": [
+        4000,
+        4000
+      ],
+      "shots": 8000,
+      "sufficient": true
+    }
+  },
+  "calibration": {
+    "no_drift": {
+      "applied_updates": 0,
+      "baseline_fidelity": 0.9925,
+      "degraded_fidelity": 0.985,
+      "reason": "fidelity 0.9850 at or above floor 0.9700; no correction attempted",
+      "recovered_fidelity": null,
+      "rejected_updates": [],
+      "resolution_limit": null,
+      "rounds_used": 0,
+      "set_param_bytes": 0,
+      "set_param_packets": 0,
+      "status": "nominal",
+      "triggered": false
+    },
+    "oversize_drift_refused_at_default_bound": {
+      "applied_updates": 0,
+      "baseline_fidelity": 0.99,
+      "degraded_fidelity": 0.71,
+      "reason": "round 1: proposed centroid move 1.7742 a.u. exceeds safety bound 1.5000 a.u.; update refused - the loop refused the correction rather than applying a partial one",
+      "recovered_fidelity": null,
+      "rejected_updates": [
+        "round 1: proposed centroid move 1.7742 a.u. exceeds safety bound 1.5000 a.u.; update refused"
+      ],
+      "resolution_limit": null,
+      "rounds_used": 1,
+      "set_param_bytes": 0,
+      "set_param_packets": 0,
+      "status": "failed",
+      "triggered": true
+    },
+    "recoverable_drift": {
+      "applied_updates": 1,
+      "baseline_fidelity": 0.9875,
+      "degraded_fidelity": 0.85,
+      "reason": "fidelity 0.8500 -> 0.9900 after 1 applied update(s), improvement above the 0.0343 measurement resolution",
+      "recovered_fidelity": 0.99,
+      "rejected_updates": [],
+      "resolution_limit": 0.03425821069466413,
+      "rounds_used": 1,
+      "set_param_bytes": 392,
+      "set_param_packets": 4,
+      "status": "recovered",
+      "triggered": true
+    },
+    "safety_bound_refuses_correction": {
+      "applied_updates": 0,
+      "baseline_fidelity": 0.99,
+      "degraded_fidelity": 0.88,
+      "reason": "round 1: proposed centroid move 1.4607 a.u. exceeds safety bound 0.0500 a.u.; update refused - the loop refused the correction rather than applying a partial one",
+      "recovered_fidelity": null,
+      "rejected_updates": [
+        "round 1: proposed centroid move 1.4607 a.u. exceeds safety bound 0.0500 a.u.; update refused"
+      ],
+      "resolution_limit": null,
+      "rounds_used": 1,
+      "set_param_bytes": 0,
+      "set_param_packets": 0,
+      "status": "failed",
+      "triggered": true
+    },
+    "too_few_calibration_shots": {
+      "applied_updates": 0,
+      "baseline_fidelity": 0.9875,
+      "degraded_fidelity": 0.865,
+      "reason": "round 1: 1 calibration shot(s) could not support a centroid estimate (a prepared state had fewer than 2 shots)",
+      "recovered_fidelity": null,
+      "rejected_updates": [],
+      "resolution_limit": null,
+      "rounds_used": 1,
+      "set_param_bytes": 0,
+      "set_param_packets": 0,
+      "status": "inconclusive",
+      "triggered": true
+    },
+    "unrecoverable_width_growth": {
+      "applied_updates": 3,
+      "baseline_fidelity": 0.995,
+      "degraded_fidelity": 0.7175,
+      "reason": "fidelity 0.7675 after 3 applied update(s) is still below the recovery target 0.9500; recentring cannot restore lost separation-to-noise",
+      "recovered_fidelity": 0.7675000000000001,
+      "rejected_updates": [],
+      "resolution_limit": 0.06164616776410355,
+      "rounds_used": 3,
+      "set_param_bytes": 1178,
+      "set_param_packets": 12,
+      "status": "failed",
+      "triggered": true
+    }
+  },
+  "claim_boundary": "Statistical model of IQ discrimination, NOT a simulation of quantum measurement. No qubit state, no resonator, no amplifier chain, no decoherence and no measurement back-action appear anywhere in this module. Every cloud-geometry, noise, drift and crowding constant is an assumption in arbitrary units; only the ratio separation/sigma carries meaning, and no fidelity here predicts hardware performance.",
+  "compression": {
+    "debug_mode_10pct_raw": {
+      "compressed_bits_per_shot": 4,
+      "compression_ratio": 4000.0,
+      "debug_raw_fraction": 0.1,
+      "mixed_bits_per_shot": 1603.6,
+      "mixed_compression_ratio": 9.977550511349465,
+      "raw_bits_per_shot": 16000,
+      "samples_per_window": 800
+    },
+    "normal_mode": {
+      "compressed_bits_per_shot": 4,
+      "compression_ratio": 4000.0,
+      "debug_raw_fraction": 0.0,
+      "mixed_bits_per_shot": 4.0,
+      "mixed_compression_ratio": 4000.0,
+      "raw_bits_per_shot": 16000,
+      "samples_per_window": 800
+    }
+  },
+  "multiplex_sweep": [
+    {
+      "max_crowding_score": 0.0,
+      "mean_fidelity_crowding_only": 0.9875,
+      "mean_fidelity_shared_power": 0.9875,
+      "qubits": 1,
+      "tone_spacing_hz": 400000000.0,
+      "worst_fidelity_shared_power": 0.9875
+    },
+    {
+      "max_crowding_score": 2.499937501562461e-05,
+      "mean_fidelity_crowding_only": 0.99,
+      "mean_fidelity_shared_power": 0.95375,
+      "qubits": 2,
+      "tone_spacing_hz": 400000000.0,
+      "worst_fidelity_shared_power": 0.9475
+    },
+    {
+      "max_crowding_score": 0.000506145608891594,
+      "mean_fidelity_crowding_only": 0.993125,
+      "mean_fidelity_shared_power": 0.89,
+      "qubits": 4,
+      "tone_spacing_hz": 133333333.33333333,
+      "worst_fidelity_shared_power": 0.875
+    },
+    {
+      "max_crowding_score": 0.003408056714764231,
+      "mean_fidelity_crowding_only": 0.9928125,
+      "mean_fidelity_shared_power": 0.7934375,
+      "qubits": 8,
+      "tone_spacing_hz": 57142857.14285714,
+      "worst_fidelity_shared_power": 0.7475
+    },
+    {
+      "max_crowding_score": 0.017027518661082843,
+      "mean_fidelity_crowding_only": 0.990625,
+      "mean_fidelity_shared_power": 0.71765625,
+      "qubits": 16,
+      "tone_spacing_hz": 26666666.666666668,
+      "worst_fidelity_shared_power": 0.6725
+    },
+    {
+      "max_crowding_score": 0.07481222438988992,
+      "mean_fidelity_crowding_only": 0.9890625000000001,
+      "mean_fidelity_shared_power": 0.656875,
+      "qubits": 32,
+      "tone_spacing_hz": 12903225.806451613,
+      "worst_fidelity_shared_power": 0.61
+    },
+    {
+      "max_crowding_score": 0.30073315204972484,
+      "mean_fidelity_crowding_only": 0.9805859375,
+      "mean_fidelity_shared_power": 0.599375,
+      "qubits": 64,
+      "tone_spacing_hz": 6349206.349206349,
+      "worst_fidelity_shared_power": 0.5475
+    }
+  ],
+  "negative_control_overlapping_clouds": {
+    "analytic": {
+      "assignment_fidelity": 0.5731064462017004,
+      "error_rate_excited": 0.4268935537982996,
+      "error_rate_ground": 0.4268935537982996,
+      "snr": 0.36857707010037066
+    },
+    "config": {
+      "adc_bits": 10,
+      "adc_full_scale": 4.0,
+      "adc_sample_rate_gsps": 1.0,
+      "amplifier_noise_sigma": 0.15,
+      "carrier_offset_i": 1.0,
+      "carrier_offset_q": 0.0,
+      "cloud_angle_rad": 0.0,
+      "cloud_separation": 0.3,
+      "confidence_bits": 3,
+      "integration_ns": 800,
+      "prepared_state_error_rate": 0.0,
+      "reference_integration_ns": 800,
+      "sigma_excited": 0.8,
+      "sigma_ground": 0.8
+    },
+    "report": {
+      "accuracy": 0.573875,
+      "assignment_fidelity": 0.573875,
+      "clipped_fraction": 0.000125,
+      "confidence_gap": 0.20593605762237066,
+      "confusion": [
+        [
+          2332,
+          1668
+        ],
+        [
+          1741,
+          2259
+        ]
+      ],
+      "error_rate_excited": 0.43525,
+      "error_rate_ground": 0.417,
+      "mean_confidence": 0.7798110576223707,
+      "prepared_counts": [
+        4000,
+        4000
+      ],
+      "shots": 8000,
+      "sufficient": true
+    }
+  },
+  "provenance": {
+    "assumption": "every cloud-geometry, noise, drift, crowding and calibration constant; see READOUT_PROVENANCE for the per-field tags",
+    "fields": {
+      "CalibrationConfig.calibration_shots": "assumption",
+      "CalibrationConfig.fidelity_floor": "assumption",
+      "CalibrationConfig.max_centroid_shift": "assumption",
+      "CalibrationConfig.max_rounds": "assumption",
+      "CalibrationConfig.recovery_target": "assumption",
+      "DriftConfig.gain_drift_per_shot": "assumption",
+      "DriftConfig.onset_shot": "assumption",
+      "DriftConfig.phase_drift_rad_per_shot": "assumption",
+      "DriftConfig.sigma_growth_per_shot": "assumption",
+      "MultiplexConfig.crowding_noise_coefficient": "assumption",
+      "MultiplexConfig.feedline_span_hz": "assumption",
+      "MultiplexConfig.qubits": "assumption",
+      "MultiplexConfig.resonator_linewidth_hz": "assumption",
+      "MultiplexConfig.share_power": "assumption",
+      "ReadoutConfig.adc_bits": "assumption",
+      "ReadoutConfig.adc_full_scale": "assumption",
+      "ReadoutConfig.adc_sample_rate_gsps": "assumption",
+      "ReadoutConfig.amplifier_noise_sigma": "assumption",
+      "ReadoutConfig.carrier_offset_i": "assumption",
+      "ReadoutConfig.carrier_offset_q": "assumption",
+      "ReadoutConfig.cloud_angle_rad": "assumption",
+      "ReadoutConfig.cloud_separation": "assumption",
+      "ReadoutConfig.confidence_bits": "assumption",
+      "ReadoutConfig.integration_ns": "assumption",
+      "ReadoutConfig.prepared_state_error_rate": "assumption",
+      "ReadoutConfig.reference_integration_ns": "assumption",
+      "ReadoutConfig.sigma_excited": "assumption",
+      "ReadoutConfig.sigma_ground": "assumption",
+      "set_param_packet_bytes": "measured"
+    },
+    "literature": "none - no literature value is claimed by this module",
+    "measured": "SET_PARAM packet bytes, encoded by this repository's protocol.py; every fidelity number, which is a measured property of the simulated clouds",
+    "vendor": "none - no ADC, amplifier or resonator part number is used"
+  },
+  "snr_sweep": [
+    {
+      "analytic_assignment_fidelity": 0.6150871393332187,
+      "cloud_separation": 0.25,
+      "confidence_gap": 0.17950667375891305,
+      "mean_confidence": 0.7852566737589131,
+      "measured_assignment_fidelity": 0.60575,
+      "sigma": 0.42720018726587655,
+      "snr": 0.5852057359806528
+    },
+    {
+      "analytic_assignment_fidelity": 0.720795305755376,
+      "cloud_separation": 0.5,
+      "confidence_gap": 0.08890515841672286,
+      "mean_confidence": 0.8011551584167229,
+      "measured_assignment_fidelity": 0.71225,
+      "sigma": 0.42720018726587655,
+      "snr": 1.1704114719613057
+    },
+    {
+      "analytic_assignment_fidelity": 0.8790822893815448,
+      "cloud_separation": 1.0,
+      "confidence_gap": -0.015078533556129314,
+      "mean_confidence": 0.8574214664438707,
+      "measured_assignment_fidelity": 0.8725,
+      "sigma": 0.42720018726587655,
+      "snr": 2.3408229439226114
+    },
+    {
+      "analytic_assignment_fidelity": 0.9604231040112382,
+      "cloud_separation": 1.5,
+      "confidence_gap": -0.04490565239860722,
+      "mean_confidence": 0.9163443476013928,
+      "measured_assignment_fidelity": 0.96125,
+      "sigma": 0.42720018726587655,
+      "snr": 3.511234415883917
+    },
+    {
+      "analytic_assignment_fidelity": 0.9903793552030576,
+      "cloud_separation": 2.0,
+      "confidence_gap": -0.0329105870492461,
+      "mean_confidence": 0.960589412950754,
+      "measured_assignment_fidelity": 0.9935,
+      "sigma": 0.42720018726587655,
+      "snr": 4.681645887845223
+    },
+    {
+      "analytic_assignment_fidelity": 0.9997769845523063,
+      "cloud_separation": 3.0,
+      "confidence_gap": -0.005628334351552189,
+      "mean_confidence": 0.9943716656484478,
+      "measured_assignment_fidelity": 1.0,
+      "sigma": 0.42720018726587655,
+      "snr": 7.022468831767834
+    }
+  ]
+}

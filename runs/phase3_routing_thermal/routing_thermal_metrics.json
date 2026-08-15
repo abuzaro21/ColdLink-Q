@@ -1,0 +1,298 @@
+{
+  "comparisons": [
+    {
+      "baseline": {
+        "electrical_rt_lines": 18,
+        "emi_surface_score": 18.0,
+        "items": [
+          {
+            "bandwidth_class": "GHz analog",
+            "count": 16,
+            "crosstalk_group": "drive",
+            "from_stage": "300K",
+            "line_type": "coax",
+            "name": "per_qubit_drive_coax",
+            "noise_risk": "high",
+            "proxy_heat": 28.96,
+            "role": "microwave drive from room-temperature AWG",
+            "to_stage": "10mK"
+          },
+          {
+            "bandwidth_class": "GHz analog",
+            "count": 2,
+            "crosstalk_group": "readout",
+            "from_stage": "300K",
+            "line_type": "coax",
+            "name": "shared_readout_coax",
+            "noise_risk": "high",
+            "proxy_heat": 3.62,
+            "role": "readout feedline return to room-temperature digitizer",
+            "to_stage": "10mK"
+          }
+        ],
+        "mK_lines": 18,
+        "rt_penetrations": 18,
+        "thermal_proxy_score": 32.58
+      },
+      "claim_boundary": "Proxy model only; not a measured cryogenic heat load.",
+      "electrical_rt_line_reduction_factor": 4.5,
+      "fiber_count_source": "constant_assumption",
+      "line_reduction_factor_rt": 3.0,
+      "proposed": {
+        "electrical_rt_lines": 4,
+        "emi_surface_score": 4.0,
+        "items": [
+          {
+            "bandwidth_class": "digital optical",
+            "count": 2,
+            "crosstalk_group": "none",
+            "from_stage": "300K",
+            "line_type": "optical_fiber",
+            "name": "wdm_optical_packet_trunk",
+            "noise_risk": "low",
+            "proxy_heat": 0.124,
+            "role": "bidirectional OPQCP packets, clock, compressed results",
+            "to_stage": "4K"
+          },
+          {
+            "bandwidth_class": "DC/low-speed",
+            "count": 4,
+            "crosstalk_group": "power",
+            "from_stage": "300K",
+            "line_type": "power_rail",
+            "name": "dc_power_and_sync",
+            "noise_risk": "medium",
+            "proxy_heat": 4.34,
+            "role": "power rails and optional sync reference for 4 K controller",
+            "to_stage": "4K"
+          },
+          {
+            "bandwidth_class": "GHz analog",
+            "count": 2,
+            "crosstalk_group": "drive",
+            "from_stage": "4K",
+            "line_type": "superconducting_flex",
+            "name": "4k_to_mk_drive_flex",
+            "noise_risk": "medium",
+            "proxy_heat": 0.0624,
+            "role": "frequency/time-multiplexed local drive from 4 K router",
+            "to_stage": "10mK"
+          },
+          {
+            "bandwidth_class": "GHz analog",
+            "count": 2,
+            "crosstalk_group": "readout",
+            "from_stage": "4K",
+            "line_type": "superconducting_flex",
+            "name": "4k_to_mk_readout_flex",
+            "noise_risk": "medium",
+            "proxy_heat": 0.0624,
+            "role": "shared resonator readout feedlines to cold amplifier path",
+            "to_stage": "10mK"
+          }
+        ],
+        "mK_lines": 4,
+        "rt_penetrations": 6,
+        "thermal_proxy_score": 4.5888
+      },
+      "qubits": 16,
+      "thermal_proxy_reduction_factor": 7.0999
+    },
+    {
+      "baseline": {
+        "electrical_rt_lines": 72,
+        "emi_surface_score": 72.0,
+        "items": [
+          {
+            "bandwidth_class": "GHz analog",
+            "count": 64,
+            "crosstalk_group": "drive",
+            "from_stage": "300K",
+            "line_type": "coax",
+            "name": "per_qubit_drive_coax",
+            "noise_risk": "high",
+            "proxy_heat": 115.84,
+            "role": "microwave drive from room-temperature AWG",
+            "to_stage": "10mK"
+          },
+          {
+            "bandwidth_class": "GHz analog",
+            "count": 8,
+            "crosstalk_group": "readout",
+            "from_stage": "300K",
+            "line_type": "coax",
+            "name": "shared_readout_coax",
+            "noise_risk": "high",
+            "proxy_heat": 14.48,
+            "role": "readout feedline return to room-temperature digitizer",
+            "to_stage": "10mK"
+          }
+        ],
+        "mK_lines": 72,
+        "rt_penetrations": 72,
+        "thermal_proxy_score": 130.32
+      },
+      "claim_boundary": "Proxy model only; not a measured cryogenic heat load.",
+      "electrical_rt_line_reduction_factor": 18.0,
+      "fiber_count_source": "constant_assumption",
+      "line_reduction_factor_rt": 12.0,
+      "proposed": {
+        "electrical_rt_lines": 4,
+        "emi_surface_score": 10.0,
+        "items": [
+          {
+            "bandwidth_class": "digital optical",
+            "count": 2,
+            "crosstalk_group": "none",
+            "from_stage": "300K",
+            "line_type": "optical_fiber",
+            "name": "wdm_optical_packet_trunk",
+            "noise_risk": "low",
+            "proxy_heat": 0.124,
+            "role": "bidirectional OPQCP packets, clock, compressed results",
+            "to_stage": "4K"
+          },
+          {
+            "bandwidth_class": "DC/low-speed",
+            "count": 4,
+            "crosstalk_group": "power",
+            "from_stage": "300K",
+            "line_type": "power_rail",
+            "name": "dc_power_and_sync",
+            "noise_risk": "medium",
+            "proxy_heat": 4.34,
+            "role": "power rails and optional sync reference for 4 K controller",
+            "to_stage": "4K"
+          },
+          {
+            "bandwidth_class": "GHz analog",
+            "count": 8,
+            "crosstalk_group": "drive",
+            "from_stage": "4K",
+            "line_type": "superconducting_flex",
+            "name": "4k_to_mk_drive_flex",
+            "noise_risk": "medium",
+            "proxy_heat": 0.2496,
+            "role": "frequency/time-multiplexed local drive from 4 K router",
+            "to_stage": "10mK"
+          },
+          {
+            "bandwidth_class": "GHz analog",
+            "count": 8,
+            "crosstalk_group": "readout",
+            "from_stage": "4K",
+            "line_type": "superconducting_flex",
+            "name": "4k_to_mk_readout_flex",
+            "noise_risk": "medium",
+            "proxy_heat": 0.2496,
+            "role": "shared resonator readout feedlines to cold amplifier path",
+            "to_stage": "10mK"
+          }
+        ],
+        "mK_lines": 16,
+        "rt_penetrations": 6,
+        "thermal_proxy_score": 4.9632
+      },
+      "qubits": 64,
+      "thermal_proxy_reduction_factor": 26.2573
+    },
+    {
+      "baseline": {
+        "electrical_rt_lines": 288,
+        "emi_surface_score": 288.0,
+        "items": [
+          {
+            "bandwidth_class": "GHz analog",
+            "count": 256,
+            "crosstalk_group": "drive",
+            "from_stage": "300K",
+            "line_type": "coax",
+            "name": "per_qubit_drive_coax",
+            "noise_risk": "high",
+            "proxy_heat": 463.36,
+            "role": "microwave drive from room-temperature AWG",
+            "to_stage": "10mK"
+          },
+          {
+            "bandwidth_class": "GHz analog",
+            "count": 32,
+            "crosstalk_group": "readout",
+            "from_stage": "300K",
+            "line_type": "coax",
+            "name": "shared_readout_coax",
+            "noise_risk": "high",
+            "proxy_heat": 57.92,
+            "role": "readout feedline return to room-temperature digitizer",
+            "to_stage": "10mK"
+          }
+        ],
+        "mK_lines": 288,
+        "rt_penetrations": 288,
+        "thermal_proxy_score": 521.28
+      },
+      "claim_boundary": "Proxy model only; not a measured cryogenic heat load.",
+      "electrical_rt_line_reduction_factor": 72.0,
+      "fiber_count_source": "constant_assumption",
+      "line_reduction_factor_rt": 48.0,
+      "proposed": {
+        "electrical_rt_lines": 4,
+        "emi_surface_score": 34.0,
+        "items": [
+          {
+            "bandwidth_class": "digital optical",
+            "count": 2,
+            "crosstalk_group": "none",
+            "from_stage": "300K",
+            "line_type": "optical_fiber",
+            "name": "wdm_optical_packet_trunk",
+            "noise_risk": "low",
+            "proxy_heat": 0.124,
+            "role": "bidirectional OPQCP packets, clock, compressed results",
+            "to_stage": "4K"
+          },
+          {
+            "bandwidth_class": "DC/low-speed",
+            "count": 4,
+            "crosstalk_group": "power",
+            "from_stage": "300K",
+            "line_type": "power_rail",
+            "name": "dc_power_and_sync",
+            "noise_risk": "medium",
+            "proxy_heat": 4.34,
+            "role": "power rails and optional sync reference for 4 K controller",
+            "to_stage": "4K"
+          },
+          {
+            "bandwidth_class": "GHz analog",
+            "count": 32,
+            "crosstalk_group": "drive",
+            "from_stage": "4K",
+            "line_type": "superconducting_flex",
+            "name": "4k_to_mk_drive_flex",
+            "noise_risk": "medium",
+            "proxy_heat": 0.9984,
+            "role": "frequency/time-multiplexed local drive from 4 K router",
+            "to_stage": "10mK"
+          },
+          {
+            "bandwidth_class": "GHz analog",
+            "count": 32,
+            "crosstalk_group": "readout",
+            "from_stage": "4K",
+            "line_type": "superconducting_flex",
+            "name": "4k_to_mk_readout_flex",
+            "noise_risk": "medium",
+            "proxy_heat": 0.9984,
+            "role": "shared resonator readout feedlines to cold amplifier path",
+            "to_stage": "10mK"
+          }
+        ],
+        "mK_lines": 64,
+        "rt_penetrations": 6,
+        "thermal_proxy_score": 6.4608
+      },
+      "qubits": 256,
+      "thermal_proxy_reduction_factor": 80.6835
+    }
+  ]
+}

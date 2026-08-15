@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# runs/ is deliberately NOT ignored. The generated artifacts are committed so a
+# reader can check every number in the paper without executing anything, and CI
+# asserts a fresh run reproduces them byte for byte.

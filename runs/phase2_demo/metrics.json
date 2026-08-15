@@ -1,0 +1,31 @@
+{
+  "auth_errors": 0,
+  "batch_ops_blocked": 0,
+  "batch_ops_epoch_unchecked": 0,
+  "batch_ops_executed": 0,
+  "batch_ops_stale_slot": 0,
+  "crc_errors": 0,
+  "latency_p50_ticks": 51,
+  "latency_p95_ticks": 51,
+  "latency_p99_ticks": 51,
+  "latency_samples_ticks": [
+    48,
+    47,
+    51,
+    51,
+    51
+  ],
+  "link_dropped": 0,
+  "link_transmitted": 5,
+  "max_queue_depth": 0,
+  "missed_deadlines": 0,
+  "packets_accepted": 5,
+  "packets_executed": 5,
+  "packets_received": 5,
+  "packets_rejected": 0,
+  "packets_sent": 5,
+  "peak_queue_depth": 5,
+  "queue_overflows": 0,
+  "replay_errors": 0,
+  "safety_rejections": 0
+}

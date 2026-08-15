@@ -1,0 +1,1524 @@
+{
+  "checks": [
+    {
+      "check_id": "repo.source_modules",
+      "computed_value": 10.0,
+      "description": "Source modules count",
+      "detail": "",
+      "ok": true,
+      "paper_value": 10.0
+    },
+    {
+      "check_id": "repo.tests",
+      "computed_value": 258.0,
+      "description": "Tests count",
+      "detail": "",
+      "ok": true,
+      "paper_value": 258.0
+    },
+    {
+      "check_id": "repo.third_party_dependencies",
+      "computed_value": 0.0,
+      "description": "Third-party dependencies count",
+      "detail": "",
+      "ok": true,
+      "paper_value": 0.0
+    },
+    {
+      "check_id": "repo.source_files_missing_an_spdx_header",
+      "computed_value": 0.0,
+      "description": "Source files missing an SPDX header count",
+      "detail": "",
+      "ok": true,
+      "paper_value": 0.0
+    },
+    {
+      "check_id": "repo.licence",
+      "computed_value": "Apache-2.0",
+      "description": "declared licence",
+      "detail": "",
+      "ok": true,
+      "paper_value": "Apache-2.0"
+    },
+    {
+      "check_id": "docs.readme.realistic_limit",
+      "computed_value": 17.0,
+      "description": "README.md: Scaling limit, realistic assumptions, 1.5 W 4 K stage",
+      "detail": "",
+      "ok": true,
+      "paper_value": 17.0
+    },
+    {
+      "check_id": "docs.readme.aggressive_limit",
+      "computed_value": 1959.0,
+      "description": "README.md: Scaling limit, every assumption stacked favourably",
+      "detail": "",
+      "ok": true,
+      "paper_value": 1959.0
+    },
+    {
+      "check_id": "docs.readme.batching_gain",
+      "computed_value": 3.0,
+      "description": "README.md: `RUN_BATCH` worth on the optimistic limit",
+      "detail": "",
+      "ok": true,
+      "paper_value": 3.0
+    },
+    {
+      "check_id": "docs.readme.coverage",
+      "computed_value": null,
+      "description": "README.md headline table was actually audited",
+      "detail": "matched 3 headline row(s); fewer than 3 means the table stopped being recognised, not that the document got shorter",
+      "ok": true,
+      "paper_value": 3.0
+    },
+    {
+      "check_id": "docs.changelog.realistic_limit",
+      "computed_value": 17.0,
+      "description": "CHANGELOG.md: Scaling limit, realistic assumptions, 1.5 W stage",
+      "detail": "",
+      "ok": true,
+      "paper_value": 17.0
+    },
+    {
+      "check_id": "docs.changelog.aggressive_limit",
+      "computed_value": 1959.0,
+      "description": "CHANGELOG.md: Scaling limit, all assumptions favourable, 3.6 W stage",
+      "detail": "",
+      "ok": true,
+      "paper_value": 1959.0
+    },
+    {
+      "check_id": "docs.changelog.batching_gain",
+      "computed_value": 3.0,
+      "description": "CHANGELOG.md: `RUN_BATCH` gain on the optimistic limit",
+      "detail": "",
+      "ok": true,
+      "paper_value": 3.0
+    },
+    {
+      "check_id": "docs.changelog.cache_margin",
+      "computed_value": 1.8,
+      "description": "CHANGELOG.md: Cache-at-4K margin over the measured SRAM upper bound",
+      "detail": "",
+      "ok": true,
+      "paper_value": 1.8
+    },
+    {
+      "check_id": "docs.changelog.coverage",
+      "computed_value": null,
+      "description": "CHANGELOG.md headline table was actually audited",
+      "detail": "matched 4 headline row(s); fewer than 3 means the table stopped being recognised, not that the document got shorter",
+      "ok": true,
+      "paper_value": 4.0
+    },
+    {
+      "check_id": "constants.waveform_mw_per_qubit_realistic",
+      "computed_value": 23.0,
+      "description": "constant: `waveform_mw_per_qubit`, realistic",
+      "detail": "",
+      "ok": true,
+      "paper_value": 23.0
+    },
+    {
+      "check_id": "constants.waveform_mw_per_qubit_optimistic",
+      "computed_value": 0.25,
+      "description": "constant: `waveform_mw_per_qubit`, optimistic",
+      "detail": "",
+      "ok": true,
+      "paper_value": 0.25
+    },
+    {
+      "check_id": "constants.serdes_pj_per_bit_realistic",
+      "computed_value": 1.6,
+      "description": "constant: `serdes_pj_per_bit`, realistic",
+      "detail": "",
+      "ok": true,
+      "paper_value": 1.6
+    },
+    {
+      "check_id": "constants.serdes_pj_per_bit_optimistic",
+      "computed_value": 0.673,
+      "description": "constant: `serdes_pj_per_bit`, optimistic",
+      "detail": "",
+      "ok": true,
+      "paper_value": 0.673
+    },
+    {
+      "check_id": "constants.lane_rate_gbps",
+      "computed_value": 25.0,
+      "description": "constant: `lane_rate_gbps`",
+      "detail": "",
+      "ok": true,
+      "paper_value": 25.0
+    },
+    {
+      "check_id": "constants.cooling_budget_w_conventional",
+      "computed_value": 1.5,
+      "description": "constant: `cooling_budget_w`, conventional",
+      "detail": "",
+      "ok": true,
+      "paper_value": 1.5
+    },
+    {
+      "check_id": "constants.cooling_budget_w_aggressive",
+      "computed_value": 3.6,
+      "description": "constant: `cooling_budget_w`, aggressive",
+      "detail": "",
+      "ok": true,
+      "paper_value": 3.6
+    },
+    {
+      "check_id": "constants.sram_mw_per_kb.0",
+      "computed_value": 0.05,
+      "description": "constant: `sram_mw_per_kb`",
+      "detail": "",
+      "ok": true,
+      "paper_value": 0.05
+    },
+    {
+      "check_id": "constants.sram_mw_per_kb.1",
+      "computed_value": 0.5,
+      "description": "constant: `sram_mw_per_kb`",
+      "detail": "",
+      "ok": true,
+      "paper_value": 0.5
+    },
+    {
+      "check_id": "packet_size.header",
+      "computed_value": 28.0,
+      "description": "wire size: Header",
+      "detail": "",
+      "ok": true,
+      "paper_value": 28.0
+    },
+    {
+      "check_id": "packet_size.hmac",
+      "computed_value": 16.0,
+      "description": "wire size: HMAC-SHA256 tag (truncated)",
+      "detail": "",
+      "ok": true,
+      "paper_value": 16.0
+    },
+    {
+      "check_id": "packet_size.run_macro_unauthenticated",
+      "computed_value": 57.0,
+      "description": "wire size: `RUN_MACRO`, unauthenticated",
+      "detail": "",
+      "ok": true,
+      "paper_value": 57.0
+    },
+    {
+      "check_id": "packet_size.run_macro_authenticated",
+      "computed_value": 73.0,
+      "description": "wire size: `RUN_MACRO`, authenticated",
+      "detail": "",
+      "ok": true,
+      "paper_value": 73.0
+    },
+    {
+      "check_id": "packet_size.measure_authenticated",
+      "computed_value": 88.0,
+      "description": "wire size: `MEASURE`, authenticated",
+      "detail": "",
+      "ok": true,
+      "paper_value": 88.0
+    },
+    {
+      "check_id": "packet_size.operation_record",
+      "computed_value": 8.0,
+      "description": "wire size: `RUN_BATCH` operation record",
+      "detail": "",
+      "ok": true,
+      "paper_value": 8.0
+    },
+    {
+      "check_id": "packet_size.maximum_operations",
+      "computed_value": 8191.0,
+      "description": "wire size: Maximum operations per batch",
+      "detail": "",
+      "ok": true,
+      "paper_value": 8191.0
+    },
+    {
+      "check_id": "scaling_limit.realistic",
+      "computed_value": 17.0,
+      "description": "max feasible qubits: realistic",
+      "detail": "",
+      "ok": true,
+      "paper_value": 17.0
+    },
+    {
+      "check_id": "scaling_limit_cause.realistic",
+      "computed_value": "4K_cooling_budget",
+      "description": "binding constraint: realistic",
+      "detail": "",
+      "ok": true,
+      "paper_value": "4 K cooling budget"
+    },
+    {
+      "check_id": "scaling_limit.realistic_32_way_run_batch",
+      "computed_value": 21.0,
+      "description": "max feasible qubits: realistic + 32-way `RUN_BATCH`",
+      "detail": "",
+      "ok": true,
+      "paper_value": 21.0
+    },
+    {
+      "check_id": "scaling_limit_cause.realistic_32_way_run_batch",
+      "computed_value": "4K_cooling_budget",
+      "description": "binding constraint: realistic + 32-way `RUN_BATCH`",
+      "detail": "",
+      "ok": true,
+      "paper_value": "4 K cooling budget"
+    },
+    {
+      "check_id": "scaling_limit.optimistic",
+      "computed_value": 260.0,
+      "description": "max feasible qubits: optimistic",
+      "detail": "",
+      "ok": true,
+      "paper_value": 260.0
+    },
+    {
+      "check_id": "scaling_limit_cause.optimistic",
+      "computed_value": "4K_cooling_budget",
+      "description": "binding constraint: optimistic",
+      "detail": "",
+      "ok": true,
+      "paper_value": "4 K cooling budget"
+    },
+    {
+      "check_id": "scaling_limit.optimistic_32_way_run_batch",
+      "computed_value": 783.0,
+      "description": "max feasible qubits: optimistic + 32-way `RUN_BATCH`",
+      "detail": "",
+      "ok": true,
+      "paper_value": 783.0
+    },
+    {
+      "check_id": "scaling_limit_cause.optimistic_32_way_run_batch",
+      "computed_value": "4K_cooling_budget",
+      "description": "binding constraint: optimistic + 32-way `RUN_BATCH`",
+      "detail": "",
+      "ok": true,
+      "paper_value": "4 K cooling budget"
+    },
+    {
+      "check_id": "scaling_limit.aggressive_upper_bound_every_assumption_favourable_3_6_w_cryostat_32_way_batching",
+      "computed_value": 1959.0,
+      "description": "max feasible qubits: aggressive upper bound (every assumption favourable, 3.6 W cryostat, 32-way batching)",
+      "detail": "",
+      "ok": true,
+      "paper_value": 1959.0
+    },
+    {
+      "check_id": "scaling_limit_cause.aggressive_upper_bound_every_assumption_favourable_3_6_w_cryostat_32_way_batching",
+      "computed_value": "4K_cooling_budget",
+      "description": "binding constraint: aggressive upper bound (every assumption favourable, 3.6 W cryostat, 32-way batching)",
+      "detail": "",
+      "ok": true,
+      "paper_value": "4 K cooling budget"
+    },
+    {
+      "check_id": "realistic_load.fibres.16",
+      "computed_value": 1.0,
+      "description": "fibres required at 16 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 1.0
+    },
+    {
+      "check_id": "realistic_load.mw.16",
+      "computed_value": 680.2,
+      "description": "4 K load at 16 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 680.2
+    },
+    {
+      "check_id": "realistic_load.verdict.16",
+      "computed_value": "pass",
+      "description": "feasibility at 16 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": "pass"
+    },
+    {
+      "check_id": "realistic_load.fibres.64",
+      "computed_value": 2.0,
+      "description": "fibres required at 64 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 2.0
+    },
+    {
+      "check_id": "realistic_load.mw.64",
+      "computed_value": 2117.4,
+      "description": "4 K load at 64 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 2117.4
+    },
+    {
+      "check_id": "realistic_load.verdict.64",
+      "computed_value": "fail",
+      "description": "feasibility at 64 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": "fail"
+    },
+    {
+      "check_id": "realistic_load.fibres.256",
+      "computed_value": 8.0,
+      "description": "fibres required at 256 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 8.0
+    },
+    {
+      "check_id": "realistic_load.mw.256",
+      "computed_value": 7869.7,
+      "description": "4 K load at 256 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 7869.7
+    },
+    {
+      "check_id": "realistic_load.verdict.256",
+      "computed_value": "fail",
+      "description": "feasibility at 256 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": "fail"
+    },
+    {
+      "check_id": "realistic_load.fibres.1024",
+      "computed_value": 28.0,
+      "description": "fibres required at 1024 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 28.0
+    },
+    {
+      "check_id": "realistic_load.mw.1024",
+      "computed_value": 30878.8,
+      "description": "4 K load at 1024 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 30878.8
+    },
+    {
+      "check_id": "realistic_load.verdict.1024",
+      "computed_value": "fail",
+      "description": "feasibility at 1024 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": "fail"
+    },
+    {
+      "check_id": "realistic_load.fibres.4096",
+      "computed_value": 112.0,
+      "description": "fibres required at 4096 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 112.0
+    },
+    {
+      "check_id": "realistic_load.mw.4096",
+      "computed_value": 122915.3,
+      "description": "4 K load at 4096 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 122915.3
+    },
+    {
+      "check_id": "realistic_load.verdict.4096",
+      "computed_value": "fail",
+      "description": "feasibility at 4096 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": "fail"
+    },
+    {
+      "check_id": "rt_reduction.constant.16",
+      "computed_value": 3.0,
+      "description": "RT reduction with constant fibres at 16 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 3.0
+    },
+    {
+      "check_id": "rt_reduction.derived.16",
+      "computed_value": 3.6,
+      "description": "RT reduction with derived fibres at 16 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 3.6
+    },
+    {
+      "check_id": "rt_reduction.mw.16",
+      "computed_value": 680,
+      "description": "4 K active power at 16 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 680.0
+    },
+    {
+      "check_id": "rt_reduction.constant.64",
+      "computed_value": 12.0,
+      "description": "RT reduction with constant fibres at 64 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 12.0
+    },
+    {
+      "check_id": "rt_reduction.derived.64",
+      "computed_value": 12.0,
+      "description": "RT reduction with derived fibres at 64 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 12.0
+    },
+    {
+      "check_id": "rt_reduction.mw.64",
+      "computed_value": 2117,
+      "description": "4 K active power at 64 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 2117.0
+    },
+    {
+      "check_id": "rt_reduction.constant.256",
+      "computed_value": 48.0,
+      "description": "RT reduction with constant fibres at 256 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 48.0
+    },
+    {
+      "check_id": "rt_reduction.derived.256",
+      "computed_value": 24.0,
+      "description": "RT reduction with derived fibres at 256 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 24.0
+    },
+    {
+      "check_id": "rt_reduction.mw.256",
+      "computed_value": 7870,
+      "description": "4 K active power at 256 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 7870.0
+    },
+    {
+      "check_id": "rt_reduction.constant.1024",
+      "computed_value": 192.0,
+      "description": "RT reduction with constant fibres at 1024 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 192.0
+    },
+    {
+      "check_id": "rt_reduction.derived.1024",
+      "computed_value": 36.0,
+      "description": "RT reduction with derived fibres at 1024 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 36.0
+    },
+    {
+      "check_id": "rt_reduction.mw.1024",
+      "computed_value": 30879,
+      "description": "4 K active power at 1024 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 30879.0
+    },
+    {
+      "check_id": "batching.frame_bytes.1",
+      "computed_value": 73.0,
+      "description": "frame bytes at 1 ops/packet",
+      "detail": "",
+      "ok": true,
+      "paper_value": 73.0
+    },
+    {
+      "check_id": "batching.bytes_per_op.1",
+      "computed_value": 76.0,
+      "description": "bytes per op at 1 ops/packet",
+      "detail": "",
+      "ok": true,
+      "paper_value": 76.0
+    },
+    {
+      "check_id": "batching.downlink_gbps.1",
+      "computed_value": 778.24,
+      "description": "downlink at 1 ops/packet",
+      "detail": "",
+      "ok": true,
+      "paper_value": 778.24
+    },
+    {
+      "check_id": "batching.gain.1",
+      "computed_value": 9.2,
+      "description": "gain vs streaming at 1 ops/packet",
+      "detail": "",
+      "ok": true,
+      "paper_value": 9.2
+    },
+    {
+      "check_id": "batching.fibres.1",
+      "computed_value": 8.0,
+      "description": "fibres at 1 ops/packet",
+      "detail": "",
+      "ok": true,
+      "paper_value": 8.0
+    },
+    {
+      "check_id": "batching.limit.1",
+      "computed_value": 260.0,
+      "description": "scaling limit at 1 ops/packet",
+      "detail": "",
+      "ok": true,
+      "paper_value": 260.0
+    },
+    {
+      "check_id": "batching.frame_bytes.4",
+      "computed_value": 84.0,
+      "description": "frame bytes at 4 ops/packet",
+      "detail": "",
+      "ok": true,
+      "paper_value": 84.0
+    },
+    {
+      "check_id": "batching.bytes_per_op.4",
+      "computed_value": 21.0,
+      "description": "bytes per op at 4 ops/packet",
+      "detail": "",
+      "ok": true,
+      "paper_value": 21.0
+    },
+    {
+      "check_id": "batching.downlink_gbps.4",
+      "computed_value": 215.04,
+      "description": "downlink at 4 ops/packet",
+      "detail": "",
+      "ok": true,
+      "paper_value": 215.04
+    },
+    {
+      "check_id": "batching.gain.4",
+      "computed_value": 32.8,
+      "description": "gain vs streaming at 4 ops/packet",
+      "detail": "",
+      "ok": true,
+      "paper_value": 32.8
+    },
+    {
+      "check_id": "batching.fibres.4",
+      "computed_value": 3.0,
+      "description": "fibres at 4 ops/packet",
+      "detail": "",
+      "ok": true,
+      "paper_value": 3.0
+    },
+    {
+      "check_id": "batching.limit.4",
+      "computed_value": 583.0,
+      "description": "scaling limit at 4 ops/packet",
+      "detail": "",
+      "ok": true,
+      "paper_value": 583.0
+    },
+    {
+      "check_id": "batching.frame_bytes.16",
+      "computed_value": 180.0,
+      "description": "frame bytes at 16 ops/packet",
+      "detail": "",
+      "ok": true,
+      "paper_value": 180.0
+    },
+    {
+      "check_id": "batching.bytes_per_op.16",
+      "computed_value": 11.25,
+      "description": "bytes per op at 16 ops/packet",
+      "detail": "",
+      "ok": true,
+      "paper_value": 11.25
+    },
+    {
+      "check_id": "batching.downlink_gbps.16",
+      "computed_value": 115.2,
+      "description": "downlink at 16 ops/packet",
+      "detail": "",
+      "ok": true,
+      "paper_value": 115.2
+    },
+    {
+      "check_id": "batching.gain.16",
+      "computed_value": 60.5,
+      "description": "gain vs streaming at 16 ops/packet",
+      "detail": "",
+      "ok": true,
+      "paper_value": 60.5
+    },
+    {
+      "check_id": "batching.fibres.16",
+      "computed_value": 2.0,
+      "description": "fibres at 16 ops/packet",
+      "detail": "",
+      "ok": true,
+      "paper_value": 2.0
+    },
+    {
+      "check_id": "batching.limit.16",
+      "computed_value": 745.0,
+      "description": "scaling limit at 16 ops/packet",
+      "detail": "",
+      "ok": true,
+      "paper_value": 745.0
+    },
+    {
+      "check_id": "batching.frame_bytes.32",
+      "computed_value": 308.0,
+      "description": "frame bytes at 32 ops/packet",
+      "detail": "",
+      "ok": true,
+      "paper_value": 308.0
+    },
+    {
+      "check_id": "batching.bytes_per_op.32",
+      "computed_value": 9.625,
+      "description": "bytes per op at 32 ops/packet",
+      "detail": "",
+      "ok": true,
+      "paper_value": 9.625
+    },
+    {
+      "check_id": "batching.downlink_gbps.32",
+      "computed_value": 98.56,
+      "description": "downlink at 32 ops/packet",
+      "detail": "",
+      "ok": true,
+      "paper_value": 98.56
+    },
+    {
+      "check_id": "batching.gain.32",
+      "computed_value": 70.4,
+      "description": "gain vs streaming at 32 ops/packet",
+      "detail": "",
+      "ok": true,
+      "paper_value": 70.4
+    },
+    {
+      "check_id": "batching.fibres.32",
+      "computed_value": 2.0,
+      "description": "fibres at 32 ops/packet",
+      "detail": "",
+      "ok": true,
+      "paper_value": 2.0
+    },
+    {
+      "check_id": "batching.limit.32",
+      "computed_value": 783.0,
+      "description": "scaling limit at 32 ops/packet",
+      "detail": "",
+      "ok": true,
+      "paper_value": 783.0
+    },
+    {
+      "check_id": "batching.frame_bytes.128",
+      "computed_value": 1076.0,
+      "description": "frame bytes at 128 ops/packet",
+      "detail": "",
+      "ok": true,
+      "paper_value": 1076.0
+    },
+    {
+      "check_id": "batching.bytes_per_op.128",
+      "computed_value": 8.406,
+      "description": "bytes per op at 128 ops/packet",
+      "detail": "",
+      "ok": true,
+      "paper_value": 8.406
+    },
+    {
+      "check_id": "batching.downlink_gbps.128",
+      "computed_value": 86.08,
+      "description": "downlink at 128 ops/packet",
+      "detail": "",
+      "ok": true,
+      "paper_value": 86.08
+    },
+    {
+      "check_id": "batching.gain.128",
+      "computed_value": 80.2,
+      "description": "gain vs streaming at 128 ops/packet",
+      "detail": "",
+      "ok": true,
+      "paper_value": 80.2
+    },
+    {
+      "check_id": "batching.fibres.128",
+      "computed_value": 1.0,
+      "description": "fibres at 128 ops/packet",
+      "detail": "",
+      "ok": true,
+      "paper_value": 1.0
+    },
+    {
+      "check_id": "batching.limit.128",
+      "computed_value": 813.0,
+      "description": "scaling limit at 128 ops/packet",
+      "detail": "",
+      "ok": true,
+      "paper_value": 813.0
+    },
+    {
+      "check_id": "sensitivity.limit.cooling_budget_w",
+      "computed_value": 243.0,
+      "description": "perturbed limit for cooling_budget_w",
+      "detail": "",
+      "ok": true,
+      "paper_value": 243.0
+    },
+    {
+      "check_id": "sensitivity.gain.cooling_budget_w",
+      "computed_value": 14.294,
+      "description": "limit gain for cooling_budget_w",
+      "detail": "",
+      "ok": true,
+      "paper_value": 14.29
+    },
+    {
+      "check_id": "sensitivity.limit.waveform_mw_per_qubit",
+      "computed_value": 58.0,
+      "description": "perturbed limit for waveform_mw_per_qubit",
+      "detail": "",
+      "ok": true,
+      "paper_value": 58.0
+    },
+    {
+      "check_id": "sensitivity.gain.waveform_mw_per_qubit",
+      "computed_value": 3.412,
+      "description": "limit gain for waveform_mw_per_qubit",
+      "detail": "",
+      "ok": true,
+      "paper_value": 3.41
+    },
+    {
+      "check_id": "sensitivity.limit.fixed_control_mw",
+      "computed_value": 24.0,
+      "description": "perturbed limit for fixed_control_mw",
+      "detail": "",
+      "ok": true,
+      "paper_value": 24.0
+    },
+    {
+      "check_id": "sensitivity.gain.fixed_control_mw",
+      "computed_value": 1.412,
+      "description": "limit gain for fixed_control_mw",
+      "detail": "",
+      "ok": true,
+      "paper_value": 1.41
+    },
+    {
+      "check_id": "sensitivity.limit.serdes_pj_per_bit",
+      "computed_value": 21.0,
+      "description": "perturbed limit for serdes_pj_per_bit",
+      "detail": "",
+      "ok": true,
+      "paper_value": 21.0
+    },
+    {
+      "check_id": "sensitivity.gain.serdes_pj_per_bit",
+      "computed_value": 1.235,
+      "description": "limit gain for serdes_pj_per_bit",
+      "detail": "",
+      "ok": true,
+      "paper_value": 1.24
+    },
+    {
+      "check_id": "sensitivity.limit.ops_per_packet",
+      "computed_value": 21.0,
+      "description": "perturbed limit for ops_per_packet",
+      "detail": "",
+      "ok": true,
+      "paper_value": 21.0
+    },
+    {
+      "check_id": "sensitivity.gain.ops_per_packet",
+      "computed_value": 1.235,
+      "description": "limit gain for ops_per_packet",
+      "detail": "",
+      "ok": true,
+      "paper_value": 1.24
+    },
+    {
+      "check_id": "sensitivity.limit.sram_mw_per_kb",
+      "computed_value": 18.0,
+      "description": "perturbed limit for sram_mw_per_kb",
+      "detail": "",
+      "ok": true,
+      "paper_value": 18.0
+    },
+    {
+      "check_id": "sensitivity.gain.sram_mw_per_kb",
+      "computed_value": 1.059,
+      "description": "limit gain for sram_mw_per_kb",
+      "detail": "",
+      "ok": true,
+      "paper_value": 1.06
+    },
+    {
+      "check_id": "sensitivity.limit.lane_rate_gbps",
+      "computed_value": 17.0,
+      "description": "perturbed limit for lane_rate_gbps",
+      "detail": "",
+      "ok": true,
+      "paper_value": 17.0
+    },
+    {
+      "check_id": "sensitivity.gain.lane_rate_gbps",
+      "computed_value": 1.0,
+      "description": "limit gain for lane_rate_gbps",
+      "detail": "",
+      "ok": true,
+      "paper_value": 1.0
+    },
+    {
+      "check_id": "sensitivity.limit.max_fibers",
+      "computed_value": 17.0,
+      "description": "perturbed limit for max_fibers",
+      "detail": "",
+      "ok": true,
+      "paper_value": 17.0
+    },
+    {
+      "check_id": "sensitivity.gain.max_fibers",
+      "computed_value": 1.0,
+      "description": "limit gain for max_fibers",
+      "detail": "",
+      "ok": true,
+      "paper_value": 1.0
+    },
+    {
+      "check_id": "cache.4k.sram_mw.16",
+      "computed_value": 3.2,
+      "description": "4 K cache SRAM at 16 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 3.2
+    },
+    {
+      "check_id": "cache.4k.serdes_mw.16",
+      "computed_value": 4.8,
+      "description": "4 K cache SerDes at 16 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 4.8
+    },
+    {
+      "check_id": "cache.4k.total_4k_mw.16",
+      "computed_value": 64.8,
+      "description": "4 K cache total at 16 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 64.8
+    },
+    {
+      "check_id": "cache.300k.serdes_mw.16",
+      "computed_value": 63.4,
+      "description": "300 K memory SerDes at 16 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 63.4
+    },
+    {
+      "check_id": "cache.300k.total_4k_mw.16",
+      "computed_value": 120.2,
+      "description": "300 K memory total at 16 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 120.2
+    },
+    {
+      "check_id": "cache.winner.16",
+      "computed_value": "cache_at_4k",
+      "description": "placement winner at 16 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": "cache_at_4k"
+    },
+    {
+      "check_id": "cache.breakeven.16",
+      "computed_value": 0.9156,
+      "description": "SRAM break-even at 16 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 0.9156
+    },
+    {
+      "check_id": "cache.4k.sram_mw.64",
+      "computed_value": 12.8,
+      "description": "4 K cache SRAM at 64 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 12.8
+    },
+    {
+      "check_id": "cache.4k.serdes_mw.64",
+      "computed_value": 17.1,
+      "description": "4 K cache SerDes at 64 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 17.1
+    },
+    {
+      "check_id": "cache.4k.total_4k_mw.64",
+      "computed_value": 107.1,
+      "description": "4 K cache total at 64 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 107.1
+    },
+    {
+      "check_id": "cache.300k.serdes_mw.64",
+      "computed_value": 252.1,
+      "description": "300 K memory SerDes at 64 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 252.1
+    },
+    {
+      "check_id": "cache.300k.total_4k_mw.64",
+      "computed_value": 329.3,
+      "description": "300 K memory total at 64 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 329.3
+    },
+    {
+      "check_id": "cache.winner.64",
+      "computed_value": "cache_at_4k",
+      "description": "placement winner at 64 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": "cache_at_4k"
+    },
+    {
+      "check_id": "cache.breakeven.64",
+      "computed_value": 0.9178,
+      "description": "SRAM break-even at 64 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 0.9178
+    },
+    {
+      "check_id": "cache.4k.sram_mw.256",
+      "computed_value": 51.2,
+      "description": "4 K cache SRAM at 256 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 51.2
+    },
+    {
+      "check_id": "cache.4k.serdes_mw.256",
+      "computed_value": 68.6,
+      "description": "4 K cache SerDes at 256 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 68.6
+    },
+    {
+      "check_id": "cache.4k.total_4k_mw.256",
+      "computed_value": 278.6,
+      "description": "4 K cache total at 256 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 278.6
+    },
+    {
+      "check_id": "cache.300k.serdes_mw.256",
+      "computed_value": 1008.4,
+      "description": "300 K memory SerDes at 256 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 1008.4
+    },
+    {
+      "check_id": "cache.300k.total_4k_mw.256",
+      "computed_value": 1167.2,
+      "description": "300 K memory total at 256 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 1167.2
+    },
+    {
+      "check_id": "cache.winner.256",
+      "computed_value": "cache_at_4k",
+      "description": "placement winner at 256 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": "cache_at_4k"
+    },
+    {
+      "check_id": "cache.breakeven.256",
+      "computed_value": 0.9178,
+      "description": "SRAM break-even at 256 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 0.9178
+    },
+    {
+      "check_id": "cache.4k.sram_mw.1024",
+      "computed_value": 204.8,
+      "description": "4 K cache SRAM at 1024 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 204.8
+    },
+    {
+      "check_id": "cache.4k.serdes_mw.1024",
+      "computed_value": 274.3,
+      "description": "4 K cache SerDes at 1024 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 274.3
+    },
+    {
+      "check_id": "cache.4k.total_4k_mw.1024",
+      "computed_value": 964.3,
+      "description": "4 K cache total at 1024 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 964.3
+    },
+    {
+      "check_id": "cache.300k.serdes_mw.1024",
+      "computed_value": 4033.6,
+      "description": "300 K memory SerDes at 1024 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 4033.6
+    },
+    {
+      "check_id": "cache.300k.total_4k_mw.1024",
+      "computed_value": 4518.8,
+      "description": "300 K memory total at 1024 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 4518.8
+    },
+    {
+      "check_id": "cache.winner.1024",
+      "computed_value": "cache_at_4k",
+      "description": "placement winner at 1024 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": "cache_at_4k"
+    },
+    {
+      "check_id": "cache.breakeven.1024",
+      "computed_value": 0.9178,
+      "description": "SRAM break-even at 1024 qubits",
+      "detail": "",
+      "ok": true,
+      "paper_value": 0.9178
+    },
+    {
+      "check_id": "compiler.small_demo_4q.gate_count",
+      "computed_value": 10.0,
+      "description": "small_demo_4q gates",
+      "detail": "",
+      "ok": true,
+      "paper_value": 10.0
+    },
+    {
+      "check_id": "compiler.small_demo_4q.layer_count",
+      "computed_value": 4.0,
+      "description": "small_demo_4q layers",
+      "detail": "",
+      "ok": true,
+      "paper_value": 4.0
+    },
+    {
+      "check_id": "compiler.small_demo_4q.makespan_ticks",
+      "computed_value": 2456.0,
+      "description": "small_demo_4q makespan",
+      "detail": "",
+      "ok": true,
+      "paper_value": 2456.0
+    },
+    {
+      "check_id": "compiler.small_demo_4q.total_packets",
+      "computed_value": 12.0,
+      "description": "small_demo_4q packets",
+      "detail": "",
+      "ok": true,
+      "paper_value": 12.0
+    },
+    {
+      "check_id": "compiler.small_demo_4q.total_wire_bytes",
+      "computed_value": 1908.0,
+      "description": "small_demo_4q wire bytes",
+      "detail": "",
+      "ok": true,
+      "paper_value": 1908.0
+    },
+    {
+      "check_id": "compiler.small_demo_4q.hit_rate",
+      "computed_value": 0.0,
+      "description": "small_demo_4q cache hit rate",
+      "detail": "",
+      "ok": true,
+      "paper_value": 0.0
+    },
+    {
+      "check_id": "compiler.small_demo_4q.matches_intent",
+      "computed_value": true,
+      "description": "small_demo_4q executed as intended",
+      "detail": "",
+      "ok": true,
+      "paper_value": true
+    },
+    {
+      "check_id": "compiler.ghz_16q.gate_count",
+      "computed_value": 32.0,
+      "description": "ghz_16q gates",
+      "detail": "",
+      "ok": true,
+      "paper_value": 32.0
+    },
+    {
+      "check_id": "compiler.ghz_16q.layer_count",
+      "computed_value": 17.0,
+      "description": "ghz_16q layers",
+      "detail": "",
+      "ok": true,
+      "paper_value": 17.0
+    },
+    {
+      "check_id": "compiler.ghz_16q.makespan_ticks",
+      "computed_value": 12280.0,
+      "description": "ghz_16q makespan",
+      "detail": "",
+      "ok": true,
+      "paper_value": 12280.0
+    },
+    {
+      "check_id": "compiler.ghz_16q.total_packets",
+      "computed_value": 35.0,
+      "description": "ghz_16q packets",
+      "detail": "",
+      "ok": true,
+      "paper_value": 35.0
+    },
+    {
+      "check_id": "compiler.ghz_16q.total_wire_bytes",
+      "computed_value": 6088.0,
+      "description": "ghz_16q wire bytes",
+      "detail": "",
+      "ok": true,
+      "paper_value": 6088.0
+    },
+    {
+      "check_id": "compiler.ghz_16q.hit_rate",
+      "computed_value": 0.0,
+      "description": "ghz_16q cache hit rate",
+      "detail": "",
+      "ok": true,
+      "paper_value": 0.0
+    },
+    {
+      "check_id": "compiler.ghz_16q.matches_intent",
+      "computed_value": true,
+      "description": "ghz_16q executed as intended",
+      "detail": "",
+      "ok": true,
+      "paper_value": true
+    },
+    {
+      "check_id": "compiler.syndrome_4_rounds.gate_count",
+      "computed_value": 80.0,
+      "description": "syndrome_4_rounds gates",
+      "detail": "",
+      "ok": true,
+      "paper_value": 80.0
+    },
+    {
+      "check_id": "compiler.syndrome_4_rounds.layer_count",
+      "computed_value": 22.0,
+      "description": "syndrome_4_rounds layers",
+      "detail": "",
+      "ok": true,
+      "paper_value": 22.0
+    },
+    {
+      "check_id": "compiler.syndrome_4_rounds.makespan_ticks",
+      "computed_value": 7592.0,
+      "description": "syndrome_4_rounds makespan",
+      "detail": "",
+      "ok": true,
+      "paper_value": 7592.0
+    },
+    {
+      "check_id": "compiler.syndrome_4_rounds.total_packets",
+      "computed_value": 22.0,
+      "description": "syndrome_4_rounds packets",
+      "detail": "",
+      "ok": true,
+      "paper_value": 22.0
+    },
+    {
+      "check_id": "compiler.syndrome_4_rounds.total_wire_bytes",
+      "computed_value": 3709.0,
+      "description": "syndrome_4_rounds wire bytes",
+      "detail": "",
+      "ok": true,
+      "paper_value": 3709.0
+    },
+    {
+      "check_id": "compiler.syndrome_4_rounds.hit_rate",
+      "computed_value": 0.8,
+      "description": "syndrome_4_rounds cache hit rate",
+      "detail": "",
+      "ok": true,
+      "paper_value": 0.8
+    },
+    {
+      "check_id": "compiler.syndrome_4_rounds.matches_intent",
+      "computed_value": true,
+      "description": "syndrome_4_rounds executed as intended",
+      "detail": "",
+      "ok": true,
+      "paper_value": true
+    },
+    {
+      "check_id": "faults.breaking_point.jitter_ticks",
+      "computed_value": 80.0,
+      "description": "breaking point: jitter_ticks",
+      "detail": "",
+      "ok": true,
+      "paper_value": 80.0
+    },
+    {
+      "check_id": "faults.last_passing.jitter_ticks",
+      "computed_value": 40.0,
+      "description": "last passing value: jitter_ticks",
+      "detail": "",
+      "ok": true,
+      "paper_value": 40.0
+    },
+    {
+      "check_id": "faults.breaking_point.packet_error_rate",
+      "computed_value": 0.01,
+      "description": "breaking point: packet_error_rate",
+      "detail": "",
+      "ok": true,
+      "paper_value": 0.01
+    },
+    {
+      "check_id": "faults.last_passing.packet_error_rate",
+      "computed_value": 0.0,
+      "description": "last passing value: packet_error_rate",
+      "detail": "",
+      "ok": true,
+      "paper_value": 0.0
+    },
+    {
+      "check_id": "faults.breaking_point.router_queue_depth",
+      "computed_value": 128.0,
+      "description": "breaking point: router_queue_depth",
+      "detail": "",
+      "ok": true,
+      "paper_value": 128.0
+    },
+    {
+      "check_id": "faults.last_passing.router_queue_depth",
+      "computed_value": 168.0,
+      "description": "last passing value: router_queue_depth",
+      "detail": "",
+      "ok": true,
+      "paper_value": 168.0
+    },
+    {
+      "check_id": "faults.breaking_point.crosstalk_scale",
+      "computed_value": 3.5,
+      "description": "breaking point: crosstalk_scale",
+      "detail": "",
+      "ok": true,
+      "paper_value": 3.5
+    },
+    {
+      "check_id": "faults.last_passing.crosstalk_scale",
+      "computed_value": 3.0,
+      "description": "last passing value: crosstalk_scale",
+      "detail": "",
+      "ok": true,
+      "paper_value": 3.0
+    },
+    {
+      "check_id": "faults.breaking_point.drift_scale",
+      "computed_value": 1.5,
+      "description": "breaking point: drift_scale",
+      "detail": "",
+      "ok": true,
+      "paper_value": 1.5
+    },
+    {
+      "check_id": "faults.last_passing.drift_scale",
+      "computed_value": 1.0,
+      "description": "last passing value: drift_scale",
+      "detail": "",
+      "ok": true,
+      "paper_value": 1.0
+    },
+    {
+      "check_id": "faults.breaking_point.readout_snr_scale",
+      "computed_value": 0.6,
+      "description": "breaking point: readout_snr_scale",
+      "detail": "",
+      "ok": true,
+      "paper_value": 0.6
+    },
+    {
+      "check_id": "faults.last_passing.readout_snr_scale",
+      "computed_value": 0.8,
+      "description": "last passing value: readout_snr_scale",
+      "detail": "",
+      "ok": true,
+      "paper_value": 0.8
+    },
+    {
+      "check_id": "faults.coverage",
+      "computed_value": 6.0,
+      "description": "every swept axis appears in the paper",
+      "detail": "paper lists 6 of 6 swept axes; a swept axis missing from the paper is a result that was run and not reported",
+      "ok": true,
+      "paper_value": 6.0
+    }
+  ],
+  "checks_failed": 0,
+  "checks_total": 175,
+  "claims": [
+    {
+      "claim": "12.0x fewer room-temperature lines at 64 qubits, with a constant fibre count",
+      "evidence": "runs/phase3_routing_thermal/routing_thermal_metrics.json",
+      "status": "analytical estimate from stated assumptions"
+    },
+    {
+      "claim": "Sizing the trunk from the real packet rate cuts that reduction at 1024 qubits to 36.0x",
+      "evidence": "thermal.compare_architectures(1024, derive_fibers=True)",
+      "status": "analytical estimate from stated assumptions"
+    },
+    {
+      "claim": "The 4 K power budget is exhausted at 17 qubits under realistic per-block assumptions",
+      "evidence": "runs/phase3b_budgets/budget_metrics.json",
+      "status": "analytical estimate from stated assumptions"
+    },
+    {
+      "claim": "Stacking every favourable assumption reaches 1959 qubits, still cooling-limited",
+      "evidence": "runs/phase3b_budgets/budget_metrics.json",
+      "status": "analytical estimate from stated assumptions"
+    },
+    {
+      "claim": "RUN_BATCH saturates at 80.2x versus raw streaming, at 128 ops per packet",
+      "evidence": "runs/phase3b_budgets/budget_metrics.json",
+      "status": "analytical estimate from stated assumptions"
+    },
+    {
+      "claim": "Caching pulse macros at 4 K beats keeping memory at 300 K under these assumptions; 4 K SRAM would have to reach 0.9178 mW/KB to flip it",
+      "evidence": "runs/phase3b_budgets/budget_metrics.json",
+      "status": "analytical estimate from stated assumptions"
+    },
+    {
+      "claim": "That verdict survives the measured upper bound on 4 K SRAM (0.5 mW/KB) by 1.84x - survives_measured_upper_bound=True",
+      "evidence": "Prathapan et al., ESSCIRC 2022 (arXiv:2211.02017), 32 KB SRAM at 4 K, digital block 8-16 mW",
+      "status": "externally supported, not measured here"
+    },
+    {
+      "claim": "No missed deadlines in the Phase 2 scenario (0 missed of 5 executed)",
+      "evidence": "runs/phase2_demo/metrics.json",
+      "status": "measured in simulation"
+    },
+    {
+      "claim": "Invalid schedules are rejected with named causes (7 hard, 2 soft)",
+      "evidence": "runs/phase4_waveform_router/waveform_conflict_report.json",
+      "status": "measured in simulation"
+    },
+    {
+      "claim": "A stale macro-slot reference is caught rather than silently executed (30 hazards refused, matches_intent=False)",
+      "evidence": "runs/phase6_compiler/metrics.json",
+      "status": "measured in simulation"
+    },
+    {
+      "claim": "Compiled circuits execute the macros the compiler intended (3 circuits, all matching=True)",
+      "evidence": "runs/phase6_compiler/metrics.json",
+      "status": "measured in simulation"
+    },
+    {
+      "claim": "The optical trunk, packet framing, WDM single-fibre argument and in-cryostat controller are prior art",
+      "evidence": "US 12,079,690 B2, claim text fetched directly",
+      "status": "externally supported, not measured here"
+    },
+    {
+      "claim": "Direct optical control at the mK plane is risky",
+      "evidence": "prior art / physics argument (arXiv:2203.06577)",
+      "status": "externally supported, not measured here"
+    },
+    {
+      "claim": "Physical qubit fidelity is preserved by this architecture",
+      "evidence": "not measured; no qubit state exists in this repository",
+      "status": "unclaimed"
+    },
+    {
+      "claim": "Real 4 K thermal load matches the model",
+      "evidence": "not measured; no cryogenic hardware was used",
+      "status": "unclaimed"
+    },
+    {
+      "claim": "4 K SRAM power per KB, isolated from the logic sharing its supply",
+      "evidence": "not published anywhere found; only bounded from above by a whole digital block's measured power. The value in the model is still an assumption",
+      "status": "unclaimed"
+    }
+  ],
+  "criteria_total": 6,
+  "criteria_unmet": 0,
+  "mvp_criteria": [
+    {
+      "evidence": "two runs at seed 7 produce byte-identical traces",
+      "name": "simulator run is deterministic",
+      "passed": true
+    },
+    {
+      "evidence": "budget_metrics.json carries assumption_provenance",
+      "name": "all assumptions are printed",
+      "passed": true
+    },
+    {
+      "evidence": "a single flipped payload byte raises CrcError",
+      "name": "invalid packets are rejected",
+      "passed": true
+    },
+    {
+      "evidence": "the invalid schedule reports valid=false while the valid one reports true",
+      "name": "invalid schedules are rejected",
+      "passed": true
+    },
+    {
+      "evidence": "runs/phase3_routing_thermal/routing_thermal_metrics.json",
+      "name": "baseline vs proposed comparison is produced",
+      "passed": true
+    },
+    {
+      "evidence": "budget scenario `aggressive_upper_bound` reports feasible=false; the unguarded cache-pressure run reports matches_intent=false (30 hazards)",
+      "name": "at least one failure case is demonstrated honestly",
+      "passed": true
+    }
+  ],
+  "paper": "docs/paper-draft.md",
+  "passed": true
+}

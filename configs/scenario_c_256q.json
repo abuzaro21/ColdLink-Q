@@ -1,0 +1,18 @@
+{
+  "name": "C_256q_stress",
+  "purpose": "Scaling stress. Doc 08 asks this scenario to find router bottlenecks rather than pretend everything scales, so the queue is deliberately finite and crosstalk is doubled.",
+  "qubits": 256,
+  "packets": 96,
+  "seeds": [
+    11,
+    23,
+    37,
+    41,
+    59
+  ],
+  "faults": {
+    "jitter_ticks": 5,
+    "router_queue_depth": 8,
+    "crosstalk_scale": 2.0
+  }
+}

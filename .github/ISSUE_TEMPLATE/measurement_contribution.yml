@@ -1,0 +1,196 @@
+name: Measurement contribution
+description: You have a real measured figure the model can use.
+title: "[measurement] "
+labels: ["measurement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## The one number this project wants most
+
+        **4 K SRAM power per KB, isolated from the logic sharing its supply.**
+
+        It decides section 6 of `docs/paper-draft.md` outright, and nobody
+        appears to publish it. Where the question currently stands:
+
+        - the model assumes **0.05 mW/KB**, which is an invented number;
+        - the break-even that flips the cache-placement verdict is
+          **0.918 mW/KB**;
+        - the best available bound is **<= 0.5 mW/KB**, derived from Prathapan
+          et al. (ESSCIRC 2022, arXiv:2211.02017): a 32 KB SRAM in a 14 nm FinFET
+          AWG at 4 K with an 8-16 mW *digital block* that also contains the state
+          machine, datapath and a 32:4 serializer, clocked at the DAC sampling
+          rate;
+        - so the verdict survives real silicon by **1.84x**, not the 18x it
+          appears to win by against the project's own assumption.
+
+        A figure for the SRAM alone, at a stated boundary, would settle that
+        instead of bounding it. The room is 1.84x, so the measurement is
+        decisive either way - a value above the break-even flips the conclusion,
+        and that outcome is as welcome here as the other one.
+
+        ## Also wanted, in value order
+
+        1. **`cooling_budget_w`** for a named cryostat at a stated flange
+           temperature. The real range is 0.5-2.0 W on the same hardware
+           depending on that temperature, so a budget quoted without it is
+           under-specified. This constant dominates every other parameter in the
+           sensitivity analysis by an order of magnitude.
+        2. **`waveform_mw_per_qubit`** from a cryo-CMOS control ASIC at a stated
+           functional boundary. The 23 mW (Underwood, general RF AWG) and 2 mW
+           (Bardin, 16-word gate instruction set) figures differ by 10x because
+           they are different chips doing different jobs, not because either is
+           wrong. A figure without its boundary cannot be used here.
+        3. **A standalone mW-per-lane cryogenic optical receiver figure.** The
+           field publishes pJ/bit; the model was double-counting until that was
+           found, so per-lane terms are currently zero.
+
+        Anything else measured at 4 K is welcome. So is a negative result: "we
+        measured this and it does not behave as your model assumes" is a
+        contribution.
+
+  - type: input
+    id: quantity
+    attributes:
+      label: What was measured
+      placeholder: "SRAM array power at 4 K, 32 KB macro cache"
+    validations:
+      required: true
+
+  - type: input
+    id: value
+    attributes:
+      label: Value, with units
+      description: State the central value. Use the uncertainty field below for the spread.
+      placeholder: "0.21 mW/KB"
+    validations:
+      required: true
+
+  - type: textarea
+    id: boundary
+    attributes:
+      label: Measurement boundary - exactly what is inside the figure
+      description: >-
+        Required, and it is the field that decides whether the number is usable.
+        Name every block on the supply the measurement covers, and name what is
+        excluded. If the figure is a whole digital block containing the thing you
+        care about, say so - that makes it an upper bound, which is still useful
+        and will be tagged `literature_upper_bound` rather than `measured`.
+      placeholder: |
+        Included: SRAM array, sense amps, address decode.
+        Excluded: controller state machine, datapath, serializer, I/O pads.
+        The supply is separately rail-isolated from the datapath.
+    validations:
+      required: true
+
+  - type: input
+    id: temperature
+    attributes:
+      label: Temperature
+      description: >-
+        The temperature the device was at, not the nominal stage name. If it is a
+        cryostat flange figure, say which flange.
+      placeholder: "4.2 K at the device, 3.8 K flange"
+    validations:
+      required: true
+
+  - type: input
+    id: process
+    attributes:
+      label: Process node and part
+      description: Node, foundry if known, and the part or tape-out identifier.
+      placeholder: "14 nm bulk FinFET, test chip, 32 KB single-port SRAM macro"
+    validations:
+      required: true
+
+  - type: input
+    id: conditions
+    attributes:
+      label: Clock rate, duty cycle and activity factor
+      description: >-
+        Relevant because the existing bound is measured with the SRAM clocked at
+        a DAC sampling rate swept past 14 GHz, while a macro cache is read once
+        per pulse. A figure at the wrong duty cycle is a bound, not a value.
+      placeholder: "100 MHz read clock, 5% activity factor, retention otherwise"
+    validations:
+      required: true
+
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: >-
+        A DOI, arXiv id, conference paper with the figure or table number, a
+        datasheet with part number and revision, or your own measurement. If it
+        is your own, say so and complete the next field.
+    validations:
+      required: true
+
+  - type: textarea
+    id: method
+    attributes:
+      label: If this is your own measurement - instrument and method
+      description: >-
+        How the supply was isolated, what instrument read it, how the baseline
+        was subtracted, and how many devices or runs the figure represents. A
+        single-device figure is worth reporting; it just has to be labelled one.
+
+  - type: input
+    id: uncertainty
+    attributes:
+      label: Uncertainty or range
+      description: >-
+        Give both ends if it is a range, and say which end you would have the
+        model use. This project takes the pessimistic end of a range for its own
+        claims.
+      placeholder: "0.18-0.26 mW/KB across 4 dies"
+
+  - type: dropdown
+    id: replaces
+    attributes:
+      label: Which constant this replaces or bounds
+      options:
+        - sram_mw_per_kb
+        - cooling_budget_w
+        - waveform_mw_per_qubit
+        - serdes_pj_per_bit
+        - optical_rx_mw_per_lane / optical_tx_mw_per_lane
+        - lane_rate_gbps
+        - macro_cache_bytes_per_qubit
+        - fixed_control_mw
+        - a constant that does not exist yet
+        - none - it is context rather than a model input
+    validations:
+      required: true
+
+  - type: dropdown
+    id: tag
+    attributes:
+      label: Provenance tag this figure earns
+      description: >-
+        `measured` means the quantity itself was measured at the stated boundary.
+        `literature_upper_bound` means a larger block containing it was measured.
+        The distinction is emitted in `budget_metrics.json` rather than collapsed,
+        because collapsing it either way misreports what is known.
+      options:
+        - measured
+        - literature
+        - vendor
+        - literature_upper_bound
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: acknowledgement
+    attributes:
+      label: Before submitting
+      options:
+        - label: >-
+            The value above is for the boundary I described, not a datasheet
+            typical extrapolated to it, and not a room-temperature figure scaled
+            to 4 K.
+          required: true
+        - label: >-
+            I am willing to have this figure cited in `docs/paper-draft.md` and
+            `docs/prior-art-and-datasheets.md` with the attribution above.
+          required: true

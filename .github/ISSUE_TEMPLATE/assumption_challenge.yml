@@ -1,0 +1,170 @@
+name: Assumption challenge
+description: A constant in the model is wrong, and you can show why.
+title: "[assumption] "
+labels: ["assumption-challenge"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This is the most useful issue you can open here. The architecture this
+        repository models is prior art (US 12,079,690 B2). What the repository
+        contributes is the budget model and its assumption ledger, so a
+        successful challenge to a constant changes the contribution directly.
+
+        The rule this project applies to itself applies to this form: **a number
+        without provenance is an assumption.** Every constant in the model
+        carries a tag - `measured`, `literature`, `vendor`,
+        `literature_upper_bound`, or `assumption` - and a replacement value has
+        to arrive with the evidence that earns its tag. The citation field below
+        is required for that reason. If you have no citation and no measurement,
+        you are proposing to swap one assumption for another; say so plainly in
+        that field and it will be read as exactly that, which is still a
+        legitimate thing to file.
+
+        Constants already known to be ungrounded are listed in section 4.2 of
+        `docs/paper-draft.md`. Challenging one of those is expected. Challenging
+        a grounded one needs to engage with the source it is grounded to.
+
+        If you are supplying a new measured figure rather than disputing an
+        existing one, use **Measurement contribution** instead.
+
+  - type: dropdown
+    id: constant
+    attributes:
+      label: Which constant
+      options:
+        - waveform_mw_per_qubit
+        - serdes_pj_per_bit
+        - cooling_budget_w
+        - sram_mw_per_kb
+        - lane_rate_gbps
+        - max_fibers
+        - lanes_per_fiber
+        - macro_cache_bytes_per_qubit
+        - fixed_control_mw
+        - thermal_margin
+        - optical_rx_mw_per_lane / optical_tx_mw_per_lane
+        - crosstalk_linewidth_hz
+        - guard_band_hz / cross_line_guard_band_hz
+        - macro_cache_entries
+        - another constant (name it in the next field)
+    validations:
+      required: true
+
+  - type: input
+    id: constant_name
+    attributes:
+      label: Exact name and location
+      description: >-
+        The identifier as it appears in the source, and the file it lives in.
+        Most live in `src/coldlinkq/budget.py`; the router constants live in
+        `src/coldlinkq/waveform.py`.
+      placeholder: "sram_mw_per_kb in src/coldlinkq/budget.py"
+    validations:
+      required: true
+
+  - type: input
+    id: current_value
+    attributes:
+      label: The value the model currently uses, with units
+      description: Read it out of the source or out of the provenance block in `runs/phase3b_budgets/budget_metrics.json`.
+      placeholder: "0.05 mW/KB"
+    validations:
+      required: true
+
+  - type: input
+    id: proposed_value
+    attributes:
+      label: The value you believe is correct, with units
+      description: >-
+        A single number, or a range with both ends stated. If you can only argue
+        a bound rather than a value, give the bound and say which side it bounds.
+      placeholder: "0.5 mW/KB, upper bound"
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Citation or measurement
+      description: >-
+        Required. A paper (DOI or arXiv id, plus the figure, table or page the
+        number is on), a vendor datasheet (part number and revision), or a
+        measurement you made (see the Measurement contribution form for what a
+        measurement needs to carry). Secondary sources quoting a primary source
+        are acceptable only if you name the primary. "Industry consensus",
+        "well known", and an unsourced number are assumptions, and this form
+        will treat them as such.
+    validations:
+      required: true
+
+  - type: textarea
+    id: boundary
+    attributes:
+      label: Measurement boundary of your figure
+      description: >-
+        What is included in the number and what is not. This is where most
+        disagreements in this field actually live: the 23 mW/qubit and 2 mW/qubit
+        figures in the references differ by 10x because they are different chips
+        doing different jobs at different boundaries, not because either is
+        wrong. Also state temperature and process node where they apply.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: provenance
+    attributes:
+      label: Provenance tag your value would carry
+      options:
+        - measured
+        - literature
+        - vendor
+        - literature_upper_bound
+        - assumption
+    validations:
+      required: true
+
+  - type: dropdown
+    id: conclusion
+    attributes:
+      label: Which conclusion you think this changes
+      description: >-
+        The sensitivity table in section 5.4 of `docs/paper-draft.md` shows what
+        each constant moves. `lane_rate_gbps` and `max_fibers` are measured as
+        inert - changing them by 10x moves nothing - so a challenge to one of
+        those is a correctness point, not a headline point, and that is fine.
+      options:
+        - "The realistic scaling limit (17 qubits)"
+        - "The aggressive upper bound (1959 qubits)"
+        - "Cooling binds rather than bandwidth"
+        - "SerDes data movement dominates at scale, not waveform synthesis"
+        - "The cache-at-4K vs memory-at-300K verdict"
+        - "The 80.2x RUN_BATCH saturation point"
+        - "A waveform-router conflict result"
+        - "None of the headline conclusions - correctness only"
+        - "I do not know"
+    validations:
+      required: true
+
+  - type: textarea
+    id: effect
+    attributes:
+      label: What the model returns with your value substituted, if you ran it
+      description: >-
+        Optional but worth doing, and it is cheap: change the constant, run
+        `python examples/run_benchmarks.py`, and paste what moved. The suite
+        exits non-zero when the paper disagrees with the model, so the
+        disagreements it prints are a ready-made list of every claim your value
+        invalidates.
+      render: text
+
+  - type: checkboxes
+    id: acknowledgement
+    attributes:
+      label: Before submitting
+      options:
+        - label: >-
+            I have given a citation or a measurement above, or I have stated
+            plainly that I have neither and that this is an assumption-for-
+            assumption swap.
+          required: true

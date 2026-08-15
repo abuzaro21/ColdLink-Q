@@ -1,0 +1,103 @@
+name: CI
+
+# Three things are checked, in increasing order of what they catch:
+#
+#   1. the tests pass;
+#   2. the paper still agrees with the model, cell by cell;
+#   3. the committed artifacts under runs/ are byte-identical to a fresh run.
+#
+# (3) is the one worth having. The artifacts are committed so a reader can check
+# the paper without running anything, which only means something if they are
+# reproducible. Measured locally: two consecutive full runs produce byte-identical
+# output, so a diff here is a real change, never noise.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: tests (python ${{ matrix.python }} / ${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.10", "3.11", "3.12", "3.13"]
+        os: [ubuntu-latest]
+        include:
+          # The project is developed on Windows, so it is checked there too.
+          # Line endings are the usual way a pure-Python project still manages
+          # to be platform-dependent.
+          - python: "3.12"
+            os: windows-latest
+          - python: "3.12"
+            os: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+
+      - name: Confirm there is nothing to install
+        shell: bash
+        run: |
+          # Zero third-party dependencies is a claim this repository makes, and
+          # a claim nothing checks is a hope. A test asserts it from the import
+          # graph; this asserts it from the absence of any install step.
+          test ! -f requirements.txt || (echo "requirements.txt appeared" && exit 1)
+          python -c "import sys; print(sys.version)"
+
+      - name: Tests
+        run: python -m unittest discover tests --verbose
+
+  audit:
+    name: paper audit and artifact reproducibility
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Regenerate everything and audit the paper against it
+        # Exits non-zero if any numeric cell in docs/paper-draft.md disagrees
+        # with a freshly computed value.
+        run: python examples/run_benchmarks.py
+
+      - name: Committed artifacts must match a fresh run
+        run: |
+          if ! git diff --exit-code --stat -- runs/; then
+            echo ""
+            echo "::error::runs/ differs from a fresh run of examples/run_benchmarks.py."
+            echo "Either a result genuinely moved - in which case commit the"
+            echo "regenerated artifacts and say so in the PR - or something is"
+            echo "non-deterministic, which is a bug in its own right."
+            git diff -- runs/ | head -200
+            exit 1
+          fi
+
+      - name: Every example script must run
+        run: |
+          set -e
+          for script in examples/*.py; do
+            echo "--- $script"
+            python "$script" > /dev/null
+          done
+
+      - name: Upload the generated report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: coldlink-q-report
+          path: |
+            runs/report/index.html
+            runs/benchmarks/summary.md
+            runs/benchmarks/claims_table.md
+          if-no-files-found: error

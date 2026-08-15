@@ -1,0 +1,14 @@
+{
+  "name": "A_16q_mvp",
+  "purpose": "Prove the pipeline runs end to end with no faults injected. This is the control: every axis at its healthy default.",
+  "qubits": 16,
+  "packets": 24,
+  "seeds": [
+    11,
+    23,
+    37,
+    41,
+    59
+  ],
+  "faults": {}
+}

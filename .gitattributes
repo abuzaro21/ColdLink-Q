@@ -1,0 +1,12 @@
+# Force LF in the working tree for every text file.
+#
+# This is load-bearing, not hygiene. CI asserts that `runs/` is byte-identical
+# to a fresh run, and every generator here writes with newline="\n". Without
+# this, a contributor on Windows checks out CRLF, regenerates LF, and the
+# reproducibility check fails for a reason that has nothing to do with the model.
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.gif binary
+*.pdf binary

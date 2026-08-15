@@ -1,0 +1,21 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Read the claim boundary first
+    url: https://github.com/abuzaro21/ColdLink-Q/blob/main/docs/paper-draft.md#9-limitations
+    about: >-
+      Eight numbered limitations, stated by the project about itself. No hardware
+      was measured, the architecture is prior art (US 12,079,690 B2), and several
+      deciding constants are ungrounded. Most "this result looks wrong" reports
+      are already answered there.
+  - name: Which constants are known to be ungrounded
+    url: https://github.com/abuzaro21/ColdLink-Q/blob/main/docs/paper-draft.md#42-constants-we-could-not-ground
+    about: >-
+      Challenging one of these is expected and welcome. Start here rather than
+      from the headline number it produces.
+  - name: Legal and patent questions
+    url: https://github.com/abuzaro21/ColdLink-Q/blob/main/NOTICE
+    about: >-
+      Apache-2.0 Section 3 grants patent rights held by contributors to this
+      work. It cannot grant rights under patents held by anyone else. Nobody
+      here can give legal advice, and the issue tracker is not the place to ask
+      for it.

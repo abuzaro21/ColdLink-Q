@@ -1,0 +1,563 @@
+{
+  "batching_sweep": [
+    {
+      "batches_split_for_cache": 0,
+      "bytes_per_operation": 250.4062,
+      "cache_hit_rate": 0.0,
+      "compression_vs_unbatched_execution": 1.0,
+      "compression_vs_unbatched_total": 1.0,
+      "execution_packets": 32,
+      "execution_wire_bytes": 2253,
+      "feasible": true,
+      "ops_per_packet": 1,
+      "total_packets": 65,
+      "total_wire_bytes": 8013
+    },
+    {
+      "batches_split_for_cache": 0,
+      "bytes_per_operation": 197.0,
+      "cache_hit_rate": 0.0,
+      "compression_vs_unbatched_execution": 4.1415,
+      "compression_vs_unbatched_total": 1.2711,
+      "execution_packets": 8,
+      "execution_wire_bytes": 544,
+      "feasible": true,
+      "ops_per_packet": 4,
+      "total_packets": 41,
+      "total_wire_bytes": 6304
+    },
+    {
+      "batches_split_for_cache": 0,
+      "bytes_per_operation": 190.25,
+      "cache_hit_rate": 0.0,
+      "compression_vs_unbatched_execution": 6.8689,
+      "compression_vs_unbatched_total": 1.3162,
+      "execution_packets": 2,
+      "execution_wire_bytes": 328,
+      "feasible": true,
+      "ops_per_packet": 16,
+      "total_packets": 35,
+      "total_wire_bytes": 6088
+    },
+    {
+      "batches_split_for_cache": 0,
+      "bytes_per_operation": 189.125,
+      "cache_hit_rate": 0.0,
+      "compression_vs_unbatched_execution": 7.7158,
+      "compression_vs_unbatched_total": 1.324,
+      "execution_packets": 1,
+      "execution_wire_bytes": 292,
+      "feasible": true,
+      "ops_per_packet": 32,
+      "total_packets": 34,
+      "total_wire_bytes": 6052
+    }
+  ],
+  "cache_pressure_study": {
+    "circuit": "syndrome_2_rounds",
+    "guarded": {
+      "batches_split_for_cache": 19,
+      "cache_hazards": 0,
+      "cache_hit_rate": 0.0,
+      "execution_packets": 20,
+      "matches_intent": true,
+      "reloads": 24,
+      "verification": {
+        "expected": 40,
+        "matched": 40,
+        "mismatches": [],
+        "missing": [],
+        "router_blocked_ops": 0
+      }
+    },
+    "macro_cache_size": 2,
+    "ops_per_packet": 8,
+    "unguarded": {
+      "batches_split_for_cache": 0,
+      "cache_hazards": 30,
+      "cache_hit_rate": 0.0,
+      "execution_packets": 5,
+      "matches_intent": false,
+      "reloads": 24,
+      "verification": {
+        "expected": 40,
+        "matched": 10,
+        "mismatches": [],
+        "missing": [
+          {
+            "index": 0,
+            "macro_id": "X90_Q9_f5340000000",
+            "sequence_id": 10
+          },
+          {
+            "index": 1,
+            "macro_id": "X90_Q10_f5400000000",
+            "sequence_id": 10
+          },
+          {
+            "index": 2,
+            "macro_id": "X90_Q11_f5460000000",
+            "sequence_id": 10
+          },
+          {
+            "index": 3,
+            "macro_id": "X90_Q12_f5520000000",
+            "sequence_id": 10
+          },
+          {
+            "index": 4,
+            "macro_id": "CZ_Q9-Q0_f5070000000",
+            "sequence_id": 10
+          },
+          {
+            "index": 5,
+            "macro_id": "CZ_Q11-Q3_f5220000000",
+            "sequence_id": 10
+          },
+          {
+            "index": 0,
+            "macro_id": "X90_Q9_f5340000000",
+            "sequence_id": 19
+          },
+          {
+            "index": 1,
+            "macro_id": "CZ_Q10-Q1_f5130000000",
+            "sequence_id": 19
+          },
+          {
+            "index": 2,
+            "macro_id": "X90_Q11_f5460000000",
+            "sequence_id": 19
+          },
+          {
+            "index": 3,
+            "macro_id": "CZ_Q12-Q4_f5280000000",
+            "sequence_id": 19
+          },
+          {
+            "index": 4,
+            "macro_id": "MEAS_Q9_f6760000000",
+            "sequence_id": 19
+          },
+          {
+            "index": 5,
+            "macro_id": "CZ_Q10-Q2_f5160000000",
+            "sequence_id": 19
+          },
+          {
+            "index": 0,
+            "macro_id": "X90_Q10_f5400000000",
+            "sequence_id": 28
+          },
+          {
+            "index": 1,
+            "macro_id": "X90_Q12_f5520000000",
+            "sequence_id": 28
+          },
+          {
+            "index": 2,
+            "macro_id": "X90_Q9_f5340000000",
+            "sequence_id": 28
+          },
+          {
+            "index": 3,
+            "macro_id": "X90_Q11_f5460000000",
+            "sequence_id": 28
+          },
+          {
+            "index": 4,
+            "macro_id": "MEAS_Q10_f6800000000",
+            "sequence_id": 28
+          },
+          {
+            "index": 5,
+            "macro_id": "MEAS_Q12_f6880000000",
+            "sequence_id": 28
+          },
+          {
+            "index": 0,
+            "macro_id": "CZ_Q9-Q1_f5100000000",
+            "sequence_id": 37
+          },
+          {
+            "index": 1,
+            "macro_id": "X90_Q10_f5400000000",
+            "sequence_id": 37
+          },
+          {
+            "index": 2,
+            "macro_id": "CZ_Q11-Q4_f5250000000",
+            "sequence_id": 37
+          },
+          {
+            "index": 3,
+            "macro_id": "X90_Q12_f5520000000",
+            "sequence_id": 37
+          },
+          {
+            "index": 4,
+            "macro_id": "X90_Q9_f5340000000",
+            "sequence_id": 37
+          },
+          {
+            "index": 5,
+            "macro_id": "CZ_Q10-Q1_f5130000000",
+            "sequence_id": 37
+          },
+          {
+            "index": 0,
+            "macro_id": "MEAS_Q9_f6760000000",
+            "sequence_id": 46
+          },
+          {
+            "index": 1,
+            "macro_id": "CZ_Q10-Q2_f5160000000",
+            "sequence_id": 46
+          },
+          {
+            "index": 2,
+            "macro_id": "MEAS_Q11_f6840000000",
+            "sequence_id": 46
+          },
+          {
+            "index": 3,
+            "macro_id": "CZ_Q12-Q5_f5310000000",
+            "sequence_id": 46
+          },
+          {
+            "index": 4,
+            "macro_id": "X90_Q10_f5400000000",
+            "sequence_id": 46
+          },
+          {
+            "index": 5,
+            "macro_id": "X90_Q12_f5520000000",
+            "sequence_id": 46
+          }
+        ],
+        "router_blocked_ops": 30
+      }
+    }
+  },
+  "circuits": [
+    {
+      "compile": {
+        "diagnostics": [],
+        "feasible": true,
+        "metrics": {
+          "advisory_conflicts": 0,
+          "batches_split_for_cache": 0,
+          "bytes_by_opcode": {
+            "LOAD_MACRO": 1725,
+            "RUN_BATCH": 116,
+            "SYNC": 67
+          },
+          "bytes_per_operation": 190.8,
+          "diagnostics_by_kind": {},
+          "execution_bytes_per_operation": 11.6,
+          "execution_packets": 1,
+          "execution_wire_bytes": 116,
+          "gate_count": 10,
+          "hard_conflicts": 0,
+          "late_packet_detail": [],
+          "late_packets": 0,
+          "layer_count": 4,
+          "macro_cache": {
+            "distinct_macros": 10,
+            "evictions": 0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "misses": 10,
+            "reloads": 0,
+            "requests": 10,
+            "size": 32
+          },
+          "makespan_ticks": 2456,
+          "max_op_tick_shift_ticks": 0,
+          "max_parallel_drive_ops": 4,
+          "max_parallel_measure_ops": 2,
+          "operation_count": 10,
+          "ops_per_packet": 16,
+          "ops_tick_shifted": 0,
+          "packets_by_opcode": {
+            "LOAD_MACRO": 10,
+            "RUN_BATCH": 1,
+            "SYNC": 1
+          },
+          "program_end_tick": 4456,
+          "program_start_tick": 2000,
+          "schedule_valid": true,
+          "soft_conflicts": 0,
+          "total_packets": 12,
+          "total_wire_bytes": 1908,
+          "total_wire_bytes_authenticated": 2100
+        },
+        "validation": {
+          "conflicts": [],
+          "metrics": {
+            "advisory_conflicts": 0,
+            "cache_overflow_count": 0,
+            "distinct_macros": 10,
+            "hard_conflicts": 0,
+            "macro_cache_entries": 256,
+            "makespan_ticks": 2456,
+            "max_parallel_drive_ops": 4,
+            "max_parallel_measure_ops": 2,
+            "operation_count": 10,
+            "soft_conflicts": 0
+          },
+          "valid": true
+        }
+      },
+      "name": "small_demo_4q",
+      "simulate": {
+        "matches_intent": true,
+        "router_metrics": {
+          "auth_errors": 0,
+          "batch_ops_blocked": 0,
+          "batch_ops_epoch_unchecked": 0,
+          "batch_ops_executed": 10,
+          "batch_ops_stale_slot": 0,
+          "crc_errors": 0,
+          "latency_p50_ticks": 50,
+          "latency_p95_ticks": 50,
+          "latency_p99_ticks": 50,
+          "link_dropped": 0,
+          "link_transmitted": 12,
+          "max_queue_depth": 0,
+          "missed_deadlines": 0,
+          "packets_accepted": 12,
+          "packets_executed": 12,
+          "packets_received": 12,
+          "packets_rejected": 0,
+          "packets_sent": 12,
+          "peak_queue_depth": 12,
+          "queue_overflows": 0,
+          "replay_errors": 0,
+          "safety_rejections": 0
+        },
+        "trace_rows": 106,
+        "verification": {
+          "expected": 10,
+          "matched": 10,
+          "mismatches": [],
+          "missing": [],
+          "router_blocked_ops": 0
+        }
+      }
+    },
+    {
+      "compile": {
+        "diagnostics": [],
+        "feasible": true,
+        "metrics": {
+          "advisory_conflicts": 0,
+          "batches_split_for_cache": 0,
+          "bytes_by_opcode": {
+            "LOAD_MACRO": 5693,
+            "RUN_BATCH": 328,
+            "SYNC": 67
+          },
+          "bytes_per_operation": 190.25,
+          "diagnostics_by_kind": {},
+          "execution_bytes_per_operation": 10.25,
+          "execution_packets": 2,
+          "execution_wire_bytes": 328,
+          "gate_count": 32,
+          "hard_conflicts": 0,
+          "late_packet_detail": [],
+          "late_packets": 0,
+          "layer_count": 17,
+          "macro_cache": {
+            "distinct_macros": 32,
+            "evictions": 0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "misses": 32,
+            "reloads": 0,
+            "requests": 32,
+            "size": 32
+          },
+          "makespan_ticks": 12280,
+          "max_op_tick_shift_ticks": 0,
+          "max_parallel_drive_ops": 1,
+          "max_parallel_measure_ops": 2,
+          "operation_count": 32,
+          "ops_per_packet": 16,
+          "ops_tick_shifted": 0,
+          "packets_by_opcode": {
+            "LOAD_MACRO": 32,
+            "RUN_BATCH": 2,
+            "SYNC": 1
+          },
+          "program_end_tick": 14280,
+          "program_start_tick": 2000,
+          "schedule_valid": true,
+          "soft_conflicts": 0,
+          "total_packets": 35,
+          "total_wire_bytes": 6088,
+          "total_wire_bytes_authenticated": 6648
+        },
+        "validation": {
+          "conflicts": [],
+          "metrics": {
+            "advisory_conflicts": 0,
+            "cache_overflow_count": 0,
+            "distinct_macros": 32,
+            "hard_conflicts": 0,
+            "macro_cache_entries": 256,
+            "makespan_ticks": 12280,
+            "max_parallel_drive_ops": 1,
+            "max_parallel_measure_ops": 2,
+            "operation_count": 32,
+            "soft_conflicts": 0
+          },
+          "valid": true
+        }
+      },
+      "name": "ghz_16q",
+      "simulate": {
+        "matches_intent": true,
+        "router_metrics": {
+          "auth_errors": 0,
+          "batch_ops_blocked": 0,
+          "batch_ops_epoch_unchecked": 0,
+          "batch_ops_executed": 32,
+          "batch_ops_stale_slot": 0,
+          "crc_errors": 0,
+          "latency_p50_ticks": 50,
+          "latency_p95_ticks": 50,
+          "latency_p99_ticks": 50,
+          "link_dropped": 0,
+          "link_transmitted": 35,
+          "max_queue_depth": 0,
+          "missed_deadlines": 0,
+          "packets_accepted": 35,
+          "packets_executed": 35,
+          "packets_received": 35,
+          "packets_rejected": 0,
+          "packets_sent": 35,
+          "peak_queue_depth": 35,
+          "queue_overflows": 0,
+          "replay_errors": 0,
+          "safety_rejections": 0
+        },
+        "trace_rows": 312,
+        "verification": {
+          "expected": 32,
+          "matched": 32,
+          "mismatches": [],
+          "missing": [],
+          "router_blocked_ops": 0
+        }
+      }
+    },
+    {
+      "compile": {
+        "diagnostics": [],
+        "feasible": true,
+        "metrics": {
+          "advisory_conflicts": 0,
+          "batches_split_for_cache": 0,
+          "bytes_by_opcode": {
+            "LOAD_MACRO": 2822,
+            "RUN_BATCH": 820,
+            "SYNC": 67
+          },
+          "bytes_per_operation": 46.3625,
+          "diagnostics_by_kind": {},
+          "execution_bytes_per_operation": 10.25,
+          "execution_packets": 5,
+          "execution_wire_bytes": 820,
+          "gate_count": 80,
+          "hard_conflicts": 0,
+          "late_packet_detail": [],
+          "late_packets": 0,
+          "layer_count": 22,
+          "macro_cache": {
+            "distinct_macros": 16,
+            "evictions": 0,
+            "hit_rate": 0.8,
+            "hits": 64,
+            "misses": 16,
+            "reloads": 0,
+            "requests": 80,
+            "size": 32
+          },
+          "makespan_ticks": 7592,
+          "max_op_tick_shift_ticks": 0,
+          "max_parallel_drive_ops": 4,
+          "max_parallel_measure_ops": 2,
+          "operation_count": 80,
+          "ops_per_packet": 16,
+          "ops_tick_shifted": 0,
+          "packets_by_opcode": {
+            "LOAD_MACRO": 16,
+            "RUN_BATCH": 5,
+            "SYNC": 1
+          },
+          "program_end_tick": 9592,
+          "program_start_tick": 2000,
+          "schedule_valid": true,
+          "soft_conflicts": 0,
+          "total_packets": 22,
+          "total_wire_bytes": 3709,
+          "total_wire_bytes_authenticated": 4061
+        },
+        "validation": {
+          "conflicts": [],
+          "metrics": {
+            "advisory_conflicts": 0,
+            "cache_overflow_count": 0,
+            "distinct_macros": 16,
+            "hard_conflicts": 0,
+            "macro_cache_entries": 256,
+            "makespan_ticks": 7592,
+            "max_parallel_drive_ops": 4,
+            "max_parallel_measure_ops": 2,
+            "operation_count": 80,
+            "soft_conflicts": 0
+          },
+          "valid": true
+        }
+      },
+      "name": "syndrome_4_rounds",
+      "simulate": {
+        "matches_intent": true,
+        "router_metrics": {
+          "auth_errors": 0,
+          "batch_ops_blocked": 0,
+          "batch_ops_epoch_unchecked": 0,
+          "batch_ops_executed": 80,
+          "batch_ops_stale_slot": 0,
+          "crc_errors": 0,
+          "latency_p50_ticks": 50,
+          "latency_p95_ticks": 50,
+          "latency_p99_ticks": 50,
+          "link_dropped": 0,
+          "link_transmitted": 22,
+          "max_queue_depth": 0,
+          "missed_deadlines": 0,
+          "packets_accepted": 22,
+          "packets_executed": 22,
+          "packets_received": 22,
+          "packets_rejected": 0,
+          "packets_sent": 22,
+          "peak_queue_depth": 22,
+          "queue_overflows": 0,
+          "replay_errors": 0,
+          "safety_rejections": 0
+        },
+        "trace_rows": 256,
+        "verification": {
+          "expected": 80,
+          "matched": 80,
+          "mismatches": [],
+          "missing": [],
+          "router_blocked_ops": 0
+        }
+      }
+    }
+  ],
+  "claim_boundary": "Deterministic compiler and packet emitter. Packet sizes are measured from this repository's encoder; gate durations, amplitudes and the frequency plan are stated assumptions, not calibration results. The simulator verifies packet handling, not quantum state evolution."
+}
